@@ -1,0 +1,1327 @@
+state,year,cause,crude_rate,rank_in_year
+Hawaii,2018,Influenza and pneumonia (J09-J18),38.2,1
+Mississippi,2018,Influenza and pneumonia (J09-J18),30.5,2
+West Virginia,2018,Influenza and pneumonia (J09-J18),29.8,3
+South Dakota,2018,Influenza and pneumonia (J09-J18),27.8,4
+Alabama,2018,Influenza and pneumonia (J09-J18),25.9,5
+New York,2018,Influenza and pneumonia (J09-J18),24.3,6
+Tennessee,2018,Influenza and pneumonia (J09-J18),24.3,6
+Missouri,2018,Influenza and pneumonia (J09-J18),24.1,8
+Maine,2018,Influenza and pneumonia (J09-J18),23.3,9
+Pennsylvania,2018,Influenza and pneumonia (J09-J18),22.5,10
+Arkansas,2018,Influenza and pneumonia (J09-J18),22.2,11
+Wyoming,2018,Influenza and pneumonia (J09-J18),22.2,11
+Iowa,2018,Influenza and pneumonia (J09-J18),22.1,13
+Kentucky,2018,Influenza and pneumonia (J09-J18),21.7,14
+Kansas,2018,Influenza and pneumonia (J09-J18),21.6,15
+Connecticut,2018,Influenza and pneumonia (J09-J18),21.2,16
+Massachusetts,2018,Influenza and pneumonia (J09-J18),20.9,17
+Ohio,2018,Influenza and pneumonia (J09-J18),20.5,18
+Oklahoma,2018,Influenza and pneumonia (J09-J18),20.5,18
+Nebraska,2018,Influenza and pneumonia (J09-J18),20.4,20
+Illinois,2018,Influenza and pneumonia (J09-J18),20.1,21
+North Dakota,2018,Influenza and pneumonia (J09-J18),20.0,22
+North Carolina,2018,Influenza and pneumonia (J09-J18),19.9,23
+New Hampshire,2018,Influenza and pneumonia (J09-J18),19.5,24
+Michigan,2018,Influenza and pneumonia (J09-J18),18.7,25
+Wisconsin,2018,Influenza and pneumonia (J09-J18),18.5,26
+Rhode Island,2018,Influenza and pneumonia (J09-J18),18.2,27
+Louisiana,2018,Influenza and pneumonia (J09-J18),17.7,28
+California,2018,Influenza and pneumonia (J09-J18),17.5,29
+Nevada,2018,Influenza and pneumonia (J09-J18),17.4,30
+New Mexico,2018,Influenza and pneumonia (J09-J18),17.4,30
+Delaware,2018,Influenza and pneumonia (J09-J18),17.3,32
+South Carolina,2018,Influenza and pneumonia (J09-J18),17.3,32
+Indiana,2018,Influenza and pneumonia (J09-J18),16.7,34
+New Jersey,2018,Influenza and pneumonia (J09-J18),16.4,35
+Maryland,2018,Influenza and pneumonia (J09-J18),16.1,36
+Arizona,2018,Influenza and pneumonia (J09-J18),15.6,37
+Virginia,2018,Influenza and pneumonia (J09-J18),15.1,38
+Florida,2018,Influenza and pneumonia (J09-J18),14.5,39
+Georgia,2018,Influenza and pneumonia (J09-J18),14.5,39
+Montana,2018,Influenza and pneumonia (J09-J18),14.3,41
+Vermont,2018,Influenza and pneumonia (J09-J18),13.9,42
+Idaho,2018,Influenza and pneumonia (J09-J18),13.4,43
+Oregon,2018,Influenza and pneumonia (J09-J18),12.6,44
+Minnesota,2018,Influenza and pneumonia (J09-J18),12.4,45
+Texas,2018,Influenza and pneumonia (J09-J18),12.3,46
+Washington,2018,Influenza and pneumonia (J09-J18),12.3,46
+District of Columbia,2018,Influenza and pneumonia (J09-J18),11.2,48
+Utah,2018,Influenza and pneumonia (J09-J18),11.2,48
+Colorado,2018,Influenza and pneumonia (J09-J18),10.0,50
+Alaska,2018,Influenza and pneumonia (J09-J18),9.2,51
+Alabama,2018,Major cardiovascular diseases (I00-I78),358.5,1
+West Virginia,2018,Major cardiovascular diseases (I00-I78),358.0,2
+Arkansas,2018,Major cardiovascular diseases (I00-I78),345.6,3
+Mississippi,2018,Major cardiovascular diseases (I00-I78),345.1,4
+Oklahoma,2018,Major cardiovascular diseases (I00-I78),335.1,5
+Ohio,2018,Major cardiovascular diseases (I00-I78),327.5,6
+Michigan,2018,Major cardiovascular diseases (I00-I78),325.8,7
+Pennsylvania,2018,Major cardiovascular diseases (I00-I78),325.7,8
+Tennessee,2018,Major cardiovascular diseases (I00-I78),313.4,9
+Missouri,2018,Major cardiovascular diseases (I00-I78),312.1,10
+Louisiana,2018,Major cardiovascular diseases (I00-I78),310.3,11
+Kentucky,2018,Major cardiovascular diseases (I00-I78),305.2,12
+Florida,2018,Major cardiovascular diseases (I00-I78),304.5,13
+Iowa,2018,Major cardiovascular diseases (I00-I78),297.2,14
+Maine,2018,Major cardiovascular diseases (I00-I78),293.0,15
+Delaware,2018,Major cardiovascular diseases (I00-I78),287.3,16
+Rhode Island,2018,Major cardiovascular diseases (I00-I78),285.2,17
+Indiana,2018,Major cardiovascular diseases (I00-I78),284.5,18
+New York,2018,Major cardiovascular diseases (I00-I78),280.7,19
+South Carolina,2018,Major cardiovascular diseases (I00-I78),280.2,20
+Montana,2018,Major cardiovascular diseases (I00-I78),278.5,21
+Vermont,2018,Major cardiovascular diseases (I00-I78),277.8,22
+Kansas,2018,Major cardiovascular diseases (I00-I78),272.4,23
+Nevada,2018,Major cardiovascular diseases (I00-I78),269.8,24
+Wisconsin,2018,Major cardiovascular diseases (I00-I78),269.8,24
+South Dakota,2018,Major cardiovascular diseases (I00-I78),269.3,26
+New Jersey,2018,Major cardiovascular diseases (I00-I78),268.6,27
+Illinois,2018,Major cardiovascular diseases (I00-I78),266.0,28
+Maryland,2018,Major cardiovascular diseases (I00-I78),259.9,29
+New Hampshire,2018,Major cardiovascular diseases (I00-I78),259.6,30
+Connecticut,2018,Major cardiovascular diseases (I00-I78),259.4,31
+Hawaii,2018,Major cardiovascular diseases (I00-I78),254.5,32
+North Carolina,2018,Major cardiovascular diseases (I00-I78),251.8,33
+Nebraska,2018,Major cardiovascular diseases (I00-I78),245.8,34
+North Dakota,2018,Major cardiovascular diseases (I00-I78),244.6,35
+New Mexico,2018,Major cardiovascular diseases (I00-I78),242.1,36
+Georgia,2018,Major cardiovascular diseases (I00-I78),240.1,37
+District of Columbia,2018,Major cardiovascular diseases (I00-I78),236.3,38
+Oregon,2018,Major cardiovascular diseases (I00-I78),233.8,39
+Wyoming,2018,Major cardiovascular diseases (I00-I78),233.3,40
+Arizona,2018,Major cardiovascular diseases (I00-I78),232.8,41
+Virginia,2018,Major cardiovascular diseases (I00-I78),232.2,42
+Idaho,2018,Major cardiovascular diseases (I00-I78),231.8,43
+Massachusetts,2018,Major cardiovascular diseases (I00-I78),227.4,44
+California,2018,Major cardiovascular diseases (I00-I78),219.5,45
+Texas,2018,Major cardiovascular diseases (I00-I78),213.7,46
+Washington,2018,Major cardiovascular diseases (I00-I78),210.4,47
+Minnesota,2018,Major cardiovascular diseases (I00-I78),208.7,48
+Colorado,2018,Major cardiovascular diseases (I00-I78),177.1,49
+Utah,2018,Major cardiovascular diseases (I00-I78),156.3,50
+Alaska,2018,Major cardiovascular diseases (I00-I78),151.7,51
+West Virginia,2018,Malignant neoplasms (C00-C97),259.3,1
+Maine,2018,Malignant neoplasms (C00-C97),244.7,2
+Kentucky,2018,Malignant neoplasms (C00-C97),226.8,3
+Vermont,2018,Malignant neoplasms (C00-C97),221.6,4
+Pennsylvania,2018,Malignant neoplasms (C00-C97),218.8,5
+Mississippi,2018,Malignant neoplasms (C00-C97),218.0,6
+Alabama,2018,Malignant neoplasms (C00-C97),217.5,7
+Delaware,2018,Malignant neoplasms (C00-C97),217.2,8
+Arkansas,2018,Malignant neoplasms (C00-C97),215.4,9
+Ohio,2018,Malignant neoplasms (C00-C97),215.3,10
+Oklahoma,2018,Malignant neoplasms (C00-C97),213.6,11
+Missouri,2018,Malignant neoplasms (C00-C97),212.8,12
+Florida,2018,Malignant neoplasms (C00-C97),212.6,13
+Michigan,2018,Malignant neoplasms (C00-C97),210.3,14
+Tennessee,2018,Malignant neoplasms (C00-C97),208.9,15
+Rhode Island,2018,Malignant neoplasms (C00-C97),205.8,16
+South Carolina,2018,Malignant neoplasms (C00-C97),203.9,17
+Iowa,2018,Malignant neoplasms (C00-C97),203.6,18
+Indiana,2018,Malignant neoplasms (C00-C97),201.4,19
+Louisiana,2018,Malignant neoplasms (C00-C97),201.3,20
+New Hampshire,2018,Malignant neoplasms (C00-C97),199.9,21
+Wisconsin,2018,Malignant neoplasms (C00-C97),197.1,22
+Oregon,2018,Malignant neoplasms (C00-C97),194.7,23
+Kansas,2018,Malignant neoplasms (C00-C97),192.6,24
+Montana,2018,Malignant neoplasms (C00-C97),191.8,25
+North Carolina,2018,Malignant neoplasms (C00-C97),189.4,26
+Illinois,2018,Malignant neoplasms (C00-C97),187.5,27
+South Dakota,2018,Malignant neoplasms (C00-C97),185.0,28
+Massachusetts,2018,Malignant neoplasms (C00-C97),183.1,29
+Nebraska,2018,Malignant neoplasms (C00-C97),182.2,30
+Connecticut,2018,Malignant neoplasms (C00-C97),181.2,31
+Maryland,2018,Malignant neoplasms (C00-C97),180.8,32
+New Jersey,2018,Malignant neoplasms (C00-C97),179.7,33
+Virginia,2018,Malignant neoplasms (C00-C97),177.8,34
+Minnesota,2018,Malignant neoplasms (C00-C97),176.6,35
+New York,2018,Malignant neoplasms (C00-C97),176.5,36
+New Mexico,2018,Malignant neoplasms (C00-C97),175.2,37
+Idaho,2018,Malignant neoplasms (C00-C97),173.8,38
+North Dakota,2018,Malignant neoplasms (C00-C97),173.7,39
+Wyoming,2018,Malignant neoplasms (C00-C97),172.6,40
+Nevada,2018,Malignant neoplasms (C00-C97),171.2,41
+Washington,2018,Malignant neoplasms (C00-C97),169.7,42
+Hawaii,2018,Malignant neoplasms (C00-C97),169.3,43
+Arizona,2018,Malignant neoplasms (C00-C97),168.9,44
+Georgia,2018,Malignant neoplasms (C00-C97),165.4,45
+District of Columbia,2018,Malignant neoplasms (C00-C97),152.3,46
+California,2018,Malignant neoplasms (C00-C97),151.6,47
+Texas,2018,Malignant neoplasms (C00-C97),142.4,48
+Colorado,2018,Malignant neoplasms (C00-C97),137.2,49
+Alaska,2018,Malignant neoplasms (C00-C97),129.8,50
+Utah,2018,Malignant neoplasms (C00-C97),103.3,51
+Mississippi,2019,Influenza and pneumonia (J09-J18),26.5,1
+Hawaii,2019,Influenza and pneumonia (J09-J18),25.8,2
+Maine,2019,Influenza and pneumonia (J09-J18),22.4,3
+West Virginia,2019,Influenza and pneumonia (J09-J18),22.4,3
+New York,2019,Influenza and pneumonia (J09-J18),22.0,5
+South Dakota,2019,Influenza and pneumonia (J09-J18),21.1,6
+Alabama,2019,Influenza and pneumonia (J09-J18),20.8,7
+Arkansas,2019,Influenza and pneumonia (J09-J18),20.6,8
+Tennessee,2019,Influenza and pneumonia (J09-J18),19.5,9
+Pennsylvania,2019,Influenza and pneumonia (J09-J18),19.4,10
+Kentucky,2019,Influenza and pneumonia (J09-J18),19.0,11
+Iowa,2019,Influenza and pneumonia (J09-J18),18.5,12
+North Dakota,2019,Influenza and pneumonia (J09-J18),18.5,12
+Nebraska,2019,Influenza and pneumonia (J09-J18),18.4,14
+Kansas,2019,Influenza and pneumonia (J09-J18),18.0,15
+Massachusetts,2019,Influenza and pneumonia (J09-J18),17.7,16
+Wyoming,2019,Influenza and pneumonia (J09-J18),17.1,17
+Missouri,2019,Influenza and pneumonia (J09-J18),16.9,18
+Rhode Island,2019,Influenza and pneumonia (J09-J18),16.8,19
+Illinois,2019,Influenza and pneumonia (J09-J18),16.6,20
+Michigan,2019,Influenza and pneumonia (J09-J18),16.6,20
+New Mexico,2019,Influenza and pneumonia (J09-J18),16.5,22
+North Carolina,2019,Influenza and pneumonia (J09-J18),16.5,22
+Ohio,2019,Influenza and pneumonia (J09-J18),16.5,22
+Oklahoma,2019,Influenza and pneumonia (J09-J18),16.2,25
+Connecticut,2019,Influenza and pneumonia (J09-J18),15.8,26
+Nevada,2019,Influenza and pneumonia (J09-J18),14.9,27
+California,2019,Influenza and pneumonia (J09-J18),14.3,28
+Montana,2019,Influenza and pneumonia (J09-J18),14.3,28
+New Hampshire,2019,Influenza and pneumonia (J09-J18),14.3,28
+New Jersey,2019,Influenza and pneumonia (J09-J18),14.3,28
+Louisiana,2019,Influenza and pneumonia (J09-J18),14.1,32
+Indiana,2019,Influenza and pneumonia (J09-J18),13.9,33
+Maryland,2019,Influenza and pneumonia (J09-J18),13.7,34
+Delaware,2019,Influenza and pneumonia (J09-J18),13.6,35
+South Carolina,2019,Influenza and pneumonia (J09-J18),13.3,36
+Arizona,2019,Influenza and pneumonia (J09-J18),13.1,37
+Wisconsin,2019,Influenza and pneumonia (J09-J18),13.0,38
+Idaho,2019,Influenza and pneumonia (J09-J18),12.9,39
+Virginia,2019,Influenza and pneumonia (J09-J18),12.9,39
+Florida,2019,Influenza and pneumonia (J09-J18),12.6,41
+Georgia,2019,Influenza and pneumonia (J09-J18),12.2,42
+Oregon,2019,Influenza and pneumonia (J09-J18),11.5,43
+Washington,2019,Influenza and pneumonia (J09-J18),11.5,43
+District of Columbia,2019,Influenza and pneumonia (J09-J18),11.1,45
+Texas,2019,Influenza and pneumonia (J09-J18),10.9,46
+Minnesota,2019,Influenza and pneumonia (J09-J18),9.6,47
+Utah,2019,Influenza and pneumonia (J09-J18),9.4,48
+Vermont,2019,Influenza and pneumonia (J09-J18),8.3,49
+Colorado,2019,Influenza and pneumonia (J09-J18),8.1,50
+Alaska,2019,Influenza and pneumonia (J09-J18),6.2,51
+West Virginia,2019,Major cardiovascular diseases (I00-I78),372.3,1
+Arkansas,2019,Major cardiovascular diseases (I00-I78),358.6,2
+Alabama,2019,Major cardiovascular diseases (I00-I78),358.3,3
+Mississippi,2019,Major cardiovascular diseases (I00-I78),353.7,4
+Oklahoma,2019,Major cardiovascular diseases (I00-I78),339.8,5
+Michigan,2019,Major cardiovascular diseases (I00-I78),328.3,6
+Ohio,2019,Major cardiovascular diseases (I00-I78),326.1,7
+Pennsylvania,2019,Major cardiovascular diseases (I00-I78),322.5,8
+Tennessee,2019,Major cardiovascular diseases (I00-I78),316.1,9
+Missouri,2019,Major cardiovascular diseases (I00-I78),310.3,10
+Kentucky,2019,Major cardiovascular diseases (I00-I78),308.6,11
+Louisiana,2019,Major cardiovascular diseases (I00-I78),307.2,12
+Florida,2019,Major cardiovascular diseases (I00-I78),305.5,13
+Iowa,2019,Major cardiovascular diseases (I00-I78),304.6,14
+Delaware,2019,Major cardiovascular diseases (I00-I78),289.8,15
+Vermont,2019,Major cardiovascular diseases (I00-I78),287.5,16
+Indiana,2019,Major cardiovascular diseases (I00-I78),287.2,17
+Maine,2019,Major cardiovascular diseases (I00-I78),286.6,18
+Rhode Island,2019,Major cardiovascular diseases (I00-I78),285.8,19
+Nevada,2019,Major cardiovascular diseases (I00-I78),281.7,20
+New York,2019,Major cardiovascular diseases (I00-I78),278.7,21
+South Carolina,2019,Major cardiovascular diseases (I00-I78),277.6,22
+Kansas,2019,Major cardiovascular diseases (I00-I78),274.3,23
+Wisconsin,2019,Major cardiovascular diseases (I00-I78),273.1,24
+South Dakota,2019,Major cardiovascular diseases (I00-I78),270.8,25
+Montana,2019,Major cardiovascular diseases (I00-I78),270.5,26
+Illinois,2019,Major cardiovascular diseases (I00-I78),269.3,27
+New Jersey,2019,Major cardiovascular diseases (I00-I78),268.1,28
+Maryland,2019,Major cardiovascular diseases (I00-I78),263.8,29
+Connecticut,2019,Major cardiovascular diseases (I00-I78),261.9,30
+New Mexico,2019,Major cardiovascular diseases (I00-I78),258.5,31
+North Carolina,2019,Major cardiovascular diseases (I00-I78),254.4,32
+New Hampshire,2019,Major cardiovascular diseases (I00-I78),254.2,33
+North Dakota,2019,Major cardiovascular diseases (I00-I78),254.2,33
+Hawaii,2019,Major cardiovascular diseases (I00-I78),251.9,35
+Nebraska,2019,Major cardiovascular diseases (I00-I78),244.0,36
+Georgia,2019,Major cardiovascular diseases (I00-I78),243.3,37
+Oregon,2019,Major cardiovascular diseases (I00-I78),242.7,38
+Virginia,2019,Major cardiovascular diseases (I00-I78),238.1,39
+Wyoming,2019,Major cardiovascular diseases (I00-I78),237.2,40
+Arizona,2019,Major cardiovascular diseases (I00-I78),233.1,41
+District of Columbia,2019,Major cardiovascular diseases (I00-I78),228.4,42
+Massachusetts,2019,Major cardiovascular diseases (I00-I78),224.2,43
+Idaho,2019,Major cardiovascular diseases (I00-I78),222.1,44
+California,2019,Major cardiovascular diseases (I00-I78),220.5,45
+Washington,2019,Major cardiovascular diseases (I00-I78),212.9,46
+Minnesota,2019,Major cardiovascular diseases (I00-I78),211.0,47
+Texas,2019,Major cardiovascular diseases (I00-I78),209.7,48
+Colorado,2019,Major cardiovascular diseases (I00-I78),182.4,49
+Utah,2019,Major cardiovascular diseases (I00-I78),158.3,50
+Alaska,2019,Major cardiovascular diseases (I00-I78),155.4,51
+West Virginia,2019,Malignant neoplasms (C00-C97),256.9,1
+Maine,2019,Malignant neoplasms (C00-C97),253.9,2
+Kentucky,2019,Malignant neoplasms (C00-C97),223.3,3
+Mississippi,2019,Malignant neoplasms (C00-C97),221.3,4
+Vermont,2019,Malignant neoplasms (C00-C97),220.8,5
+Pennsylvania,2019,Malignant neoplasms (C00-C97),216.7,6
+Ohio,2019,Malignant neoplasms (C00-C97),215.3,7
+Arkansas,2019,Malignant neoplasms (C00-C97),214.8,8
+Delaware,2019,Malignant neoplasms (C00-C97),213.0,9
+Florida,2019,Malignant neoplasms (C00-C97),212.2,10
+Tennessee,2019,Malignant neoplasms (C00-C97),210.6,11
+Oklahoma,2019,Malignant neoplasms (C00-C97),210.0,12
+Missouri,2019,Malignant neoplasms (C00-C97),209.7,13
+Michigan,2019,Malignant neoplasms (C00-C97),209.5,14
+Alabama,2019,Malignant neoplasms (C00-C97),209.4,15
+Rhode Island,2019,Malignant neoplasms (C00-C97),208.6,16
+New Hampshire,2019,Malignant neoplasms (C00-C97),207.3,17
+Louisiana,2019,Malignant neoplasms (C00-C97),204.0,18
+South Carolina,2019,Malignant neoplasms (C00-C97),203.7,19
+Indiana,2019,Malignant neoplasms (C00-C97),200.8,20
+Iowa,2019,Malignant neoplasms (C00-C97),200.8,20
+Wisconsin,2019,Malignant neoplasms (C00-C97),197.6,22
+Montana,2019,Malignant neoplasms (C00-C97),196.4,23
+South Dakota,2019,Malignant neoplasms (C00-C97),196.3,24
+Kansas,2019,Malignant neoplasms (C00-C97),192.9,25
+Oregon,2019,Malignant neoplasms (C00-C97),191.6,26
+North Carolina,2019,Malignant neoplasms (C00-C97),190.2,27
+Illinois,2019,Malignant neoplasms (C00-C97),188.6,28
+Massachusetts,2019,Malignant neoplasms (C00-C97),182.5,29
+Connecticut,2019,Malignant neoplasms (C00-C97),182.2,30
+Nebraska,2019,Malignant neoplasms (C00-C97),180.0,31
+Minnesota,2019,Malignant neoplasms (C00-C97),178.1,32
+Maryland,2019,Malignant neoplasms (C00-C97),177.7,33
+New Jersey,2019,Malignant neoplasms (C00-C97),176.7,34
+Hawaii,2019,Malignant neoplasms (C00-C97),176.6,35
+Nevada,2019,Malignant neoplasms (C00-C97),176.4,36
+Virginia,2019,Malignant neoplasms (C00-C97),176.3,37
+Wyoming,2019,Malignant neoplasms (C00-C97),175.5,38
+New York,2019,Malignant neoplasms (C00-C97),173.0,39
+North Dakota,2019,Malignant neoplasms (C00-C97),172.7,40
+New Mexico,2019,Malignant neoplasms (C00-C97),172.4,41
+Arizona,2019,Malignant neoplasms (C00-C97),171.8,42
+Washington,2019,Malignant neoplasms (C00-C97),170.2,43
+Georgia,2019,Malignant neoplasms (C00-C97),167.2,44
+Idaho,2019,Malignant neoplasms (C00-C97),163.8,45
+California,2019,Malignant neoplasms (C00-C97),150.6,46
+District of Columbia,2019,Malignant neoplasms (C00-C97),145.2,47
+Texas,2019,Malignant neoplasms (C00-C97),143.1,48
+Alaska,2019,Malignant neoplasms (C00-C97),139.6,49
+Colorado,2019,Malignant neoplasms (C00-C97),138.7,50
+Utah,2019,Malignant neoplasms (C00-C97),102.6,51
+New Jersey,2020,COVID-19 (U07.1),185.7,1
+New York,2020,COVID-19 (U07.1),184.8,2
+South Dakota,2020,COVID-19 (U07.1),167.6,3
+Connecticut,2020,COVID-19 (U07.1),162.6,4
+North Dakota,2020,COVID-19 (U07.1),158.1,5
+Mississippi,2020,COVID-19 (U07.1),150.5,6
+Rhode Island,2020,COVID-19 (U07.1),149.9,7
+Louisiana,2020,COVID-19 (U07.1),140.6,8
+Iowa,2020,COVID-19 (U07.1),137.1,9
+Massachusetts,2020,COVID-19 (U07.1),135.2,10
+New Mexico,2020,COVID-19 (U07.1),134.9,11
+Alabama,2020,COVID-19 (U07.1),133.0,12
+Pennsylvania,2020,COVID-19 (U07.1),129.9,13
+Indiana,2020,COVID-19 (U07.1),126.2,14
+Illinois,2020,COVID-19 (U07.1),125.0,15
+Oklahoma,2020,COVID-19 (U07.1),121.8,16
+District of Columbia,2020,COVID-19 (U07.1),116.6,17
+Arkansas,2020,COVID-19 (U07.1),116.3,18
+Ohio,2020,COVID-19 (U07.1),116.3,18
+Missouri,2020,COVID-19 (U07.1),116.0,20
+Kansas,2020,COVID-19 (U07.1),114.8,21
+Michigan,2020,COVID-19 (U07.1),114.3,22
+Arizona,2020,COVID-19 (U07.1),113.8,23
+Nebraska,2020,COVID-19 (U07.1),105.4,24
+Texas,2020,COVID-19 (U07.1),105.0,25
+Montana,2020,COVID-19 (U07.1),103.6,26
+Nevada,2020,COVID-19 (U07.1),103.2,27
+Delaware,2020,COVID-19 (U07.1),102.1,28
+South Carolina,2020,COVID-19 (U07.1),101.1,29
+Tennessee,2020,COVID-19 (U07.1),99.3,30
+Maryland,2020,COVID-19 (U07.1),99.1,31
+Wisconsin,2020,COVID-19 (U07.1),93.1,32
+Kentucky,2020,COVID-19 (U07.1),92.3,33
+Minnesota,2020,COVID-19 (U07.1),92.2,34
+Florida,2020,COVID-19 (U07.1),88.5,35
+Georgia,2020,COVID-19 (U07.1),88.3,36
+West Virginia,2020,COVID-19 (U07.1),83.1,37
+California,2020,COVID-19 (U07.1),79.6,38
+Wyoming,2020,COVID-19 (U07.1),79.3,39
+North Carolina,2020,COVID-19 (U07.1),74.4,40
+Colorado,2020,COVID-19 (U07.1),74.3,41
+Idaho,2020,COVID-19 (U07.1),74.3,41
+Virginia,2020,COVID-19 (U07.1),67.8,43
+New Hampshire,2020,COVID-19 (U07.1),57.0,44
+Washington,2020,COVID-19 (U07.1),42.7,45
+Utah,2020,COVID-19 (U07.1),42.0,46
+Oregon,2020,COVID-19 (U07.1),33.8,47
+Alaska,2020,COVID-19 (U07.1),31.5,48
+Maine,2020,COVID-19 (U07.1),31.1,49
+Hawaii,2020,COVID-19 (U07.1),24.3,50
+Vermont,2020,COVID-19 (U07.1),23.1,51
+Mississippi,2020,Influenza and pneumonia (J09-J18),30.5,1
+West Virginia,2020,Influenza and pneumonia (J09-J18),25.0,2
+New York,2020,Influenza and pneumonia (J09-J18),24.6,3
+Arkansas,2020,Influenza and pneumonia (J09-J18),22.8,4
+Alabama,2020,Influenza and pneumonia (J09-J18),22.6,5
+Tennessee,2020,Influenza and pneumonia (J09-J18),22.5,6
+Kentucky,2020,Influenza and pneumonia (J09-J18),20.1,7
+Illinois,2020,Influenza and pneumonia (J09-J18),19.3,8
+Massachusetts,2020,Influenza and pneumonia (J09-J18),19.3,8
+North Dakota,2020,Influenza and pneumonia (J09-J18),19.2,10
+Missouri,2020,Influenza and pneumonia (J09-J18),19.0,11
+Michigan,2020,Influenza and pneumonia (J09-J18),18.9,12
+Pennsylvania,2020,Influenza and pneumonia (J09-J18),18.5,13
+New Jersey,2020,Influenza and pneumonia (J09-J18),18.4,14
+Kansas,2020,Influenza and pneumonia (J09-J18),17.7,15
+Maine,2020,Influenza and pneumonia (J09-J18),17.6,16
+Ohio,2020,Influenza and pneumonia (J09-J18),17.5,17
+Hawaii,2020,Influenza and pneumonia (J09-J18),17.1,18
+Iowa,2020,Influenza and pneumonia (J09-J18),17.0,19
+North Carolina,2020,Influenza and pneumonia (J09-J18),17.0,19
+New Mexico,2020,Influenza and pneumonia (J09-J18),16.9,21
+Louisiana,2020,Influenza and pneumonia (J09-J18),16.7,22
+Oklahoma,2020,Influenza and pneumonia (J09-J18),16.5,23
+South Dakota,2020,Influenza and pneumonia (J09-J18),16.0,24
+Delaware,2020,Influenza and pneumonia (J09-J18),15.8,25
+Nevada,2020,Influenza and pneumonia (J09-J18),15.7,26
+California,2020,Influenza and pneumonia (J09-J18),15.4,27
+Nebraska,2020,Influenza and pneumonia (J09-J18),15.4,27
+Indiana,2020,Influenza and pneumonia (J09-J18),15.1,29
+Arizona,2020,Influenza and pneumonia (J09-J18),15.0,30
+Maryland,2020,Influenza and pneumonia (J09-J18),15.0,30
+Connecticut,2020,Influenza and pneumonia (J09-J18),14.8,32
+Florida,2020,Influenza and pneumonia (J09-J18),14.7,33
+Georgia,2020,Influenza and pneumonia (J09-J18),14.7,33
+South Carolina,2020,Influenza and pneumonia (J09-J18),14.5,35
+Wyoming,2020,Influenza and pneumonia (J09-J18),13.9,36
+Virginia,2020,Influenza and pneumonia (J09-J18),13.7,37
+Rhode Island,2020,Influenza and pneumonia (J09-J18),13.4,38
+New Hampshire,2020,Influenza and pneumonia (J09-J18),13.3,39
+Wisconsin,2020,Influenza and pneumonia (J09-J18),12.6,40
+District of Columbia,2020,Influenza and pneumonia (J09-J18),12.5,41
+Texas,2020,Influenza and pneumonia (J09-J18),12.1,42
+Montana,2020,Influenza and pneumonia (J09-J18),11.1,43
+Washington,2020,Influenza and pneumonia (J09-J18),10.1,44
+Minnesota,2020,Influenza and pneumonia (J09-J18),9.9,45
+Idaho,2020,Influenza and pneumonia (J09-J18),9.8,46
+Oregon,2020,Influenza and pneumonia (J09-J18),9.2,47
+Vermont,2020,Influenza and pneumonia (J09-J18),9.0,48
+Utah,2020,Influenza and pneumonia (J09-J18),8.6,49
+Colorado,2020,Influenza and pneumonia (J09-J18),7.7,50
+Alaska,2020,Influenza and pneumonia (J09-J18),7.1,51
+Alabama,2020,Major cardiovascular diseases (I00-I78),391.4,1
+Mississippi,2020,Major cardiovascular diseases (I00-I78),391.3,2
+West Virginia,2020,Major cardiovascular diseases (I00-I78),370.3,3
+Arkansas,2020,Major cardiovascular diseases (I00-I78),361.4,4
+Oklahoma,2020,Major cardiovascular diseases (I00-I78),361.1,5
+Michigan,2020,Major cardiovascular diseases (I00-I78),353.3,6
+Ohio,2020,Major cardiovascular diseases (I00-I78),344.5,7
+Tennessee,2020,Major cardiovascular diseases (I00-I78),336.4,8
+Louisiana,2020,Major cardiovascular diseases (I00-I78),334.4,9
+Pennsylvania,2020,Major cardiovascular diseases (I00-I78),332.5,10
+Missouri,2020,Major cardiovascular diseases (I00-I78),330.1,11
+Kentucky,2020,Major cardiovascular diseases (I00-I78),323.0,12
+Florida,2020,Major cardiovascular diseases (I00-I78),320.3,13
+Delaware,2020,Major cardiovascular diseases (I00-I78),310.9,14
+Vermont,2020,Major cardiovascular diseases (I00-I78),309.0,15
+New York,2020,Major cardiovascular diseases (I00-I78),308.0,16
+Iowa,2020,Major cardiovascular diseases (I00-I78),305.9,17
+Maine,2020,Major cardiovascular diseases (I00-I78),299.0,18
+Indiana,2020,Major cardiovascular diseases (I00-I78),295.8,19
+South Carolina,2020,Major cardiovascular diseases (I00-I78),294.6,20
+Nevada,2020,Major cardiovascular diseases (I00-I78),294.4,21
+Illinois,2020,Major cardiovascular diseases (I00-I78),291.9,22
+Wisconsin,2020,Major cardiovascular diseases (I00-I78),285.1,23
+Montana,2020,Major cardiovascular diseases (I00-I78),284.8,24
+Kansas,2020,Major cardiovascular diseases (I00-I78),284.1,25
+New Jersey,2020,Major cardiovascular diseases (I00-I78),283.0,26
+Rhode Island,2020,Major cardiovascular diseases (I00-I78),282.3,27
+Maryland,2020,Major cardiovascular diseases (I00-I78),281.4,28
+South Dakota,2020,Major cardiovascular diseases (I00-I78),275.0,29
+New Hampshire,2020,Major cardiovascular diseases (I00-I78),265.5,30
+North Carolina,2020,Major cardiovascular diseases (I00-I78),265.5,30
+Hawaii,2020,Major cardiovascular diseases (I00-I78),264.5,32
+Georgia,2020,Major cardiovascular diseases (I00-I78),260.9,33
+Connecticut,2020,Major cardiovascular diseases (I00-I78),260.1,34
+New Mexico,2020,Major cardiovascular diseases (I00-I78),259.3,35
+Arizona,2020,Major cardiovascular diseases (I00-I78),257.0,36
+Wyoming,2020,Major cardiovascular diseases (I00-I78),256.9,37
+Nebraska,2020,Major cardiovascular diseases (I00-I78),252.2,38
+Oregon,2020,Major cardiovascular diseases (I00-I78),251.5,39
+District of Columbia,2020,Major cardiovascular diseases (I00-I78),249.4,40
+North Dakota,2020,Major cardiovascular diseases (I00-I78),247.4,41
+Virginia,2020,Major cardiovascular diseases (I00-I78),246.9,42
+California,2020,Major cardiovascular diseases (I00-I78),236.0,43
+Idaho,2020,Major cardiovascular diseases (I00-I78),232.5,44
+Texas,2020,Major cardiovascular diseases (I00-I78),225.2,45
+Massachusetts,2020,Major cardiovascular diseases (I00-I78),221.5,46
+Washington,2020,Major cardiovascular diseases (I00-I78),215.1,47
+Minnesota,2020,Major cardiovascular diseases (I00-I78),214.4,48
+Colorado,2020,Major cardiovascular diseases (I00-I78),190.0,49
+Utah,2020,Major cardiovascular diseases (I00-I78),170.0,50
+Alaska,2020,Major cardiovascular diseases (I00-I78),167.7,51
+West Virginia,2020,Malignant neoplasms (C00-C97),264.7,1
+Maine,2020,Malignant neoplasms (C00-C97),254.2,2
+Kentucky,2020,Malignant neoplasms (C00-C97),227.4,3
+Vermont,2020,Malignant neoplasms (C00-C97),224.6,4
+Mississippi,2020,Malignant neoplasms (C00-C97),221.9,5
+Pennsylvania,2020,Malignant neoplasms (C00-C97),218.7,6
+Delaware,2020,Malignant neoplasms (C00-C97),217.0,7
+Arkansas,2020,Malignant neoplasms (C00-C97),214.4,8
+Ohio,2020,Malignant neoplasms (C00-C97),212.6,9
+Alabama,2020,Malignant neoplasms (C00-C97),212.5,10
+Michigan,2020,Malignant neoplasms (C00-C97),212.3,11
+Florida,2020,Malignant neoplasms (C00-C97),210.7,12
+Oklahoma,2020,Malignant neoplasms (C00-C97),210.2,13
+Missouri,2020,Malignant neoplasms (C00-C97),209.8,14
+Tennessee,2020,Malignant neoplasms (C00-C97),209.6,15
+New Hampshire,2020,Malignant neoplasms (C00-C97),206.8,16
+South Carolina,2020,Malignant neoplasms (C00-C97),206.7,17
+Indiana,2020,Malignant neoplasms (C00-C97),202.3,18
+Wisconsin,2020,Malignant neoplasms (C00-C97),199.8,19
+Iowa,2020,Malignant neoplasms (C00-C97),199.3,20
+Louisiana,2020,Malignant neoplasms (C00-C97),197.9,21
+Montana,2020,Malignant neoplasms (C00-C97),197.9,21
+Rhode Island,2020,Malignant neoplasms (C00-C97),196.4,23
+Oregon,2020,Malignant neoplasms (C00-C97),195.3,24
+South Dakota,2020,Malignant neoplasms (C00-C97),193.8,25
+Illinois,2020,Malignant neoplasms (C00-C97),190.8,26
+Kansas,2020,Malignant neoplasms (C00-C97),190.1,27
+North Carolina,2020,Malignant neoplasms (C00-C97),188.6,28
+Connecticut,2020,Malignant neoplasms (C00-C97),186.6,29
+Nebraska,2020,Malignant neoplasms (C00-C97),182.8,30
+Virginia,2020,Malignant neoplasms (C00-C97),180.4,31
+Massachusetts,2020,Malignant neoplasms (C00-C97),179.5,32
+Hawaii,2020,Malignant neoplasms (C00-C97),179.0,33
+Maryland,2020,Malignant neoplasms (C00-C97),178.3,34
+Wyoming,2020,Malignant neoplasms (C00-C97),176.7,35
+Minnesota,2020,Malignant neoplasms (C00-C97),175.8,36
+New Jersey,2020,Malignant neoplasms (C00-C97),175.4,37
+Nevada,2020,Malignant neoplasms (C00-C97),173.7,38
+New Mexico,2020,Malignant neoplasms (C00-C97),173.2,39
+North Dakota,2020,Malignant neoplasms (C00-C97),170.9,40
+Arizona,2020,Malignant neoplasms (C00-C97),170.8,41
+New York,2020,Malignant neoplasms (C00-C97),170.4,42
+Georgia,2020,Malignant neoplasms (C00-C97),166.5,43
+Washington,2020,Malignant neoplasms (C00-C97),166.3,44
+Idaho,2020,Malignant neoplasms (C00-C97),164.4,45
+California,2020,Malignant neoplasms (C00-C97),151.8,46
+Texas,2020,Malignant neoplasms (C00-C97),143.5,47
+Alaska,2020,Malignant neoplasms (C00-C97),142.7,48
+Colorado,2020,Malignant neoplasms (C00-C97),142.1,49
+District of Columbia,2020,Malignant neoplasms (C00-C97),138.0,50
+Utah,2020,Malignant neoplasms (C00-C97),106.5,51
+West Virginia,2021,COVID-19 (U07.1),203.0,1
+Alabama,2021,COVID-19 (U07.1),188.3,2
+Oklahoma,2021,COVID-19 (U07.1),182.6,3
+Wyoming,2021,COVID-19 (U07.1),177.3,4
+South Carolina,2021,COVID-19 (U07.1),175.1,5
+Arizona,2021,COVID-19 (U07.1),174.6,6
+Mississippi,2021,COVID-19 (U07.1),172.3,7
+Tennessee,2021,COVID-19 (U07.1),170.8,8
+New Mexico,2021,COVID-19 (U07.1),165.5,9
+Kentucky,2021,COVID-19 (U07.1),165.4,10
+Nevada,2021,COVID-19 (U07.1),163.8,11
+Florida,2021,COVID-19 (U07.1),158.7,12
+Arkansas,2021,COVID-19 (U07.1),156.6,13
+Ohio,2021,COVID-19 (U07.1),155.2,14
+Texas,2021,COVID-19 (U07.1),150.8,15
+Georgia,2021,COVID-19 (U07.1),146.6,16
+Montana,2021,COVID-19 (U07.1),142.7,17
+Pennsylvania,2021,COVID-19 (U07.1),140.1,18
+Louisiana,2021,COVID-19 (U07.1),136.9,19
+Michigan,2021,COVID-19 (U07.1),135.7,20
+North Carolina,2021,COVID-19 (U07.1),129.0,21
+Idaho,2021,COVID-19 (U07.1),126.6,22
+Indiana,2021,COVID-19 (U07.1),125.8,23
+Missouri,2021,COVID-19 (U07.1),125.8,23
+Kansas,2021,COVID-19 (U07.1),123.5,25
+California,2021,COVID-19 (U07.1),113.5,26
+Delaware,2021,COVID-19 (U07.1),110.9,27
+New York,2021,COVID-19 (U07.1),109.3,28
+Alaska,2021,COVID-19 (U07.1),104.1,29
+Virginia,2021,COVID-19 (U07.1),104.0,30
+Iowa,2021,COVID-19 (U07.1),97.0,31
+Maine,2021,COVID-19 (U07.1),97.0,31
+Colorado,2021,COVID-19 (U07.1),91.2,33
+New Jersey,2021,COVID-19 (U07.1),90.9,34
+Rhode Island,2021,COVID-19 (U07.1),89.4,35
+Illinois,2021,COVID-19 (U07.1),89.2,36
+Wisconsin,2021,COVID-19 (U07.1),89.2,36
+Oregon,2021,COVID-19 (U07.1),86.7,38
+South Dakota,2021,COVID-19 (U07.1),86.7,38
+Maryland,2021,COVID-19 (U07.1),85.3,40
+North Dakota,2021,COVID-19 (U07.1),82.3,41
+Nebraska,2021,COVID-19 (U07.1),81.2,42
+New Hampshire,2021,COVID-19 (U07.1),80.1,43
+Minnesota,2021,COVID-19 (U07.1),77.8,44
+Connecticut,2021,COVID-19 (U07.1),75.5,45
+Washington,2021,COVID-19 (U07.1),70.4,46
+Massachusetts,2021,COVID-19 (U07.1),69.7,47
+District of Columbia,2021,COVID-19 (U07.1),69.2,48
+Utah,2021,COVID-19 (U07.1),67.5,49
+Hawaii,2021,COVID-19 (U07.1),47.7,50
+Vermont,2021,COVID-19 (U07.1),40.4,51
+Mississippi,2021,Influenza and pneumonia (J09-J18),23.6,1
+West Virginia,2021,Influenza and pneumonia (J09-J18),23.2,2
+Alabama,2021,Influenza and pneumonia (J09-J18),20.5,3
+New York,2021,Influenza and pneumonia (J09-J18),18.9,4
+Arkansas,2021,Influenza and pneumonia (J09-J18),17.6,5
+Tennessee,2021,Influenza and pneumonia (J09-J18),17.6,5
+Kentucky,2021,Influenza and pneumonia (J09-J18),16.4,7
+North Dakota,2021,Influenza and pneumonia (J09-J18),16.1,8
+Maine,2021,Influenza and pneumonia (J09-J18),15.4,9
+Hawaii,2021,Influenza and pneumonia (J09-J18),14.6,10
+Nevada,2021,Influenza and pneumonia (J09-J18),14.6,10
+North Carolina,2021,Influenza and pneumonia (J09-J18),14.6,10
+Missouri,2021,Influenza and pneumonia (J09-J18),14.3,13
+Ohio,2021,Influenza and pneumonia (J09-J18),14.2,14
+Pennsylvania,2021,Influenza and pneumonia (J09-J18),14.2,14
+Oklahoma,2021,Influenza and pneumonia (J09-J18),14.1,16
+Louisiana,2021,Influenza and pneumonia (J09-J18),14.0,17
+New Mexico,2021,Influenza and pneumonia (J09-J18),14.0,17
+South Dakota,2021,Influenza and pneumonia (J09-J18),13.8,19
+Wyoming,2021,Influenza and pneumonia (J09-J18),13.6,20
+Kansas,2021,Influenza and pneumonia (J09-J18),13.5,21
+Illinois,2021,Influenza and pneumonia (J09-J18),13.3,22
+Florida,2021,Influenza and pneumonia (J09-J18),13.1,23
+Michigan,2021,Influenza and pneumonia (J09-J18),13.1,23
+Arizona,2021,Influenza and pneumonia (J09-J18),12.8,25
+New Jersey,2021,Influenza and pneumonia (J09-J18),12.5,26
+Nebraska,2021,Influenza and pneumonia (J09-J18),12.2,27
+California,2021,Influenza and pneumonia (J09-J18),11.8,28
+Delaware,2021,Influenza and pneumonia (J09-J18),11.8,28
+Georgia,2021,Influenza and pneumonia (J09-J18),11.8,28
+South Carolina,2021,Influenza and pneumonia (J09-J18),11.8,28
+Massachusetts,2021,Influenza and pneumonia (J09-J18),11.7,32
+Iowa,2021,Influenza and pneumonia (J09-J18),11.5,33
+Connecticut,2021,Influenza and pneumonia (J09-J18),11.3,34
+Virginia,2021,Influenza and pneumonia (J09-J18),11.1,35
+Indiana,2021,Influenza and pneumonia (J09-J18),10.7,36
+Maryland,2021,Influenza and pneumonia (J09-J18),10.2,37
+Rhode Island,2021,Influenza and pneumonia (J09-J18),9.9,38
+Texas,2021,Influenza and pneumonia (J09-J18),9.9,38
+District of Columbia,2021,Influenza and pneumonia (J09-J18),9.7,40
+Montana,2021,Influenza and pneumonia (J09-J18),9.5,41
+Wisconsin,2021,Influenza and pneumonia (J09-J18),9.3,42
+New Hampshire,2021,Influenza and pneumonia (J09-J18),8.8,43
+Idaho,2021,Influenza and pneumonia (J09-J18),8.5,44
+Minnesota,2021,Influenza and pneumonia (J09-J18),6.9,45
+Utah,2021,Influenza and pneumonia (J09-J18),6.4,46
+Washington,2021,Influenza and pneumonia (J09-J18),6.4,46
+Vermont,2021,Influenza and pneumonia (J09-J18),5.9,48
+Alaska,2021,Influenza and pneumonia (J09-J18),5.7,49
+Oregon,2021,Influenza and pneumonia (J09-J18),5.3,50
+Colorado,2021,Influenza and pneumonia (J09-J18),5.0,51
+West Virginia,2021,Major cardiovascular diseases (I00-I78),399.3,1
+Mississippi,2021,Major cardiovascular diseases (I00-I78),398.1,2
+Alabama,2021,Major cardiovascular diseases (I00-I78),391.3,3
+Oklahoma,2021,Major cardiovascular diseases (I00-I78),371.2,4
+Arkansas,2021,Major cardiovascular diseases (I00-I78),368.5,5
+Louisiana,2021,Major cardiovascular diseases (I00-I78),347.8,6
+Michigan,2021,Major cardiovascular diseases (I00-I78),346.0,7
+Ohio,2021,Major cardiovascular diseases (I00-I78),343.8,8
+Tennessee,2021,Major cardiovascular diseases (I00-I78),342.4,9
+Kentucky,2021,Major cardiovascular diseases (I00-I78),333.3,10
+Florida,2021,Major cardiovascular diseases (I00-I78),326.2,11
+Missouri,2021,Major cardiovascular diseases (I00-I78),323.8,12
+Pennsylvania,2021,Major cardiovascular diseases (I00-I78),323.0,13
+Vermont,2021,Major cardiovascular diseases (I00-I78),316.6,14
+Maine,2021,Major cardiovascular diseases (I00-I78),315.6,15
+South Carolina,2021,Major cardiovascular diseases (I00-I78),313.8,16
+Delaware,2021,Major cardiovascular diseases (I00-I78),312.5,17
+Iowa,2021,Major cardiovascular diseases (I00-I78),310.2,18
+Nevada,2021,Major cardiovascular diseases (I00-I78),296.9,19
+Indiana,2021,Major cardiovascular diseases (I00-I78),295.2,20
+Montana,2021,Major cardiovascular diseases (I00-I78),287.9,21
+Kansas,2021,Major cardiovascular diseases (I00-I78),286.3,22
+Wisconsin,2021,Major cardiovascular diseases (I00-I78),281.7,23
+Illinois,2021,Major cardiovascular diseases (I00-I78),279.9,24
+Rhode Island,2021,Major cardiovascular diseases (I00-I78),279.1,25
+North Carolina,2021,Major cardiovascular diseases (I00-I78),275.1,26
+Maryland,2021,Major cardiovascular diseases (I00-I78),271.4,27
+Georgia,2021,Major cardiovascular diseases (I00-I78),271.1,28
+Arizona,2021,Major cardiovascular diseases (I00-I78),269.4,29
+New York,2021,Major cardiovascular diseases (I00-I78),268.6,30
+Hawaii,2021,Major cardiovascular diseases (I00-I78),267.1,31
+Oregon,2021,Major cardiovascular diseases (I00-I78),265.4,32
+New Hampshire,2021,Major cardiovascular diseases (I00-I78),262.9,33
+Nebraska,2021,Major cardiovascular diseases (I00-I78),262.2,34
+New Mexico,2021,Major cardiovascular diseases (I00-I78),260.9,35
+Virginia,2021,Major cardiovascular diseases (I00-I78),258.1,36
+New Jersey,2021,Major cardiovascular diseases (I00-I78),257.1,37
+South Dakota,2021,Major cardiovascular diseases (I00-I78),255.9,38
+District of Columbia,2021,Major cardiovascular diseases (I00-I78),254.6,39
+Wyoming,2021,Major cardiovascular diseases (I00-I78),245.7,40
+Connecticut,2021,Major cardiovascular diseases (I00-I78),242.6,41
+North Dakota,2021,Major cardiovascular diseases (I00-I78),238.6,42
+Idaho,2021,Major cardiovascular diseases (I00-I78),236.1,43
+California,2021,Major cardiovascular diseases (I00-I78),236.0,44
+Texas,2021,Major cardiovascular diseases (I00-I78),226.2,45
+Washington,2021,Major cardiovascular diseases (I00-I78),225.8,46
+Massachusetts,2021,Major cardiovascular diseases (I00-I78),220.9,47
+Minnesota,2021,Major cardiovascular diseases (I00-I78),215.0,48
+Colorado,2021,Major cardiovascular diseases (I00-I78),188.7,49
+Alaska,2021,Major cardiovascular diseases (I00-I78),187.1,50
+Utah,2021,Major cardiovascular diseases (I00-I78),164.4,51
+West Virginia,2021,Malignant neoplasms (C00-C97),270.3,1
+Maine,2021,Malignant neoplasms (C00-C97),246.7,2
+Kentucky,2021,Malignant neoplasms (C00-C97),227.3,3
+Mississippi,2021,Malignant neoplasms (C00-C97),224.3,4
+Vermont,2021,Malignant neoplasms (C00-C97),224.0,5
+Delaware,2021,Malignant neoplasms (C00-C97),217.1,6
+Florida,2021,Malignant neoplasms (C00-C97),215.5,7
+Arkansas,2021,Malignant neoplasms (C00-C97),215.3,8
+Pennsylvania,2021,Malignant neoplasms (C00-C97),213.4,9
+Missouri,2021,Malignant neoplasms (C00-C97),213.2,10
+Ohio,2021,Malignant neoplasms (C00-C97),212.9,11
+Michigan,2021,Malignant neoplasms (C00-C97),211.0,12
+Oklahoma,2021,Malignant neoplasms (C00-C97),209.9,13
+Tennessee,2021,Malignant neoplasms (C00-C97),207.6,14
+Alabama,2021,Malignant neoplasms (C00-C97),206.9,15
+Indiana,2021,Malignant neoplasms (C00-C97),205.5,16
+South Carolina,2021,Malignant neoplasms (C00-C97),204.1,17
+New Hampshire,2021,Malignant neoplasms (C00-C97),203.8,18
+Oregon,2021,Malignant neoplasms (C00-C97),202.4,19
+Louisiana,2021,Malignant neoplasms (C00-C97),200.0,20
+Wyoming,2021,Malignant neoplasms (C00-C97),198.9,21
+Iowa,2021,Malignant neoplasms (C00-C97),196.0,22
+Montana,2021,Malignant neoplasms (C00-C97),195.3,23
+South Dakota,2021,Malignant neoplasms (C00-C97),194.2,24
+Rhode Island,2021,Malignant neoplasms (C00-C97),193.0,25
+Wisconsin,2021,Malignant neoplasms (C00-C97),192.3,26
+North Carolina,2021,Malignant neoplasms (C00-C97),191.7,27
+Illinois,2021,Malignant neoplasms (C00-C97),186.3,28
+Kansas,2021,Malignant neoplasms (C00-C97),185.9,29
+Nebraska,2021,Malignant neoplasms (C00-C97),182.2,30
+Virginia,2021,Malignant neoplasms (C00-C97),181.9,31
+Connecticut,2021,Malignant neoplasms (C00-C97),181.0,32
+New Mexico,2021,Malignant neoplasms (C00-C97),180.6,33
+Massachusetts,2021,Malignant neoplasms (C00-C97),178.4,34
+Minnesota,2021,Malignant neoplasms (C00-C97),178.3,35
+Hawaii,2021,Malignant neoplasms (C00-C97),177.7,36
+Arizona,2021,Malignant neoplasms (C00-C97),176.1,37
+Washington,2021,Malignant neoplasms (C00-C97),175.1,38
+Maryland,2021,Malignant neoplasms (C00-C97),171.0,39
+Nevada,2021,Malignant neoplasms (C00-C97),169.1,40
+Georgia,2021,Malignant neoplasms (C00-C97),167.9,41
+New Jersey,2021,Malignant neoplasms (C00-C97),167.1,42
+North Dakota,2021,Malignant neoplasms (C00-C97),164.9,43
+Idaho,2021,Malignant neoplasms (C00-C97),164.7,44
+New York,2021,Malignant neoplasms (C00-C97),164.4,45
+California,2021,Malignant neoplasms (C00-C97),151.6,46
+Alaska,2021,Malignant neoplasms (C00-C97),149.2,47
+District of Columbia,2021,Malignant neoplasms (C00-C97),147.0,48
+Texas,2021,Malignant neoplasms (C00-C97),144.1,49
+Colorado,2021,Malignant neoplasms (C00-C97),138.6,50
+Utah,2021,Malignant neoplasms (C00-C97),104.6,51
+West Virginia,2022,COVID-19 (U07.1),104.6,1
+Kentucky,2022,COVID-19 (U07.1),90.5,2
+Oklahoma,2022,COVID-19 (U07.1),84.9,3
+Ohio,2022,COVID-19 (U07.1),79.4,4
+New Mexico,2022,COVID-19 (U07.1),78.8,5
+Mississippi,2022,COVID-19 (U07.1),78.2,6
+Tennessee,2022,COVID-19 (U07.1),76.6,7
+Alabama,2022,COVID-19 (U07.1),70.5,8
+Missouri,2022,COVID-19 (U07.1),69.9,9
+Kansas,2022,COVID-19 (U07.1),69.6,10
+Arkansas,2022,COVID-19 (U07.1),69.4,11
+Nevada,2022,COVID-19 (U07.1),69.2,12
+Pennsylvania,2022,COVID-19 (U07.1),67.4,13
+Indiana,2022,COVID-19 (U07.1),67.0,14
+South Carolina,2022,COVID-19 (U07.1),66.3,15
+Arizona,2022,COVID-19 (U07.1),62.6,16
+Delaware,2022,COVID-19 (U07.1),60.8,17
+Michigan,2022,COVID-19 (U07.1),59.5,18
+North Carolina,2022,COVID-19 (U07.1),58.7,19
+Illinois,2022,COVID-19 (U07.1),57.9,20
+Maine,2022,COVID-19 (U07.1),57.6,21
+New York,2022,COVID-19 (U07.1),56.6,22
+Connecticut,2022,COVID-19 (U07.1),55.8,23
+Florida,2022,COVID-19 (U07.1),54.7,24
+Virginia,2022,COVID-19 (U07.1),54.5,25
+Iowa,2022,COVID-19 (U07.1),53.6,26
+New Jersey,2022,COVID-19 (U07.1),53.4,27
+Georgia,2022,COVID-19 (U07.1),51.6,28
+Louisiana,2022,COVID-19 (U07.1),51.4,29
+Maryland,2022,COVID-19 (U07.1),50.1,30
+Wyoming,2022,COVID-19 (U07.1),50.1,30
+South Dakota,2022,COVID-19 (U07.1),49.8,32
+Rhode Island,2022,COVID-19 (U07.1),48.9,33
+Wisconsin,2022,COVID-19 (U07.1),48.8,34
+Texas,2022,COVID-19 (U07.1),48.5,35
+Montana,2022,COVID-19 (U07.1),46.0,36
+Massachusetts,2022,COVID-19 (U07.1),45.5,37
+Oregon,2022,COVID-19 (U07.1),44.9,38
+California,2022,COVID-19 (U07.1),44.8,39
+Nebraska,2022,COVID-19 (U07.1),44.4,40
+New Hampshire,2022,COVID-19 (U07.1),44.1,41
+Idaho,2022,COVID-19 (U07.1),42.4,42
+North Dakota,2022,COVID-19 (U07.1),42.3,43
+Minnesota,2022,COVID-19 (U07.1),40.2,44
+Colorado,2022,COVID-19 (U07.1),38.7,45
+Washington,2022,COVID-19 (U07.1),37.5,46
+Vermont,2022,COVID-19 (U07.1),36.8,47
+Alaska,2022,COVID-19 (U07.1),36.0,48
+District of Columbia,2022,COVID-19 (U07.1),33.6,49
+Hawaii,2022,COVID-19 (U07.1),30.8,50
+Utah,2022,COVID-19 (U07.1),28.7,51
+West Virginia,2022,Influenza and pneumonia (J09-J18),30.1,1
+Mississippi,2022,Influenza and pneumonia (J09-J18),25.9,2
+Arkansas,2022,Influenza and pneumonia (J09-J18),21.4,3
+New York,2022,Influenza and pneumonia (J09-J18),20.7,4
+Maine,2022,Influenza and pneumonia (J09-J18),20.3,5
+Kentucky,2022,Influenza and pneumonia (J09-J18),19.7,6
+Hawaii,2022,Influenza and pneumonia (J09-J18),19.5,7
+Alabama,2022,Influenza and pneumonia (J09-J18),18.9,8
+Tennessee,2022,Influenza and pneumonia (J09-J18),18.9,8
+Nevada,2022,Influenza and pneumonia (J09-J18),17.9,10
+Missouri,2022,Influenza and pneumonia (J09-J18),17.8,11
+New Mexico,2022,Influenza and pneumonia (J09-J18),17.3,12
+Kansas,2022,Influenza and pneumonia (J09-J18),16.5,13
+Oklahoma,2022,Influenza and pneumonia (J09-J18),16.3,14
+Ohio,2022,Influenza and pneumonia (J09-J18),16.2,15
+Illinois,2022,Influenza and pneumonia (J09-J18),16.0,16
+North Dakota,2022,Influenza and pneumonia (J09-J18),16.0,16
+Iowa,2022,Influenza and pneumonia (J09-J18),15.6,18
+Pennsylvania,2022,Influenza and pneumonia (J09-J18),15.6,18
+Connecticut,2022,Influenza and pneumonia (J09-J18),15.5,20
+Nebraska,2022,Influenza and pneumonia (J09-J18),14.6,21
+Michigan,2022,Influenza and pneumonia (J09-J18),14.4,22
+Delaware,2022,Influenza and pneumonia (J09-J18),14.3,23
+South Dakota,2022,Influenza and pneumonia (J09-J18),14.3,23
+North Carolina,2022,Influenza and pneumonia (J09-J18),14.2,25
+Wyoming,2022,Influenza and pneumonia (J09-J18),14.1,26
+California,2022,Influenza and pneumonia (J09-J18),13.6,27
+Massachusetts,2022,Influenza and pneumonia (J09-J18),13.4,28
+South Carolina,2022,Influenza and pneumonia (J09-J18),13.2,29
+Arizona,2022,Influenza and pneumonia (J09-J18),13.1,30
+Florida,2022,Influenza and pneumonia (J09-J18),13.0,31
+Indiana,2022,Influenza and pneumonia (J09-J18),13.0,31
+Louisiana,2022,Influenza and pneumonia (J09-J18),12.8,33
+New Jersey,2022,Influenza and pneumonia (J09-J18),12.4,34
+Virginia,2022,Influenza and pneumonia (J09-J18),12.3,35
+Georgia,2022,Influenza and pneumonia (J09-J18),12.2,36
+New Hampshire,2022,Influenza and pneumonia (J09-J18),11.7,37
+Maryland,2022,Influenza and pneumonia (J09-J18),11.5,38
+Vermont,2022,Influenza and pneumonia (J09-J18),11.0,39
+Wisconsin,2022,Influenza and pneumonia (J09-J18),10.8,40
+Idaho,2022,Influenza and pneumonia (J09-J18),10.4,41
+Washington,2022,Influenza and pneumonia (J09-J18),10.3,42
+Alaska,2022,Influenza and pneumonia (J09-J18),10.2,43
+Montana,2022,Influenza and pneumonia (J09-J18),10.1,44
+Texas,2022,Influenza and pneumonia (J09-J18),10.1,44
+Minnesota,2022,Influenza and pneumonia (J09-J18),9.2,46
+Oregon,2022,Influenza and pneumonia (J09-J18),8.7,47
+District of Columbia,2022,Influenza and pneumonia (J09-J18),8.6,48
+Rhode Island,2022,Influenza and pneumonia (J09-J18),8.3,49
+Colorado,2022,Influenza and pneumonia (J09-J18),8.0,50
+Utah,2022,Influenza and pneumonia (J09-J18),7.9,51
+Mississippi,2022,Major cardiovascular diseases (I00-I78),396.4,1
+West Virginia,2022,Major cardiovascular diseases (I00-I78),394.8,2
+Alabama,2022,Major cardiovascular diseases (I00-I78),384.0,3
+Oklahoma,2022,Major cardiovascular diseases (I00-I78),370.0,4
+Arkansas,2022,Major cardiovascular diseases (I00-I78),366.2,5
+Michigan,2022,Major cardiovascular diseases (I00-I78),352.6,6
+Tennessee,2022,Major cardiovascular diseases (I00-I78),344.5,7
+Louisiana,2022,Major cardiovascular diseases (I00-I78),342.2,8
+Ohio,2022,Major cardiovascular diseases (I00-I78),340.2,9
+Kentucky,2022,Major cardiovascular diseases (I00-I78),332.9,10
+Missouri,2022,Major cardiovascular diseases (I00-I78),331.0,11
+Maine,2022,Major cardiovascular diseases (I00-I78),328.9,12
+Pennsylvania,2022,Major cardiovascular diseases (I00-I78),323.3,13
+Florida,2022,Major cardiovascular diseases (I00-I78),321.5,14
+Delaware,2022,Major cardiovascular diseases (I00-I78),316.1,15
+Iowa,2022,Major cardiovascular diseases (I00-I78),312.5,16
+South Carolina,2022,Major cardiovascular diseases (I00-I78),308.3,17
+Vermont,2022,Major cardiovascular diseases (I00-I78),305.2,18
+Nevada,2022,Major cardiovascular diseases (I00-I78),297.3,19
+Indiana,2022,Major cardiovascular diseases (I00-I78),296.1,20
+Kansas,2022,Major cardiovascular diseases (I00-I78),293.0,21
+Wisconsin,2022,Major cardiovascular diseases (I00-I78),290.7,22
+Rhode Island,2022,Major cardiovascular diseases (I00-I78),288.6,23
+Illinois,2022,Major cardiovascular diseases (I00-I78),286.0,24
+Hawaii,2022,Major cardiovascular diseases (I00-I78),282.9,25
+North Carolina,2022,Major cardiovascular diseases (I00-I78),281.6,26
+Oregon,2022,Major cardiovascular diseases (I00-I78),279.5,27
+Montana,2022,Major cardiovascular diseases (I00-I78),279.1,28
+New York,2022,Major cardiovascular diseases (I00-I78),274.1,29
+New Mexico,2022,Major cardiovascular diseases (I00-I78),272.6,30
+New Hampshire,2022,Major cardiovascular diseases (I00-I78),272.3,31
+Maryland,2022,Major cardiovascular diseases (I00-I78),270.0,32
+South Dakota,2022,Major cardiovascular diseases (I00-I78),267.7,33
+Arizona,2022,Major cardiovascular diseases (I00-I78),267.1,34
+Nebraska,2022,Major cardiovascular diseases (I00-I78),266.9,35
+Georgia,2022,Major cardiovascular diseases (I00-I78),264.8,36
+Virginia,2022,Major cardiovascular diseases (I00-I78),262.7,37
+New Jersey,2022,Major cardiovascular diseases (I00-I78),258.8,38
+North Dakota,2022,Major cardiovascular diseases (I00-I78),256.9,39
+Connecticut,2022,Major cardiovascular diseases (I00-I78),250.7,40
+Wyoming,2022,Major cardiovascular diseases (I00-I78),250.1,41
+District of Columbia,2022,Major cardiovascular diseases (I00-I78),245.6,42
+California,2022,Major cardiovascular diseases (I00-I78),240.8,43
+Idaho,2022,Major cardiovascular diseases (I00-I78),234.0,44
+Washington,2022,Major cardiovascular diseases (I00-I78),231.8,45
+Massachusetts,2022,Major cardiovascular diseases (I00-I78),229.7,46
+Minnesota,2022,Major cardiovascular diseases (I00-I78),225.6,47
+Texas,2022,Major cardiovascular diseases (I00-I78),223.0,48
+Colorado,2022,Major cardiovascular diseases (I00-I78),192.7,49
+Alaska,2022,Major cardiovascular diseases (I00-I78),181.7,50
+Utah,2022,Major cardiovascular diseases (I00-I78),170.9,51
+West Virginia,2022,Malignant neoplasms (C00-C97),263.6,1
+Maine,2022,Malignant neoplasms (C00-C97),247.4,2
+Delaware,2022,Malignant neoplasms (C00-C97),233.0,3
+Vermont,2022,Malignant neoplasms (C00-C97),229.5,4
+Kentucky,2022,Malignant neoplasms (C00-C97),228.3,5
+Mississippi,2022,Malignant neoplasms (C00-C97),226.7,6
+Arkansas,2022,Malignant neoplasms (C00-C97),218.0,7
+Pennsylvania,2022,Malignant neoplasms (C00-C97),213.1,8
+Missouri,2022,Malignant neoplasms (C00-C97),211.6,9
+Florida,2022,Malignant neoplasms (C00-C97),211.4,10
+Michigan,2022,Malignant neoplasms (C00-C97),209.6,11
+Ohio,2022,Malignant neoplasms (C00-C97),209.4,12
+South Carolina,2022,Malignant neoplasms (C00-C97),208.5,13
+New Hampshire,2022,Malignant neoplasms (C00-C97),208.4,14
+Oklahoma,2022,Malignant neoplasms (C00-C97),208.4,14
+Tennessee,2022,Malignant neoplasms (C00-C97),207.4,16
+Alabama,2022,Malignant neoplasms (C00-C97),203.5,17
+Indiana,2022,Malignant neoplasms (C00-C97),203.0,18
+Louisiana,2022,Malignant neoplasms (C00-C97),200.3,19
+Oregon,2022,Malignant neoplasms (C00-C97),200.1,20
+Montana,2022,Malignant neoplasms (C00-C97),199.0,21
+Wisconsin,2022,Malignant neoplasms (C00-C97),197.8,22
+Iowa,2022,Malignant neoplasms (C00-C97),196.4,23
+Rhode Island,2022,Malignant neoplasms (C00-C97),191.2,24
+North Carolina,2022,Malignant neoplasms (C00-C97),190.8,25
+Kansas,2022,Malignant neoplasms (C00-C97),187.7,26
+South Dakota,2022,Malignant neoplasms (C00-C97),187.4,27
+Wyoming,2022,Malignant neoplasms (C00-C97),186.5,28
+Illinois,2022,Malignant neoplasms (C00-C97),186.4,29
+Connecticut,2022,Malignant neoplasms (C00-C97),183.6,30
+Virginia,2022,Malignant neoplasms (C00-C97),182.4,31
+Hawaii,2022,Malignant neoplasms (C00-C97),181.5,32
+Minnesota,2022,Malignant neoplasms (C00-C97),179.9,33
+Arizona,2022,Malignant neoplasms (C00-C97),179.0,34
+Massachusetts,2022,Malignant neoplasms (C00-C97),178.1,35
+Nebraska,2022,Malignant neoplasms (C00-C97),177.3,36
+Maryland,2022,Malignant neoplasms (C00-C97),175.5,37
+New Mexico,2022,Malignant neoplasms (C00-C97),172.5,38
+Washington,2022,Malignant neoplasms (C00-C97),172.5,38
+Nevada,2022,Malignant neoplasms (C00-C97),170.6,40
+Georgia,2022,Malignant neoplasms (C00-C97),167.7,41
+New York,2022,Malignant neoplasms (C00-C97),166.0,42
+New Jersey,2022,Malignant neoplasms (C00-C97),165.5,43
+Idaho,2022,Malignant neoplasms (C00-C97),161.8,44
+North Dakota,2022,Malignant neoplasms (C00-C97),155.8,45
+California,2022,Malignant neoplasms (C00-C97),154.9,46
+Alaska,2022,Malignant neoplasms (C00-C97),146.7,47
+Texas,2022,Malignant neoplasms (C00-C97),144.5,48
+District of Columbia,2022,Malignant neoplasms (C00-C97),143.3,49
+Colorado,2022,Malignant neoplasms (C00-C97),142.5,50
+Utah,2022,Malignant neoplasms (C00-C97),103.6,51
+West Virginia,2023,COVID-19 (U07.1),27.8,1
+Kentucky,2023,COVID-19 (U07.1),23.2,2
+Maine,2023,COVID-19 (U07.1),22.6,3
+New Mexico,2023,COVID-19 (U07.1),20.4,4
+Tennessee,2023,COVID-19 (U07.1),19.7,5
+Mississippi,2023,COVID-19 (U07.1),18.9,6
+Pennsylvania,2023,COVID-19 (U07.1),18.8,7
+Vermont,2023,COVID-19 (U07.1),18.7,8
+Ohio,2023,COVID-19 (U07.1),18.5,9
+Alabama,2023,COVID-19 (U07.1),18.1,10
+New Hampshire,2023,COVID-19 (U07.1),18.0,11
+Missouri,2023,COVID-19 (U07.1),17.9,12
+Oklahoma,2023,COVID-19 (U07.1),17.7,13
+South Carolina,2023,COVID-19 (U07.1),17.6,14
+Kansas,2023,COVID-19 (U07.1),16.9,15
+Massachusetts,2023,COVID-19 (U07.1),16.9,15
+South Dakota,2023,COVID-19 (U07.1),16.8,17
+Indiana,2023,COVID-19 (U07.1),16.6,18
+Arkansas,2023,COVID-19 (U07.1),16.5,19
+Iowa,2023,COVID-19 (U07.1),16.4,20
+Florida,2023,COVID-19 (U07.1),16.3,21
+North Carolina,2023,COVID-19 (U07.1),16.3,21
+Michigan,2023,COVID-19 (U07.1),16.2,23
+Wyoming,2023,COVID-19 (U07.1),15.9,24
+Delaware,2023,COVID-19 (U07.1),15.8,25
+Virginia,2023,COVID-19 (U07.1),15.7,26
+Minnesota,2023,COVID-19 (U07.1),15.5,27
+New York,2023,COVID-19 (U07.1),15.5,27
+Montana,2023,COVID-19 (U07.1),15.4,29
+Connecticut,2023,COVID-19 (U07.1),15.3,30
+Oregon,2023,COVID-19 (U07.1),15.1,31
+Maryland,2023,COVID-19 (U07.1),14.8,32
+Nebraska,2023,COVID-19 (U07.1),14.2,33
+New Jersey,2023,COVID-19 (U07.1),14.1,34
+Wisconsin,2023,COVID-19 (U07.1),13.9,35
+North Dakota,2023,COVID-19 (U07.1),13.8,36
+Illinois,2023,COVID-19 (U07.1),13.3,37
+Arizona,2023,COVID-19 (U07.1),12.9,38
+Nevada,2023,COVID-19 (U07.1),12.9,38
+Rhode Island,2023,COVID-19 (U07.1),12.7,40
+California,2023,COVID-19 (U07.1),12.6,41
+Louisiana,2023,COVID-19 (U07.1),12.6,41
+Washington,2023,COVID-19 (U07.1),12.4,43
+Georgia,2023,COVID-19 (U07.1),12.1,44
+Hawaii,2023,COVID-19 (U07.1),11.7,45
+Colorado,2023,COVID-19 (U07.1),10.7,46
+Texas,2023,COVID-19 (U07.1),10.6,47
+Idaho,2023,COVID-19 (U07.1),10.2,48
+District of Columbia,2023,COVID-19 (U07.1),9.0,49
+Alaska,2023,COVID-19 (U07.1),7.6,50
+Utah,2023,COVID-19 (U07.1),7.4,51
+West Virginia,2023,Influenza and pneumonia (J09-J18),24.8,1
+Mississippi,2023,Influenza and pneumonia (J09-J18),22.0,2
+New York,2023,Influenza and pneumonia (J09-J18),20.5,3
+Arkansas,2023,Influenza and pneumonia (J09-J18),20.1,4
+Hawaii,2023,Influenza and pneumonia (J09-J18),19.0,5
+Alabama,2023,Influenza and pneumonia (J09-J18),18.8,6
+Tennessee,2023,Influenza and pneumonia (J09-J18),18.0,7
+New Mexico,2023,Influenza and pneumonia (J09-J18),17.7,8
+Maine,2023,Influenza and pneumonia (J09-J18),17.4,9
+Connecticut,2023,Influenza and pneumonia (J09-J18),16.6,10
+Nevada,2023,Influenza and pneumonia (J09-J18),16.5,11
+Kentucky,2023,Influenza and pneumonia (J09-J18),16.3,12
+Missouri,2023,Influenza and pneumonia (J09-J18),15.8,13
+Pennsylvania,2023,Influenza and pneumonia (J09-J18),15.4,14
+Oklahoma,2023,Influenza and pneumonia (J09-J18),15.2,15
+North Carolina,2023,Influenza and pneumonia (J09-J18),14.8,16
+Ohio,2023,Influenza and pneumonia (J09-J18),14.8,16
+Illinois,2023,Influenza and pneumonia (J09-J18),14.5,18
+Iowa,2023,Influenza and pneumonia (J09-J18),14.3,19
+Kansas,2023,Influenza and pneumonia (J09-J18),14.3,19
+South Dakota,2023,Influenza and pneumonia (J09-J18),14.1,21
+California,2023,Influenza and pneumonia (J09-J18),13.8,22
+North Dakota,2023,Influenza and pneumonia (J09-J18),13.8,22
+Michigan,2023,Influenza and pneumonia (J09-J18),13.7,24
+Massachusetts,2023,Influenza and pneumonia (J09-J18),13.2,25
+Arizona,2023,Influenza and pneumonia (J09-J18),12.8,26
+Florida,2023,Influenza and pneumonia (J09-J18),12.8,26
+Wyoming,2023,Influenza and pneumonia (J09-J18),12.8,26
+South Carolina,2023,Influenza and pneumonia (J09-J18),12.5,29
+Louisiana,2023,Influenza and pneumonia (J09-J18),12.3,30
+Indiana,2023,Influenza and pneumonia (J09-J18),12.2,31
+Nebraska,2023,Influenza and pneumonia (J09-J18),11.9,32
+New Hampshire,2023,Influenza and pneumonia (J09-J18),11.9,32
+New Jersey,2023,Influenza and pneumonia (J09-J18),11.8,34
+Georgia,2023,Influenza and pneumonia (J09-J18),11.6,35
+Delaware,2023,Influenza and pneumonia (J09-J18),11.4,36
+Maryland,2023,Influenza and pneumonia (J09-J18),11.2,37
+Virginia,2023,Influenza and pneumonia (J09-J18),11.0,38
+Montana,2023,Influenza and pneumonia (J09-J18),10.9,39
+Rhode Island,2023,Influenza and pneumonia (J09-J18),10.6,40
+Wisconsin,2023,Influenza and pneumonia (J09-J18),10.5,41
+Vermont,2023,Influenza and pneumonia (J09-J18),10.2,42
+Texas,2023,Influenza and pneumonia (J09-J18),10.0,43
+Washington,2023,Influenza and pneumonia (J09-J18),9.5,44
+Alaska,2023,Influenza and pneumonia (J09-J18),8.3,45
+Minnesota,2023,Influenza and pneumonia (J09-J18),8.1,46
+District of Columbia,2023,Influenza and pneumonia (J09-J18),8.0,47
+Idaho,2023,Influenza and pneumonia (J09-J18),7.7,48
+Oregon,2023,Influenza and pneumonia (J09-J18),7.1,49
+Utah,2023,Influenza and pneumonia (J09-J18),7.1,49
+Colorado,2023,Influenza and pneumonia (J09-J18),6.3,51
+West Virginia,2023,Major cardiovascular diseases (I00-I78),383.7,1
+Mississippi,2023,Major cardiovascular diseases (I00-I78),380.2,2
+Alabama,2023,Major cardiovascular diseases (I00-I78),372.9,3
+Arkansas,2023,Major cardiovascular diseases (I00-I78),360.5,4
+Oklahoma,2023,Major cardiovascular diseases (I00-I78),353.8,5
+Michigan,2023,Major cardiovascular diseases (I00-I78),341.5,6
+Louisiana,2023,Major cardiovascular diseases (I00-I78),330.9,7
+Tennessee,2023,Major cardiovascular diseases (I00-I78),327.6,8
+Delaware,2023,Major cardiovascular diseases (I00-I78),322.4,9
+Maine,2023,Major cardiovascular diseases (I00-I78),321.8,10
+Ohio,2023,Major cardiovascular diseases (I00-I78),321.5,11
+Florida,2023,Major cardiovascular diseases (I00-I78),315.9,12
+Kentucky,2023,Major cardiovascular diseases (I00-I78),312.3,13
+Missouri,2023,Major cardiovascular diseases (I00-I78),312.1,14
+Iowa,2023,Major cardiovascular diseases (I00-I78),309.6,15
+Pennsylvania,2023,Major cardiovascular diseases (I00-I78),308.9,16
+South Carolina,2023,Major cardiovascular diseases (I00-I78),303.6,17
+Indiana,2023,Major cardiovascular diseases (I00-I78),291.0,18
+Wisconsin,2023,Major cardiovascular diseases (I00-I78),285.6,19
+New Mexico,2023,Major cardiovascular diseases (I00-I78),284.6,20
+Rhode Island,2023,Major cardiovascular diseases (I00-I78),284.6,20
+Kansas,2023,Major cardiovascular diseases (I00-I78),283.3,22
+Vermont,2023,Major cardiovascular diseases (I00-I78),282.3,23
+Nevada,2023,Major cardiovascular diseases (I00-I78),281.5,24
+Illinois,2023,Major cardiovascular diseases (I00-I78),278.7,25
+New Hampshire,2023,Major cardiovascular diseases (I00-I78),276.0,26
+Montana,2023,Major cardiovascular diseases (I00-I78),275.3,27
+Hawaii,2023,Major cardiovascular diseases (I00-I78),272.4,28
+North Carolina,2023,Major cardiovascular diseases (I00-I78),271.9,29
+New York,2023,Major cardiovascular diseases (I00-I78),265.4,30
+Oregon,2023,Major cardiovascular diseases (I00-I78),265.3,31
+Arizona,2023,Major cardiovascular diseases (I00-I78),263.7,32
+Nebraska,2023,Major cardiovascular diseases (I00-I78),262.8,33
+Maryland,2023,Major cardiovascular diseases (I00-I78),259.5,34
+South Dakota,2023,Major cardiovascular diseases (I00-I78),257.3,35
+Virginia,2023,Major cardiovascular diseases (I00-I78),257.2,36
+Georgia,2023,Major cardiovascular diseases (I00-I78),256.8,37
+North Dakota,2023,Major cardiovascular diseases (I00-I78),252.6,38
+Wyoming,2023,Major cardiovascular diseases (I00-I78),247.7,39
+New Jersey,2023,Major cardiovascular diseases (I00-I78),245.2,40
+Connecticut,2023,Major cardiovascular diseases (I00-I78),244.1,41
+California,2023,Major cardiovascular diseases (I00-I78),234.0,42
+Idaho,2023,Major cardiovascular diseases (I00-I78),225.0,43
+Massachusetts,2023,Major cardiovascular diseases (I00-I78),222.2,44
+Washington,2023,Major cardiovascular diseases (I00-I78),219.0,45
+Minnesota,2023,Major cardiovascular diseases (I00-I78),218.4,46
+Texas,2023,Major cardiovascular diseases (I00-I78),216.7,47
+District of Columbia,2023,Major cardiovascular diseases (I00-I78),211.5,48
+Colorado,2023,Major cardiovascular diseases (I00-I78),188.8,49
+Alaska,2023,Major cardiovascular diseases (I00-I78),169.6,50
+Utah,2023,Major cardiovascular diseases (I00-I78),166.2,51
+West Virginia,2023,Malignant neoplasms (C00-C97),261.0,1
+Maine,2023,Malignant neoplasms (C00-C97),246.3,2
+Kentucky,2023,Malignant neoplasms (C00-C97),234.6,3
+Vermont,2023,Malignant neoplasms (C00-C97),229.2,4
+Mississippi,2023,Malignant neoplasms (C00-C97),221.9,5
+Delaware,2023,Malignant neoplasms (C00-C97),220.4,6
+Arkansas,2023,Malignant neoplasms (C00-C97),216.9,7
+Pennsylvania,2023,Malignant neoplasms (C00-C97),214.5,8
+New Hampshire,2023,Malignant neoplasms (C00-C97),213.3,9
+Missouri,2023,Malignant neoplasms (C00-C97),211.9,10
+Florida,2023,Malignant neoplasms (C00-C97),210.8,11
+Ohio,2023,Malignant neoplasms (C00-C97),210.6,12
+Tennessee,2023,Malignant neoplasms (C00-C97),210.0,13
+Michigan,2023,Malignant neoplasms (C00-C97),208.4,14
+South Carolina,2023,Malignant neoplasms (C00-C97),207.6,15
+Alabama,2023,Malignant neoplasms (C00-C97),206.9,16
+Oklahoma,2023,Malignant neoplasms (C00-C97),204.4,17
+Louisiana,2023,Malignant neoplasms (C00-C97),203.3,18
+Indiana,2023,Malignant neoplasms (C00-C97),202.7,19
+Iowa,2023,Malignant neoplasms (C00-C97),199.8,20
+Wisconsin,2023,Malignant neoplasms (C00-C97),199.8,20
+Rhode Island,2023,Malignant neoplasms (C00-C97),198.8,22
+Oregon,2023,Malignant neoplasms (C00-C97),198.2,23
+Montana,2023,Malignant neoplasms (C00-C97),194.8,24
+North Carolina,2023,Malignant neoplasms (C00-C97),193.1,25
+South Dakota,2023,Malignant neoplasms (C00-C97),190.8,26
+Kansas,2023,Malignant neoplasms (C00-C97),189.3,27
+Illinois,2023,Malignant neoplasms (C00-C97),187.0,28
+Nebraska,2023,Malignant neoplasms (C00-C97),185.6,29
+Virginia,2023,Malignant neoplasms (C00-C97),183.2,30
+Wyoming,2023,Malignant neoplasms (C00-C97),183.2,30
+Connecticut,2023,Malignant neoplasms (C00-C97),182.1,32
+Minnesota,2023,Malignant neoplasms (C00-C97),180.7,33
+Massachusetts,2023,Malignant neoplasms (C00-C97),180.4,34
+New Mexico,2023,Malignant neoplasms (C00-C97),179.8,35
+Hawaii,2023,Malignant neoplasms (C00-C97),179.5,36
+Maryland,2023,Malignant neoplasms (C00-C97),177.1,37
+Washington,2023,Malignant neoplasms (C00-C97),175.6,38
+Arizona,2023,Malignant neoplasms (C00-C97),175.5,39
+Nevada,2023,Malignant neoplasms (C00-C97),174.4,40
+North Dakota,2023,Malignant neoplasms (C00-C97),172.0,41
+Idaho,2023,Malignant neoplasms (C00-C97),170.0,42
+Georgia,2023,Malignant neoplasms (C00-C97),167.8,43
+New York,2023,Malignant neoplasms (C00-C97),164.9,44
+New Jersey,2023,Malignant neoplasms (C00-C97),164.5,45
+California,2023,Malignant neoplasms (C00-C97),155.1,46
+Alaska,2023,Malignant neoplasms (C00-C97),145.9,47
+Texas,2023,Malignant neoplasms (C00-C97),145.0,48
+Colorado,2023,Malignant neoplasms (C00-C97),143.6,49
+District of Columbia,2023,Malignant neoplasms (C00-C97),132.6,50
+Utah,2023,Malignant neoplasms (C00-C97),109.1,51
+West Virginia,2024,COVID-19 (U07.1),16.9,1
+Maine,2024,COVID-19 (U07.1),15.2,2
+Kentucky,2024,COVID-19 (U07.1),13.8,3
+Mississippi,2024,COVID-19 (U07.1),13.7,4
+Delaware,2024,COVID-19 (U07.1),13.4,5
+New Mexico,2024,COVID-19 (U07.1),12.3,6
+Wyoming,2024,COVID-19 (U07.1),12.3,6
+Vermont,2024,COVID-19 (U07.1),12.2,8
+Pennsylvania,2024,COVID-19 (U07.1),12.0,9
+Arkansas,2024,COVID-19 (U07.1),11.7,10
+Oklahoma,2024,COVID-19 (U07.1),11.5,11
+Connecticut,2024,COVID-19 (U07.1),11.4,12
+South Dakota,2024,COVID-19 (U07.1),11.4,12
+Montana,2024,COVID-19 (U07.1),11.2,14
+New Hampshire,2024,COVID-19 (U07.1),11.1,15
+Alabama,2024,COVID-19 (U07.1),11.0,16
+Iowa,2024,COVID-19 (U07.1),11.0,16
+Tennessee,2024,COVID-19 (U07.1),10.9,18
+Kansas,2024,COVID-19 (U07.1),10.7,19
+South Carolina,2024,COVID-19 (U07.1),10.7,19
+Ohio,2024,COVID-19 (U07.1),10.6,21
+Florida,2024,COVID-19 (U07.1),10.5,22
+North Carolina,2024,COVID-19 (U07.1),10.3,23
+Indiana,2024,COVID-19 (U07.1),10.2,24
+Missouri,2024,COVID-19 (U07.1),10.2,24
+Virginia,2024,COVID-19 (U07.1),10.1,26
+Hawaii,2024,COVID-19 (U07.1),9.8,27
+Massachusetts,2024,COVID-19 (U07.1),9.8,27
+Michigan,2024,COVID-19 (U07.1),9.6,29
+New York,2024,COVID-19 (U07.1),9.6,29
+Nebraska,2024,COVID-19 (U07.1),9.5,31
+New Jersey,2024,COVID-19 (U07.1),9.3,32
+Maryland,2024,COVID-19 (U07.1),9.1,33
+Minnesota,2024,COVID-19 (U07.1),9.1,33
+Oregon,2024,COVID-19 (U07.1),9.1,33
+Rhode Island,2024,COVID-19 (U07.1),9.1,33
+Arizona,2024,COVID-19 (U07.1),8.6,37
+North Dakota,2024,COVID-19 (U07.1),8.5,38
+Wisconsin,2024,COVID-19 (U07.1),8.3,39
+Louisiana,2024,COVID-19 (U07.1),8.2,40
+Illinois,2024,COVID-19 (U07.1),8.1,41
+Georgia,2024,COVID-19 (U07.1),8.0,42
+Washington,2024,COVID-19 (U07.1),7.9,43
+Alaska,2024,COVID-19 (U07.1),7.7,44
+California,2024,COVID-19 (U07.1),7.6,45
+Idaho,2024,COVID-19 (U07.1),7.4,46
+Nevada,2024,COVID-19 (U07.1),7.3,47
+Colorado,2024,COVID-19 (U07.1),6.3,48
+Texas,2024,COVID-19 (U07.1),6.1,49
+District of Columbia,2024,COVID-19 (U07.1),5.6,50
+Utah,2024,COVID-19 (U07.1),4.6,51
+West Virginia,2024,Influenza and pneumonia (J09-J18),27.2,1
+Mississippi,2024,Influenza and pneumonia (J09-J18),23.8,2
+Arkansas,2024,Influenza and pneumonia (J09-J18),21.7,3
+New York,2024,Influenza and pneumonia (J09-J18),20.9,4
+Connecticut,2024,Influenza and pneumonia (J09-J18),19.5,5
+Tennessee,2024,Influenza and pneumonia (J09-J18),18.8,6
+Alabama,2024,Influenza and pneumonia (J09-J18),18.5,7
+New Mexico,2024,Influenza and pneumonia (J09-J18),18.3,8
+Pennsylvania,2024,Influenza and pneumonia (J09-J18),17.5,9
+Hawaii,2024,Influenza and pneumonia (J09-J18),17.3,10
+South Dakota,2024,Influenza and pneumonia (J09-J18),17.3,10
+Nevada,2024,Influenza and pneumonia (J09-J18),17.0,12
+Missouri,2024,Influenza and pneumonia (J09-J18),16.7,13
+Oklahoma,2024,Influenza and pneumonia (J09-J18),16.6,14
+Delaware,2024,Influenza and pneumonia (J09-J18),16.4,15
+Iowa,2024,Influenza and pneumonia (J09-J18),16.4,15
+Kentucky,2024,Influenza and pneumonia (J09-J18),16.1,17
+Maine,2024,Influenza and pneumonia (J09-J18),15.8,18
+Kansas,2024,Influenza and pneumonia (J09-J18),15.5,19
+North Carolina,2024,Influenza and pneumonia (J09-J18),15.4,20
+Illinois,2024,Influenza and pneumonia (J09-J18),15.2,21
+Ohio,2024,Influenza and pneumonia (J09-J18),15.1,22
+Massachusetts,2024,Influenza and pneumonia (J09-J18),14.8,23
+Nebraska,2024,Influenza and pneumonia (J09-J18),14.8,23
+California,2024,Influenza and pneumonia (J09-J18),14.0,25
+Michigan,2024,Influenza and pneumonia (J09-J18),13.9,26
+Indiana,2024,Influenza and pneumonia (J09-J18),13.8,27
+Louisiana,2024,Influenza and pneumonia (J09-J18),13.8,27
+Arizona,2024,Influenza and pneumonia (J09-J18),13.3,29
+Florida,2024,Influenza and pneumonia (J09-J18),13.2,30
+New Jersey,2024,Influenza and pneumonia (J09-J18),13.0,31
+North Dakota,2024,Influenza and pneumonia (J09-J18),12.7,32
+Rhode Island,2024,Influenza and pneumonia (J09-J18),12.7,32
+New Hampshire,2024,Influenza and pneumonia (J09-J18),12.6,34
+Vermont,2024,Influenza and pneumonia (J09-J18),12.5,35
+Wyoming,2024,Influenza and pneumonia (J09-J18),12.4,36
+South Carolina,2024,Influenza and pneumonia (J09-J18),12.1,37
+Montana,2024,Influenza and pneumonia (J09-J18),11.9,38
+Virginia,2024,Influenza and pneumonia (J09-J18),11.9,38
+Georgia,2024,Influenza and pneumonia (J09-J18),11.6,40
+Maryland,2024,Influenza and pneumonia (J09-J18),11.6,40
+Texas,2024,Influenza and pneumonia (J09-J18),10.6,42
+Wisconsin,2024,Influenza and pneumonia (J09-J18),10.3,43
+Washington,2024,Influenza and pneumonia (J09-J18),9.6,44
+Alaska,2024,Influenza and pneumonia (J09-J18),9.5,45
+Idaho,2024,Influenza and pneumonia (J09-J18),8.5,46
+Minnesota,2024,Influenza and pneumonia (J09-J18),8.5,46
+Utah,2024,Influenza and pneumonia (J09-J18),8.5,46
+Oregon,2024,Influenza and pneumonia (J09-J18),8.1,49
+District of Columbia,2024,Influenza and pneumonia (J09-J18),6.8,50
+Colorado,2024,Influenza and pneumonia (J09-J18),6.4,51
+West Virginia,2024,Major cardiovascular diseases (I00-I78),394.3,1
+Mississippi,2024,Major cardiovascular diseases (I00-I78),388.1,2
+Alabama,2024,Major cardiovascular diseases (I00-I78),372.5,3
+Oklahoma,2024,Major cardiovascular diseases (I00-I78),367.9,4
+Arkansas,2024,Major cardiovascular diseases (I00-I78),364.5,5
+Louisiana,2024,Major cardiovascular diseases (I00-I78),344.6,6
+Michigan,2024,Major cardiovascular diseases (I00-I78),342.8,7
+Tennessee,2024,Major cardiovascular diseases (I00-I78),329.2,8
+Ohio,2024,Major cardiovascular diseases (I00-I78),328.0,9
+Delaware,2024,Major cardiovascular diseases (I00-I78),324.0,10
+Maine,2024,Major cardiovascular diseases (I00-I78),321.5,11
+Kentucky,2024,Major cardiovascular diseases (I00-I78),315.5,12
+Missouri,2024,Major cardiovascular diseases (I00-I78),314.0,13
+Florida,2024,Major cardiovascular diseases (I00-I78),310.8,14
+South Carolina,2024,Major cardiovascular diseases (I00-I78),306.2,15
+Iowa,2024,Major cardiovascular diseases (I00-I78),305.8,16
+Pennsylvania,2024,Major cardiovascular diseases (I00-I78),304.4,17
+Vermont,2024,Major cardiovascular diseases (I00-I78),297.3,18
+Indiana,2024,Major cardiovascular diseases (I00-I78),292.3,19
+Hawaii,2024,Major cardiovascular diseases (I00-I78),285.8,20
+Wisconsin,2024,Major cardiovascular diseases (I00-I78),282.3,21
+Nevada,2024,Major cardiovascular diseases (I00-I78),282.1,22
+Montana,2024,Major cardiovascular diseases (I00-I78),278.7,23
+New Mexico,2024,Major cardiovascular diseases (I00-I78),276.9,24
+Rhode Island,2024,Major cardiovascular diseases (I00-I78),276.2,25
+Kansas,2024,Major cardiovascular diseases (I00-I78),275.5,26
+Illinois,2024,Major cardiovascular diseases (I00-I78),273.6,27
+New Hampshire,2024,Major cardiovascular diseases (I00-I78),271.8,28
+North Carolina,2024,Major cardiovascular diseases (I00-I78),267.1,29
+North Dakota,2024,Major cardiovascular diseases (I00-I78),264.6,30
+Oregon,2024,Major cardiovascular diseases (I00-I78),262.2,31
+Arizona,2024,Major cardiovascular diseases (I00-I78),262.1,32
+Georgia,2024,Major cardiovascular diseases (I00-I78),258.6,33
+Wyoming,2024,Major cardiovascular diseases (I00-I78),258.5,34
+New York,2024,Major cardiovascular diseases (I00-I78),257.9,35
+Virginia,2024,Major cardiovascular diseases (I00-I78),257.7,36
+Maryland,2024,Major cardiovascular diseases (I00-I78),256.0,37
+South Dakota,2024,Major cardiovascular diseases (I00-I78),253.1,38
+Nebraska,2024,Major cardiovascular diseases (I00-I78),252.8,39
+Connecticut,2024,Major cardiovascular diseases (I00-I78),245.4,40
+New Jersey,2024,Major cardiovascular diseases (I00-I78),240.1,41
+Idaho,2024,Major cardiovascular diseases (I00-I78),228.8,42
+Minnesota,2024,Major cardiovascular diseases (I00-I78),228.4,43
+California,2024,Major cardiovascular diseases (I00-I78),225.7,44
+Washington,2024,Major cardiovascular diseases (I00-I78),220.1,45
+Massachusetts,2024,Major cardiovascular diseases (I00-I78),214.1,46
+Texas,2024,Major cardiovascular diseases (I00-I78),213.3,47
+District of Columbia,2024,Major cardiovascular diseases (I00-I78),206.8,48
+Colorado,2024,Major cardiovascular diseases (I00-I78),179.2,49
+Utah,2024,Major cardiovascular diseases (I00-I78),167.7,50
+Alaska,2024,Major cardiovascular diseases (I00-I78),158.5,51
+West Virginia,2024,Malignant neoplasms (C00-C97),268.8,1
+Maine,2024,Malignant neoplasms (C00-C97),243.9,2
+Kentucky,2024,Malignant neoplasms (C00-C97),229.4,3
+Vermont,2024,Malignant neoplasms (C00-C97),227.6,4
+Delaware,2024,Malignant neoplasms (C00-C97),223.3,5
+Mississippi,2024,Malignant neoplasms (C00-C97),218.4,6
+Missouri,2024,Malignant neoplasms (C00-C97),215.6,7
+Arkansas,2024,Malignant neoplasms (C00-C97),213.3,8
+Pennsylvania,2024,Malignant neoplasms (C00-C97),212.6,9
+Tennessee,2024,Malignant neoplasms (C00-C97),212.1,10
+Oklahoma,2024,Malignant neoplasms (C00-C97),211.9,11
+Ohio,2024,Malignant neoplasms (C00-C97),211.1,12
+Michigan,2024,Malignant neoplasms (C00-C97),209.7,13
+South Carolina,2024,Malignant neoplasms (C00-C97),209.0,14
+New Hampshire,2024,Malignant neoplasms (C00-C97),208.8,15
+Florida,2024,Malignant neoplasms (C00-C97),207.8,16
+Alabama,2024,Malignant neoplasms (C00-C97),204.7,17
+Iowa,2024,Malignant neoplasms (C00-C97),203.8,18
+Louisiana,2024,Malignant neoplasms (C00-C97),202.2,19
+Wisconsin,2024,Malignant neoplasms (C00-C97),200.2,20
+Oregon,2024,Malignant neoplasms (C00-C97),200.1,21
+Indiana,2024,Malignant neoplasms (C00-C97),199.7,22
+Montana,2024,Malignant neoplasms (C00-C97),199.3,23
+Kansas,2024,Malignant neoplasms (C00-C97),194.3,24
+North Carolina,2024,Malignant neoplasms (C00-C97),192.3,25
+South Dakota,2024,Malignant neoplasms (C00-C97),191.7,26
+Rhode Island,2024,Malignant neoplasms (C00-C97),185.8,27
+Illinois,2024,Malignant neoplasms (C00-C97),184.5,28
+Wyoming,2024,Malignant neoplasms (C00-C97),183.6,29
+Nebraska,2024,Malignant neoplasms (C00-C97),180.9,30
+Virginia,2024,Malignant neoplasms (C00-C97),179.8,31
+Minnesota,2024,Malignant neoplasms (C00-C97),179.7,32
+Maryland,2024,Malignant neoplasms (C00-C97),178.8,33
+Arizona,2024,Malignant neoplasms (C00-C97),177.2,34
+Hawaii,2024,Malignant neoplasms (C00-C97),177.2,34
+New Mexico,2024,Malignant neoplasms (C00-C97),176.9,36
+Connecticut,2024,Malignant neoplasms (C00-C97),176.3,37
+Nevada,2024,Malignant neoplasms (C00-C97),174.8,38
+Washington,2024,Malignant neoplasms (C00-C97),173.8,39
+Massachusetts,2024,Malignant neoplasms (C00-C97),173.2,40
+Georgia,2024,Malignant neoplasms (C00-C97),169.3,41
+Idaho,2024,Malignant neoplasms (C00-C97),168.6,42
+North Dakota,2024,Malignant neoplasms (C00-C97),164.7,43
+New York,2024,Malignant neoplasms (C00-C97),163.8,44
+New Jersey,2024,Malignant neoplasms (C00-C97),161.7,45
+Alaska,2024,Malignant neoplasms (C00-C97),155.2,46
+California,2024,Malignant neoplasms (C00-C97),155.1,47
+Texas,2024,Malignant neoplasms (C00-C97),144.0,48
+Colorado,2024,Malignant neoplasms (C00-C97),143.1,49
+District of Columbia,2024,Malignant neoplasms (C00-C97),133.0,50
+Utah,2024,Malignant neoplasms (C00-C97),106.5,51

@@ -1,0 +1,358 @@
+census_region,state,year,deaths,region_total,pct_of_national
+Midwest,Illinois,2018,110022,649652,3.88
+Midwest,Indiana,2018,65693,649652,2.31
+Midwest,Iowa,2018,30367,649652,1.07
+Midwest,Kansas,2018,27537,649652,0.97
+Midwest,Michigan,2018,98903,649652,3.48
+Midwest,Minnesota,2018,44745,649652,1.58
+Midwest,Missouri,2018,63117,649652,2.22
+Midwest,Nebraska,2018,16904,649652,0.6
+Midwest,North Dakota,2018,6445,649652,0.23
+Midwest,Ohio,2018,124264,649652,4.38
+Midwest,South Dakota,2018,7971,649652,0.28
+Midwest,Wisconsin,2018,53684,649652,1.89
+Midwest,Illinois,2019,109096,650493,3.82
+Midwest,Indiana,2019,66001,650493,2.31
+Midwest,Iowa,2019,30867,650493,1.08
+Midwest,Kansas,2019,27682,650493,0.97
+Midwest,Michigan,2019,99084,650493,3.47
+Midwest,Minnesota,2019,45514,650493,1.59
+Midwest,Missouri,2019,62401,650493,2.19
+Midwest,Nebraska,2019,16970,650493,0.59
+Midwest,North Dakota,2019,6702,650493,0.23
+Midwest,Ohio,2019,123717,650493,4.33
+Midwest,South Dakota,2019,8270,650493,0.29
+Midwest,Wisconsin,2019,54189,650493,1.9
+Midwest,Illinois,2020,132663,766131,3.92
+Midwest,Indiana,2020,78194,766131,2.31
+Midwest,Iowa,2020,35981,766131,1.06
+Midwest,Kansas,2020,32060,766131,0.95
+Midwest,Michigan,2020,117106,766131,3.46
+Midwest,Minnesota,2020,52372,766131,1.55
+Midwest,Missouri,2020,73887,766131,2.18
+Midwest,Nebraska,2020,19549,766131,0.58
+Midwest,North Dakota,2020,8052,766131,0.24
+Midwest,Ohio,2020,143700,766131,4.25
+Midwest,South Dakota,2020,9861,766131,0.29
+Midwest,Wisconsin,2020,62706,766131,1.85
+Midwest,Illinois,2021,125048,756862,3.61
+Midwest,Indiana,2021,78317,756862,2.26
+Midwest,Iowa,2021,34215,756862,0.99
+Midwest,Kansas,2021,32029,756862,0.92
+Midwest,Michigan,2021,117782,756862,3.4
+Midwest,Minnesota,2021,51640,756862,1.49
+Midwest,Missouri,2021,73847,756862,2.13
+Midwest,Nebraska,2021,18925,756862,0.55
+Midwest,North Dakota,2021,7266,756862,0.21
+Midwest,Ohio,2021,147635,756862,4.26
+Midwest,South Dakota,2021,9185,756862,0.27
+Midwest,Wisconsin,2021,60973,756862,1.76
+Midwest,Illinois,2022,122963,730898,3.75
+Midwest,Indiana,2022,75368,730898,2.3
+Midwest,Iowa,2022,33973,730898,1.04
+Midwest,Kansas,2022,31551,730898,0.96
+Midwest,Michigan,2022,110499,730898,3.37
+Midwest,Minnesota,2022,51222,730898,1.56
+Midwest,Missouri,2022,71851,730898,2.19
+Midwest,Nebraska,2022,18615,730898,0.57
+Midwest,North Dakota,2022,7041,730898,0.21
+Midwest,Ohio,2022,138209,730898,4.21
+Midwest,South Dakota,2022,9016,730898,0.27
+Midwest,Wisconsin,2022,60590,730898,1.85
+Midwest,Illinois,2023,113749,683517,3.68
+Midwest,Indiana,2023,69942,683517,2.26
+Midwest,Iowa,2023,32552,683517,1.05
+Midwest,Kansas,2023,29267,683517,0.95
+Midwest,Michigan,2023,103302,683517,3.34
+Midwest,Minnesota,2023,49203,683517,1.59
+Midwest,Missouri,2023,66496,683517,2.15
+Midwest,Nebraska,2023,18306,683517,0.59
+Midwest,North Dakota,2023,6832,683517,0.22
+Midwest,Ohio,2023,127813,683517,4.14
+Midwest,South Dakota,2023,8548,683517,0.28
+Midwest,Wisconsin,2023,57507,683517,1.86
+Midwest,Illinois,2024,112006,680466,3.65
+Midwest,Indiana,2024,69509,680466,2.26
+Midwest,Iowa,2024,32817,680466,1.07
+Midwest,Kansas,2024,29192,680466,0.95
+Midwest,Michigan,2024,102819,680466,3.35
+Midwest,Minnesota,2024,49771,680466,1.62
+Midwest,Missouri,2024,66642,680466,2.17
+Midwest,Nebraska,2024,18271,680466,0.59
+Midwest,North Dakota,2024,6966,680466,0.23
+Midwest,Ohio,2024,126828,680466,4.13
+Midwest,South Dakota,2024,8794,680466,0.29
+Midwest,Wisconsin,2024,56851,680466,1.85
+Northeast,Connecticut,2018,31230,501631,1.1
+Northeast,Maine,2018,14715,501631,0.52
+Northeast,Massachusetts,2018,59152,501631,2.08
+Northeast,New Hampshire,2018,12774,501631,0.45
+Northeast,New Jersey,2018,75765,501631,2.67
+Northeast,New York,2018,157183,501631,5.54
+Northeast,Pennsylvania,2018,134702,501631,4.74
+Northeast,Rhode Island,2018,10083,501631,0.36
+Northeast,Vermont,2018,6027,501631,0.21
+Northeast,Connecticut,2019,31745,499764,1.11
+Northeast,Maine,2019,15065,499764,0.53
+Northeast,Massachusetts,2019,58630,499764,2.05
+Northeast,New Hampshire,2019,12744,499764,0.45
+Northeast,New Jersey,2019,75010,499764,2.63
+Northeast,New York,2019,156375,499764,5.48
+Northeast,Pennsylvania,2019,133983,499764,4.69
+Northeast,Rhode Island,2019,10256,499764,0.36
+Northeast,Vermont,2019,5956,499764,0.21
+Northeast,Connecticut,2020,37853,608684,1.12
+Northeast,Maine,2020,15740,608684,0.47
+Northeast,Massachusetts,2020,68223,608684,2.02
+Northeast,New Hampshire,2020,13700,608684,0.4
+Northeast,New Jersey,2020,96003,608684,2.84
+Northeast,New York,2020,203341,608684,6.01
+Northeast,Pennsylvania,2020,155546,608684,4.6
+Northeast,Rhode Island,2020,11819,608684,0.35
+Northeast,Vermont,2020,6459,608684,0.19
+Northeast,Connecticut,2021,34333,567817,0.99
+Northeast,Maine,2021,17269,567817,0.5
+Northeast,Massachusetts,2021,63115,567817,1.82
+Northeast,New Hampshire,2021,14198,567817,0.41
+Northeast,New Jersey,2021,84032,567817,2.43
+Northeast,New York,2021,181360,567817,5.24
+Northeast,Pennsylvania,2021,155390,567817,4.49
+Northeast,Rhode Island,2021,11243,567817,0.32
+Northeast,Vermont,2021,6877,567817,0.2
+Northeast,Connecticut,2022,34583,550118,1.05
+Northeast,Maine,2022,17364,550118,0.53
+Northeast,Massachusetts,2022,63366,550118,1.93
+Northeast,New Hampshire,2022,14515,550118,0.44
+Northeast,New Jersey,2022,81490,550118,2.48
+Northeast,New York,2022,173944,550118,5.3
+Northeast,Pennsylvania,2022,147181,550118,4.49
+Northeast,Rhode Island,2022,10704,550118,0.33
+Northeast,Vermont,2022,6971,550118,0.21
+Northeast,Connecticut,2023,32522,517363,1.05
+Northeast,Maine,2023,16750,517363,0.54
+Northeast,Massachusetts,2023,61171,517363,1.98
+Northeast,New Hampshire,2023,14146,517363,0.46
+Northeast,New Jersey,2023,75367,517363,2.44
+Northeast,New York,2023,162173,517363,5.25
+Northeast,Pennsylvania,2023,138029,517363,4.47
+Northeast,Rhode Island,2023,10435,517363,0.34
+Northeast,Vermont,2023,6770,517363,0.22
+Northeast,Connecticut,2024,32481,510412,1.06
+Northeast,Maine,2024,16595,510412,0.54
+Northeast,Massachusetts,2024,59972,510412,1.95
+Northeast,New Hampshire,2024,14001,510412,0.46
+Northeast,New Jersey,2024,74876,510412,2.44
+Northeast,New York,2024,159614,510412,5.19
+Northeast,Pennsylvania,2024,135880,510412,4.42
+Northeast,Rhode Island,2024,10287,510412,0.33
+Northeast,Vermont,2024,6706,510412,0.22
+South,Alabama,2018,54352,1120965,1.91
+South,Arkansas,2018,32336,1120965,1.14
+South,Delaware,2018,9433,1120965,0.33
+South,District of Columbia,2018,5008,1120965,0.18
+South,Florida,2018,205426,1120965,7.24
+South,Georgia,2018,85202,1120965,3.0
+South,Kentucky,2018,48707,1120965,1.72
+South,Louisiana,2018,46048,1120965,1.62
+South,Maryland,2018,50568,1120965,1.78
+South,Mississippi,2018,32301,1120965,1.14
+South,North Carolina,2018,93885,1120965,3.31
+South,Oklahoma,2018,40933,1120965,1.44
+South,South Carolina,2018,50640,1120965,1.78
+South,Tennessee,2018,71078,1120965,2.5
+South,Texas,2018,202211,1120965,7.12
+South,Virginia,2018,69359,1120965,2.44
+South,West Virginia,2018,23478,1120965,0.83
+South,Alabama,2019,54108,1129532,1.9
+South,Arkansas,2019,32888,1129532,1.15
+South,Delaware,2019,9302,1129532,0.33
+South,District of Columbia,2019,4927,1129532,0.17
+South,Florida,2019,207002,1129532,7.25
+South,Georgia,2019,85814,1129532,3.01
+South,Kentucky,2019,48990,1129532,1.72
+South,Louisiana,2019,45938,1129532,1.61
+South,Maryland,2019,50800,1129532,1.78
+South,Mississippi,2019,32964,1129532,1.15
+South,North Carolina,2019,95881,1129532,3.36
+South,Oklahoma,2019,40930,1129532,1.43
+South,South Carolina,2019,50962,1129532,1.79
+South,Tennessee,2019,71935,1129532,2.52
+South,Texas,2019,203362,1129532,7.12
+South,Virginia,2019,70325,1129532,2.46
+South,West Virginia,2019,23404,1129532,0.82
+South,Alabama,2020,64779,1335538,1.91
+South,Arkansas,2020,38108,1335538,1.13
+South,Delaware,2020,11072,1335538,0.33
+South,District of Columbia,2020,6198,1335538,0.18
+South,Florida,2020,239685,1335538,7.08
+South,Georgia,2020,103075,1335538,3.05
+South,Kentucky,2020,55880,1335538,1.65
+South,Louisiana,2020,56752,1335538,1.68
+South,Maryland,2020,60072,1335538,1.78
+South,Mississippi,2020,40190,1335538,1.19
+South,North Carolina,2020,109449,1335538,3.23
+South,Oklahoma,2020,47809,1335538,1.41
+South,South Carolina,2020,61223,1335538,1.81
+South,Tennessee,2020,84205,1335538,2.49
+South,Texas,2020,250339,1335538,7.4
+South,Virginia,2020,80596,1335538,2.38
+South,West Virginia,2020,26106,1335538,0.77
+South,Alabama,2021,68889,1425451,1.99
+South,Arkansas,2021,40070,1425451,1.16
+South,Delaware,2021,11296,1425451,0.33
+South,District of Columbia,2021,5833,1425451,0.17
+South,Florida,2021,261369,1425451,7.54
+South,Georgia,2021,112272,1425451,3.24
+South,Kentucky,2021,60303,1425451,1.74
+South,Louisiana,2021,57533,1425451,1.66
+South,Maryland,2021,58117,1425451,1.68
+South,Mississippi,2021,41085,1425451,1.19
+South,North Carolina,2021,118093,1425451,3.41
+South,Oklahoma,2021,50945,1425451,1.47
+South,South Carolina,2021,65422,1425451,1.89
+South,Tennessee,2021,91130,1425451,2.63
+South,Texas,2021,267651,1425451,7.73
+South,Virginia,2021,85940,1425451,2.48
+South,West Virginia,2021,29503,1425451,0.85
+South,Alabama,2022,62294,1320820,1.9
+South,Arkansas,2022,37855,1320820,1.15
+South,Delaware,2022,11351,1320820,0.35
+South,District of Columbia,2022,5385,1320820,0.16
+South,Florida,2022,239119,1320820,7.29
+South,Georgia,2022,102342,1320820,3.12
+South,Kentucky,2022,57053,1320820,1.74
+South,Louisiana,2022,52339,1320820,1.6
+South,Maryland,2022,56456,1320820,1.72
+South,Mississippi,2022,37803,1320820,1.15
+South,North Carolina,2022,112923,1320820,3.44
+South,Oklahoma,2022,47976,1320820,1.46
+South,South Carolina,2022,61052,1320820,1.86
+South,Tennessee,2022,84989,1320820,2.59
+South,Texas,2022,241441,1320820,7.36
+South,Virginia,2022,82935,1320820,2.53
+South,West Virginia,2022,27507,1320820,0.84
+South,Alabama,2023,59237,1248497,1.92
+South,Arkansas,2023,35758,1248497,1.16
+South,Delaware,2023,10649,1248497,0.34
+South,District of Columbia,2023,4916,1248497,0.16
+South,Florida,2023,228940,1248497,7.41
+South,Georgia,2023,96527,1248497,3.12
+South,Kentucky,2023,53044,1248497,1.72
+South,Louisiana,2023,49437,1248497,1.6
+South,Maryland,2023,53432,1248497,1.73
+South,Mississippi,2023,35051,1248497,1.13
+South,North Carolina,2023,107748,1248497,3.49
+South,Oklahoma,2023,44172,1248497,1.43
+South,South Carolina,2023,58012,1248497,1.88
+South,Tennessee,2023,79601,1248497,2.58
+South,Texas,2023,229122,1248497,7.41
+South,Virginia,2023,78158,1248497,2.53
+South,West Virginia,2023,24693,1248497,0.8
+South,Alabama,2024,58885,1245473,1.92
+South,Arkansas,2024,35976,1245473,1.17
+South,Delaware,2024,10681,1245473,0.35
+South,District of Columbia,2024,4817,1245473,0.16
+South,Florida,2024,228400,1245473,7.43
+South,Georgia,2024,96748,1245473,3.15
+South,Kentucky,2024,52387,1245473,1.7
+South,Louisiana,2024,49183,1245473,1.6
+South,Maryland,2024,53309,1245473,1.73
+South,Mississippi,2024,35242,1245473,1.15
+South,North Carolina,2024,106055,1245473,3.45
+South,Oklahoma,2024,45056,1245473,1.47
+South,South Carolina,2024,58235,1245473,1.9
+South,Tennessee,2024,79360,1245473,2.58
+South,Texas,2024,229560,1245473,7.47
+South,Virginia,2024,77311,1245473,2.52
+South,West Virginia,2024,24268,1245473,0.79
+West,Alaska,2018,4453,566957,0.16
+West,Arizona,2018,59282,566957,2.09
+West,California,2018,268818,566957,9.47
+West,Colorado,2018,38526,566957,1.36
+West,Hawaii,2018,11415,566957,0.4
+West,Idaho,2018,14261,566957,0.5
+West,Montana,2018,9992,566957,0.35
+West,Nevada,2018,24715,566957,0.87
+West,New Mexico,2018,19007,566957,0.67
+West,Oregon,2018,36187,566957,1.27
+West,Utah,2018,18354,566957,0.65
+West,Washington,2018,56877,566957,2.0
+West,Wyoming,2018,5070,566957,0.18
+West,Alaska,2019,4613,575049,0.16
+West,Arizona,2019,60236,575049,2.11
+West,California,2019,269831,575049,9.45
+West,Colorado,2019,39390,575049,1.38
+West,Hawaii,2019,11559,575049,0.4
+West,Idaho,2019,14430,575049,0.51
+West,Montana,2019,10402,575049,0.36
+West,Nevada,2019,25586,575049,0.9
+West,New Mexico,2019,19512,575049,0.68
+West,Oregon,2019,37370,575049,1.31
+West,Utah,2019,18736,575049,0.66
+West,Washington,2019,58263,575049,2.04
+West,Wyoming,2019,5121,575049,0.18
+West,Alaska,2020,5170,673376,0.15
+West,Arizona,2020,75747,673376,2.24
+West,California,2020,319808,673376,9.45
+West,Colorado,2020,46918,673376,1.39
+West,Hawaii,2020,12033,673376,0.36
+West,Idaho,2020,16402,673376,0.48
+West,Montana,2020,12027,673376,0.36
+West,Nevada,2020,30618,673376,0.9
+West,New Mexico,2020,23807,673376,0.7
+West,Oregon,2020,40220,673376,1.19
+West,Utah,2020,21497,673376,0.64
+West,Washington,2020,63146,673376,1.87
+West,Wyoming,2020,5983,673376,0.18
+West,Alaska,2021,6208,714101,0.18
+West,Arizona,2021,81442,714101,2.35
+West,California,2021,333249,714101,9.62
+West,Colorado,2021,48281,714101,1.39
+West,Hawaii,2021,12816,714101,0.37
+West,Idaho,2021,18346,714101,0.53
+West,Montana,2021,12707,714101,0.37
+West,Nevada,2021,32923,714101,0.95
+West,New Mexico,2021,25300,714101,0.73
+West,Oregon,2021,44989,714101,1.3
+West,Utah,2021,22569,714101,0.65
+West,Washington,2021,68689,714101,1.98
+West,Wyoming,2021,6582,714101,0.19
+West,Alaska,2022,5719,678021,0.17
+West,Arizona,2022,74082,678021,2.26
+West,California,2022,313161,678021,9.55
+West,Colorado,2022,46787,678021,1.43
+West,Hawaii,2022,13228,678021,0.4
+West,Idaho,2022,17162,678021,0.52
+West,Montana,2022,11684,678021,0.36
+West,Nevada,2022,30960,678021,0.94
+West,New Mexico,2022,23655,678021,0.72
+West,Oregon,2022,44598,678021,1.36
+West,Utah,2022,21886,678021,0.67
+West,Washington,2022,69194,678021,2.11
+West,Wyoming,2022,5905,678021,0.18
+West,Alaska,2023,5529,641587,0.18
+West,Arizona,2023,69335,641587,2.24
+West,California,2023,294735,641587,9.54
+West,Colorado,2023,44971,641587,1.45
+West,Hawaii,2023,12646,641587,0.41
+West,Idaho,2023,16474,641587,0.53
+West,Montana,2023,11193,641587,0.36
+West,Nevada,2023,29008,641587,0.94
+West,New Mexico,2023,22287,641587,0.72
+West,Oregon,2023,42532,641587,1.38
+West,Utah,2023,21275,641587,0.69
+West,Washington,2023,66016,641587,2.14
+West,Wyoming,2023,5586,641587,0.18
+West,Alaska,2024,5523,636315,0.18
+West,Arizona,2024,70469,636315,2.29
+West,California,2024,288143,636315,9.38
+West,Colorado,2024,44524,636315,1.45
+West,Hawaii,2024,12793,636315,0.42
+West,Idaho,2024,16758,636315,0.55
+West,Montana,2024,11543,636315,0.38
+West,Nevada,2024,29410,636315,0.96
+West,New Mexico,2024,22013,636315,0.72
+West,Oregon,2024,42248,636315,1.37
+West,Utah,2024,21499,636315,0.7
+West,Washington,2024,65664,636315,2.14
+West,Wyoming,2024,5728,636315,0.19

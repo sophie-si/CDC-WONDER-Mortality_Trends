@@ -1,0 +1,1327 @@
+state,year,cause,deaths,population,crude_rate
+Alabama,2018,Malignant neoplasms (C00-C97),10632,4887871,217.5
+Alabama,2018,Major cardiovascular diseases (I00-I78),17523,4887871,358.5
+Alabama,2018,Influenza and pneumonia (J09-J18),1268,4887871,25.9
+Alabama,2019,Malignant neoplasms (C00-C97),10266,4903185,209.4
+Alabama,2019,Major cardiovascular diseases (I00-I78),17566,4903185,358.3
+Alabama,2019,Influenza and pneumonia (J09-J18),1018,4903185,20.8
+Alabama,2020,Malignant neoplasms (C00-C97),10456,4921532,212.5
+Alabama,2020,Major cardiovascular diseases (I00-I78),19262,4921532,391.4
+Alabama,2020,Influenza and pneumonia (J09-J18),1114,4921532,22.6
+Alabama,2020,COVID-19 (U07.1),6544,4921532,133.0
+Alabama,2021,Malignant neoplasms (C00-C97),10429,5039877,206.9
+Alabama,2021,Major cardiovascular diseases (I00-I78),19721,5039877,391.3
+Alabama,2021,Influenza and pneumonia (J09-J18),1034,5039877,20.5
+Alabama,2021,COVID-19 (U07.1),9491,5039877,188.3
+Alabama,2022,Malignant neoplasms (C00-C97),10328,5074296,203.5
+Alabama,2022,Major cardiovascular diseases (I00-I78),19484,5074296,384.0
+Alabama,2022,Influenza and pneumonia (J09-J18),957,5074296,18.9
+Alabama,2022,COVID-19 (U07.1),3576,5074296,70.5
+Alabama,2023,Malignant neoplasms (C00-C97),10568,5108468,206.9
+Alabama,2023,Major cardiovascular diseases (I00-I78),19050,5108468,372.9
+Alabama,2023,Influenza and pneumonia (J09-J18),959,5108468,18.8
+Alabama,2023,COVID-19 (U07.1),926,5108468,18.1
+Alabama,2024,Malignant neoplasms (C00-C97),10556,5157699,204.7
+Alabama,2024,Major cardiovascular diseases (I00-I78),19211,5157699,372.5
+Alabama,2024,Influenza and pneumonia (J09-J18),956,5157699,18.5
+Alabama,2024,COVID-19 (U07.1),566,5157699,11.0
+Alaska,2018,Malignant neoplasms (C00-C97),957,737438,129.8
+Alaska,2018,Major cardiovascular diseases (I00-I78),1119,737438,151.7
+Alaska,2018,Influenza and pneumonia (J09-J18),68,737438,9.2
+Alaska,2019,Malignant neoplasms (C00-C97),1021,731545,139.6
+Alaska,2019,Major cardiovascular diseases (I00-I78),1137,731545,155.4
+Alaska,2019,Influenza and pneumonia (J09-J18),45,731545,6.2
+Alaska,2020,Malignant neoplasms (C00-C97),1043,731158,142.7
+Alaska,2020,Major cardiovascular diseases (I00-I78),1226,731158,167.7
+Alaska,2020,Influenza and pneumonia (J09-J18),52,731158,7.1
+Alaska,2020,COVID-19 (U07.1),230,731158,31.5
+Alaska,2021,Malignant neoplasms (C00-C97),1093,732673,149.2
+Alaska,2021,Major cardiovascular diseases (I00-I78),1371,732673,187.1
+Alaska,2021,Influenza and pneumonia (J09-J18),42,732673,5.7
+Alaska,2021,COVID-19 (U07.1),763,732673,104.1
+Alaska,2022,Malignant neoplasms (C00-C97),1076,733583,146.7
+Alaska,2022,Major cardiovascular diseases (I00-I78),1333,733583,181.7
+Alaska,2022,Influenza and pneumonia (J09-J18),75,733583,10.2
+Alaska,2022,COVID-19 (U07.1),264,733583,36.0
+Alaska,2023,Malignant neoplasms (C00-C97),1070,733406,145.9
+Alaska,2023,Major cardiovascular diseases (I00-I78),1244,733406,169.6
+Alaska,2023,Influenza and pneumonia (J09-J18),61,733406,8.3
+Alaska,2023,COVID-19 (U07.1),56,733406,7.6
+Alaska,2024,Malignant neoplasms (C00-C97),1149,740133,155.2
+Alaska,2024,Major cardiovascular diseases (I00-I78),1173,740133,158.5
+Alaska,2024,Influenza and pneumonia (J09-J18),70,740133,9.5
+Alaska,2024,COVID-19 (U07.1),57,740133,7.7
+Arizona,2018,Malignant neoplasms (C00-C97),12113,7171646,168.9
+Arizona,2018,Major cardiovascular diseases (I00-I78),16698,7171646,232.8
+Arizona,2018,Influenza and pneumonia (J09-J18),1116,7171646,15.6
+Arizona,2019,Malignant neoplasms (C00-C97),12503,7278717,171.8
+Arizona,2019,Major cardiovascular diseases (I00-I78),16966,7278717,233.1
+Arizona,2019,Influenza and pneumonia (J09-J18),955,7278717,13.1
+Arizona,2020,Malignant neoplasms (C00-C97),12676,7421401,170.8
+Arizona,2020,Major cardiovascular diseases (I00-I78),19076,7421401,257.0
+Arizona,2020,Influenza and pneumonia (J09-J18),1113,7421401,15.0
+Arizona,2020,COVID-19 (U07.1),8447,7421401,113.8
+Arizona,2021,Malignant neoplasms (C00-C97),12813,7276316,176.1
+Arizona,2021,Major cardiovascular diseases (I00-I78),19606,7276316,269.4
+Arizona,2021,Influenza and pneumonia (J09-J18),932,7276316,12.8
+Arizona,2021,COVID-19 (U07.1),12706,7276316,174.6
+Arizona,2022,Malignant neoplasms (C00-C97),13171,7359197,179.0
+Arizona,2022,Major cardiovascular diseases (I00-I78),19659,7359197,267.1
+Arizona,2022,Influenza and pneumonia (J09-J18),962,7359197,13.1
+Arizona,2022,COVID-19 (U07.1),4607,7359197,62.6
+Arizona,2023,Malignant neoplasms (C00-C97),13040,7431344,175.5
+Arizona,2023,Major cardiovascular diseases (I00-I78),19600,7431344,263.7
+Arizona,2023,Influenza and pneumonia (J09-J18),948,7431344,12.8
+Arizona,2023,COVID-19 (U07.1),958,7431344,12.9
+Arizona,2024,Malignant neoplasms (C00-C97),13439,7582384,177.2
+Arizona,2024,Major cardiovascular diseases (I00-I78),19871,7582384,262.1
+Arizona,2024,Influenza and pneumonia (J09-J18),1009,7582384,13.3
+Arizona,2024,COVID-19 (U07.1),650,7582384,8.6
+Arkansas,2018,Malignant neoplasms (C00-C97),6491,3013825,215.4
+Arkansas,2018,Major cardiovascular diseases (I00-I78),10416,3013825,345.6
+Arkansas,2018,Influenza and pneumonia (J09-J18),670,3013825,22.2
+Arkansas,2019,Malignant neoplasms (C00-C97),6482,3017804,214.8
+Arkansas,2019,Major cardiovascular diseases (I00-I78),10823,3017804,358.6
+Arkansas,2019,Influenza and pneumonia (J09-J18),623,3017804,20.6
+Arkansas,2020,Malignant neoplasms (C00-C97),6496,3030522,214.4
+Arkansas,2020,Major cardiovascular diseases (I00-I78),10953,3030522,361.4
+Arkansas,2020,Influenza and pneumonia (J09-J18),691,3030522,22.8
+Arkansas,2020,COVID-19 (U07.1),3523,3030522,116.3
+Arkansas,2021,Malignant neoplasms (C00-C97),6516,3025891,215.3
+Arkansas,2021,Major cardiovascular diseases (I00-I78),11151,3025891,368.5
+Arkansas,2021,Influenza and pneumonia (J09-J18),534,3025891,17.6
+Arkansas,2021,COVID-19 (U07.1),4739,3025891,156.6
+Arkansas,2022,Malignant neoplasms (C00-C97),6638,3045637,218.0
+Arkansas,2022,Major cardiovascular diseases (I00-I78),11153,3045637,366.2
+Arkansas,2022,Influenza and pneumonia (J09-J18),653,3045637,21.4
+Arkansas,2022,COVID-19 (U07.1),2114,3045637,69.4
+Arkansas,2023,Malignant neoplasms (C00-C97),6653,3067732,216.9
+Arkansas,2023,Major cardiovascular diseases (I00-I78),11058,3067732,360.5
+Arkansas,2023,Influenza and pneumonia (J09-J18),617,3067732,20.1
+Arkansas,2023,COVID-19 (U07.1),505,3067732,16.5
+Arkansas,2024,Malignant neoplasms (C00-C97),6588,3088354,213.3
+Arkansas,2024,Major cardiovascular diseases (I00-I78),11256,3088354,364.5
+Arkansas,2024,Influenza and pneumonia (J09-J18),670,3088354,21.7
+Arkansas,2024,COVID-19 (U07.1),361,3088354,11.7
+California,2018,Malignant neoplasms (C00-C97),59962,39557045,151.6
+California,2018,Major cardiovascular diseases (I00-I78),86840,39557045,219.5
+California,2018,Influenza and pneumonia (J09-J18),6917,39557045,17.5
+California,2019,Malignant neoplasms (C00-C97),59512,39512223,150.6
+California,2019,Major cardiovascular diseases (I00-I78),87131,39512223,220.5
+California,2019,Influenza and pneumonia (J09-J18),5664,39512223,14.3
+California,2020,Malignant neoplasms (C00-C97),59778,39368078,151.8
+California,2020,Major cardiovascular diseases (I00-I78),92894,39368078,236.0
+California,2020,Influenza and pneumonia (J09-J18),6062,39368078,15.4
+California,2020,COVID-19 (U07.1),31335,39368078,79.6
+California,2021,Malignant neoplasms (C00-C97),59503,39237836,151.6
+California,2021,Major cardiovascular diseases (I00-I78),92590,39237836,236.0
+California,2021,Influenza and pneumonia (J09-J18),4638,39237836,11.8
+California,2021,COVID-19 (U07.1),44540,39237836,113.5
+California,2022,Malignant neoplasms (C00-C97),60449,39029342,154.9
+California,2022,Major cardiovascular diseases (I00-I78),93976,39029342,240.8
+California,2022,Influenza and pneumonia (J09-J18),5308,39029342,13.6
+California,2022,COVID-19 (U07.1),17504,39029342,44.8
+California,2023,Malignant neoplasms (C00-C97),60419,38965193,155.1
+California,2023,Major cardiovascular diseases (I00-I78),91188,38965193,234.0
+California,2023,Influenza and pneumonia (J09-J18),5387,38965193,13.8
+California,2023,COVID-19 (U07.1),4891,38965193,12.6
+California,2024,Malignant neoplasms (C00-C97),61157,39431263,155.1
+California,2024,Major cardiovascular diseases (I00-I78),88986,39431263,225.7
+California,2024,Influenza and pneumonia (J09-J18),5535,39431263,14.0
+California,2024,COVID-19 (U07.1),2991,39431263,7.6
+Colorado,2018,Malignant neoplasms (C00-C97),7812,5695564,137.2
+Colorado,2018,Major cardiovascular diseases (I00-I78),10088,5695564,177.1
+Colorado,2018,Influenza and pneumonia (J09-J18),568,5695564,10.0
+Colorado,2019,Malignant neoplasms (C00-C97),7986,5758736,138.7
+Colorado,2019,Major cardiovascular diseases (I00-I78),10503,5758736,182.4
+Colorado,2019,Influenza and pneumonia (J09-J18),468,5758736,8.1
+Colorado,2020,Malignant neoplasms (C00-C97),8252,5807719,142.1
+Colorado,2020,Major cardiovascular diseases (I00-I78),11032,5807719,190.0
+Colorado,2020,Influenza and pneumonia (J09-J18),448,5807719,7.7
+Colorado,2020,COVID-19 (U07.1),4315,5807719,74.3
+Colorado,2021,Malignant neoplasms (C00-C97),8058,5812069,138.6
+Colorado,2021,Major cardiovascular diseases (I00-I78),10969,5812069,188.7
+Colorado,2021,Influenza and pneumonia (J09-J18),290,5812069,5.0
+Colorado,2021,COVID-19 (U07.1),5299,5812069,91.2
+Colorado,2022,Malignant neoplasms (C00-C97),8324,5839926,142.5
+Colorado,2022,Major cardiovascular diseases (I00-I78),11252,5839926,192.7
+Colorado,2022,Influenza and pneumonia (J09-J18),469,5839926,8.0
+Colorado,2022,COVID-19 (U07.1),2259,5839926,38.7
+Colorado,2023,Malignant neoplasms (C00-C97),8443,5877610,143.6
+Colorado,2023,Major cardiovascular diseases (I00-I78),11094,5877610,188.8
+Colorado,2023,Influenza and pneumonia (J09-J18),373,5877610,6.3
+Colorado,2023,COVID-19 (U07.1),628,5877610,10.7
+Colorado,2024,Malignant neoplasms (C00-C97),8527,5957493,143.1
+Colorado,2024,Major cardiovascular diseases (I00-I78),10674,5957493,179.2
+Colorado,2024,Influenza and pneumonia (J09-J18),381,5957493,6.4
+Colorado,2024,COVID-19 (U07.1),374,5957493,6.3
+Connecticut,2018,Malignant neoplasms (C00-C97),6472,3572665,181.2
+Connecticut,2018,Major cardiovascular diseases (I00-I78),9269,3572665,259.4
+Connecticut,2018,Influenza and pneumonia (J09-J18),757,3572665,21.2
+Connecticut,2019,Malignant neoplasms (C00-C97),6496,3565287,182.2
+Connecticut,2019,Major cardiovascular diseases (I00-I78),9337,3565287,261.9
+Connecticut,2019,Influenza and pneumonia (J09-J18),563,3565287,15.8
+Connecticut,2020,Malignant neoplasms (C00-C97),6638,3557006,186.6
+Connecticut,2020,Major cardiovascular diseases (I00-I78),9250,3557006,260.1
+Connecticut,2020,Influenza and pneumonia (J09-J18),527,3557006,14.8
+Connecticut,2020,COVID-19 (U07.1),5782,3557006,162.6
+Connecticut,2021,Malignant neoplasms (C00-C97),6526,3605597,181.0
+Connecticut,2021,Major cardiovascular diseases (I00-I78),8747,3605597,242.6
+Connecticut,2021,Influenza and pneumonia (J09-J18),406,3605597,11.3
+Connecticut,2021,COVID-19 (U07.1),2722,3605597,75.5
+Connecticut,2022,Malignant neoplasms (C00-C97),6658,3626205,183.6
+Connecticut,2022,Major cardiovascular diseases (I00-I78),9092,3626205,250.7
+Connecticut,2022,Influenza and pneumonia (J09-J18),563,3626205,15.5
+Connecticut,2022,COVID-19 (U07.1),2022,3626205,55.8
+Connecticut,2023,Malignant neoplasms (C00-C97),6586,3617176,182.1
+Connecticut,2023,Major cardiovascular diseases (I00-I78),8829,3617176,244.1
+Connecticut,2023,Influenza and pneumonia (J09-J18),600,3617176,16.6
+Connecticut,2023,COVID-19 (U07.1),554,3617176,15.3
+Connecticut,2024,Malignant neoplasms (C00-C97),6479,3675069,176.3
+Connecticut,2024,Major cardiovascular diseases (I00-I78),9018,3675069,245.4
+Connecticut,2024,Influenza and pneumonia (J09-J18),716,3675069,19.5
+Connecticut,2024,COVID-19 (U07.1),418,3675069,11.4
+Delaware,2018,Malignant neoplasms (C00-C97),2101,967171,217.2
+Delaware,2018,Major cardiovascular diseases (I00-I78),2779,967171,287.3
+Delaware,2018,Influenza and pneumonia (J09-J18),167,967171,17.3
+Delaware,2019,Malignant neoplasms (C00-C97),2074,973764,213.0
+Delaware,2019,Major cardiovascular diseases (I00-I78),2822,973764,289.8
+Delaware,2019,Influenza and pneumonia (J09-J18),132,973764,13.6
+Delaware,2020,Malignant neoplasms (C00-C97),2141,986809,217.0
+Delaware,2020,Major cardiovascular diseases (I00-I78),3068,986809,310.9
+Delaware,2020,Influenza and pneumonia (J09-J18),156,986809,15.8
+Delaware,2020,COVID-19 (U07.1),1008,986809,102.1
+Delaware,2021,Malignant neoplasms (C00-C97),2178,1003384,217.1
+Delaware,2021,Major cardiovascular diseases (I00-I78),3136,1003384,312.5
+Delaware,2021,Influenza and pneumonia (J09-J18),118,1003384,11.8
+Delaware,2021,COVID-19 (U07.1),1113,1003384,110.9
+Delaware,2022,Malignant neoplasms (C00-C97),2373,1018396,233.0
+Delaware,2022,Major cardiovascular diseases (I00-I78),3219,1018396,316.1
+Delaware,2022,Influenza and pneumonia (J09-J18),146,1018396,14.3
+Delaware,2022,COVID-19 (U07.1),619,1018396,60.8
+Delaware,2023,Malignant neoplasms (C00-C97),2274,1031890,220.4
+Delaware,2023,Major cardiovascular diseases (I00-I78),3327,1031890,322.4
+Delaware,2023,Influenza and pneumonia (J09-J18),118,1031890,11.4
+Delaware,2023,COVID-19 (U07.1),163,1031890,15.8
+Delaware,2024,Malignant neoplasms (C00-C97),2349,1051917,223.3
+Delaware,2024,Major cardiovascular diseases (I00-I78),3408,1051917,324.0
+Delaware,2024,Influenza and pneumonia (J09-J18),173,1051917,16.4
+Delaware,2024,COVID-19 (U07.1),141,1051917,13.4
+District of Columbia,2018,Malignant neoplasms (C00-C97),1070,702455,152.3
+District of Columbia,2018,Major cardiovascular diseases (I00-I78),1660,702455,236.3
+District of Columbia,2018,Influenza and pneumonia (J09-J18),79,702455,11.2
+District of Columbia,2019,Malignant neoplasms (C00-C97),1025,705749,145.2
+District of Columbia,2019,Major cardiovascular diseases (I00-I78),1612,705749,228.4
+District of Columbia,2019,Influenza and pneumonia (J09-J18),78,705749,11.1
+District of Columbia,2020,Malignant neoplasms (C00-C97),984,712816,138.0
+District of Columbia,2020,Major cardiovascular diseases (I00-I78),1778,712816,249.4
+District of Columbia,2020,Influenza and pneumonia (J09-J18),89,712816,12.5
+District of Columbia,2020,COVID-19 (U07.1),831,712816,116.6
+District of Columbia,2021,Malignant neoplasms (C00-C97),985,670050,147.0
+District of Columbia,2021,Major cardiovascular diseases (I00-I78),1706,670050,254.6
+District of Columbia,2021,Influenza and pneumonia (J09-J18),65,670050,9.7
+District of Columbia,2021,COVID-19 (U07.1),464,670050,69.2
+District of Columbia,2022,Malignant neoplasms (C00-C97),963,671803,143.3
+District of Columbia,2022,Major cardiovascular diseases (I00-I78),1650,671803,245.6
+District of Columbia,2022,Influenza and pneumonia (J09-J18),58,671803,8.6
+District of Columbia,2022,COVID-19 (U07.1),226,671803,33.6
+District of Columbia,2023,Malignant neoplasms (C00-C97),900,678972,132.6
+District of Columbia,2023,Major cardiovascular diseases (I00-I78),1436,678972,211.5
+District of Columbia,2023,Influenza and pneumonia (J09-J18),54,678972,8.0
+District of Columbia,2023,COVID-19 (U07.1),61,678972,9.0
+District of Columbia,2024,Malignant neoplasms (C00-C97),934,702250,133.0
+District of Columbia,2024,Major cardiovascular diseases (I00-I78),1452,702250,206.8
+District of Columbia,2024,Influenza and pneumonia (J09-J18),48,702250,6.8
+District of Columbia,2024,COVID-19 (U07.1),39,702250,5.6
+Florida,2018,Malignant neoplasms (C00-C97),45281,21299325,212.6
+Florida,2018,Major cardiovascular diseases (I00-I78),64862,21299325,304.5
+Florida,2018,Influenza and pneumonia (J09-J18),3091,21299325,14.5
+Florida,2019,Malignant neoplasms (C00-C97),45583,21477737,212.2
+Florida,2019,Major cardiovascular diseases (I00-I78),65605,21477737,305.5
+Florida,2019,Influenza and pneumonia (J09-J18),2705,21477737,12.6
+Florida,2020,Malignant neoplasms (C00-C97),45800,21733312,210.7
+Florida,2020,Major cardiovascular diseases (I00-I78),69617,21733312,320.3
+Florida,2020,Influenza and pneumonia (J09-J18),3191,21733312,14.7
+Florida,2020,COVID-19 (U07.1),19231,21733312,88.5
+Florida,2021,Malignant neoplasms (C00-C97),46937,21781128,215.5
+Florida,2021,Major cardiovascular diseases (I00-I78),71044,21781128,326.2
+Florida,2021,Influenza and pneumonia (J09-J18),2845,21781128,13.1
+Florida,2021,COVID-19 (U07.1),34557,21781128,158.7
+Florida,2022,Malignant neoplasms (C00-C97),47035,22244823,211.4
+Florida,2022,Major cardiovascular diseases (I00-I78),71514,22244823,321.5
+Florida,2022,Influenza and pneumonia (J09-J18),2887,22244823,13.0
+Florida,2022,COVID-19 (U07.1),12165,22244823,54.7
+Florida,2023,Malignant neoplasms (C00-C97),47658,22610726,210.8
+Florida,2023,Major cardiovascular diseases (I00-I78),71431,22610726,315.9
+Florida,2023,Influenza and pneumonia (J09-J18),2887,22610726,12.8
+Florida,2023,COVID-19 (U07.1),3684,22610726,16.3
+Florida,2024,Malignant neoplasms (C00-C97),48569,23372215,207.8
+Florida,2024,Major cardiovascular diseases (I00-I78),72634,23372215,310.8
+Florida,2024,Influenza and pneumonia (J09-J18),3093,23372215,13.2
+Florida,2024,COVID-19 (U07.1),2456,23372215,10.5
+Georgia,2018,Malignant neoplasms (C00-C97),17397,10519475,165.4
+Georgia,2018,Major cardiovascular diseases (I00-I78),25259,10519475,240.1
+Georgia,2018,Influenza and pneumonia (J09-J18),1530,10519475,14.5
+Georgia,2019,Malignant neoplasms (C00-C97),17756,10617423,167.2
+Georgia,2019,Major cardiovascular diseases (I00-I78),25829,10617423,243.3
+Georgia,2019,Influenza and pneumonia (J09-J18),1299,10617423,12.2
+Georgia,2020,Malignant neoplasms (C00-C97),17827,10710017,166.5
+Georgia,2020,Major cardiovascular diseases (I00-I78),27944,10710017,260.9
+Georgia,2020,Influenza and pneumonia (J09-J18),1575,10710017,14.7
+Georgia,2020,COVID-19 (U07.1),9453,10710017,88.3
+Georgia,2021,Malignant neoplasms (C00-C97),18136,10799566,167.9
+Georgia,2021,Major cardiovascular diseases (I00-I78),29279,10799566,271.1
+Georgia,2021,Influenza and pneumonia (J09-J18),1273,10799566,11.8
+Georgia,2021,COVID-19 (U07.1),15834,10799566,146.6
+Georgia,2022,Malignant neoplasms (C00-C97),18302,10912876,167.7
+Georgia,2022,Major cardiovascular diseases (I00-I78),28893,10912876,264.8
+Georgia,2022,Influenza and pneumonia (J09-J18),1333,10912876,12.2
+Georgia,2022,COVID-19 (U07.1),5635,10912876,51.6
+Georgia,2023,Malignant neoplasms (C00-C97),18512,11029227,167.8
+Georgia,2023,Major cardiovascular diseases (I00-I78),28319,11029227,256.8
+Georgia,2023,Influenza and pneumonia (J09-J18),1283,11029227,11.6
+Georgia,2023,COVID-19 (U07.1),1340,11029227,12.1
+Georgia,2024,Malignant neoplasms (C00-C97),18932,11180878,169.3
+Georgia,2024,Major cardiovascular diseases (I00-I78),28917,11180878,258.6
+Georgia,2024,Influenza and pneumonia (J09-J18),1297,11180878,11.6
+Georgia,2024,COVID-19 (U07.1),891,11180878,8.0
+Hawaii,2018,Malignant neoplasms (C00-C97),2405,1420491,169.3
+Hawaii,2018,Major cardiovascular diseases (I00-I78),3615,1420491,254.5
+Hawaii,2018,Influenza and pneumonia (J09-J18),542,1420491,38.2
+Hawaii,2019,Malignant neoplasms (C00-C97),2500,1415872,176.6
+Hawaii,2019,Major cardiovascular diseases (I00-I78),3567,1415872,251.9
+Hawaii,2019,Influenza and pneumonia (J09-J18),366,1415872,25.8
+Hawaii,2020,Malignant neoplasms (C00-C97),2519,1407006,179.0
+Hawaii,2020,Major cardiovascular diseases (I00-I78),3721,1407006,264.5
+Hawaii,2020,Influenza and pneumonia (J09-J18),241,1407006,17.1
+Hawaii,2020,COVID-19 (U07.1),342,1407006,24.3
+Hawaii,2021,Malignant neoplasms (C00-C97),2562,1441553,177.7
+Hawaii,2021,Major cardiovascular diseases (I00-I78),3851,1441553,267.1
+Hawaii,2021,Influenza and pneumonia (J09-J18),210,1441553,14.6
+Hawaii,2021,COVID-19 (U07.1),688,1441553,47.7
+Hawaii,2022,Malignant neoplasms (C00-C97),2614,1440196,181.5
+Hawaii,2022,Major cardiovascular diseases (I00-I78),4075,1440196,282.9
+Hawaii,2022,Influenza and pneumonia (J09-J18),281,1440196,19.5
+Hawaii,2022,COVID-19 (U07.1),444,1440196,30.8
+Hawaii,2023,Malignant neoplasms (C00-C97),2576,1435138,179.5
+Hawaii,2023,Major cardiovascular diseases (I00-I78),3910,1435138,272.4
+Hawaii,2023,Influenza and pneumonia (J09-J18),272,1435138,19.0
+Hawaii,2023,COVID-19 (U07.1),168,1435138,11.7
+Hawaii,2024,Malignant neoplasms (C00-C97),2563,1446146,177.2
+Hawaii,2024,Major cardiovascular diseases (I00-I78),4133,1446146,285.8
+Hawaii,2024,Influenza and pneumonia (J09-J18),250,1446146,17.3
+Hawaii,2024,COVID-19 (U07.1),141,1446146,9.8
+Idaho,2018,Malignant neoplasms (C00-C97),3049,1754208,173.8
+Idaho,2018,Major cardiovascular diseases (I00-I78),4067,1754208,231.8
+Idaho,2018,Influenza and pneumonia (J09-J18),235,1754208,13.4
+Idaho,2019,Malignant neoplasms (C00-C97),2928,1787065,163.8
+Idaho,2019,Major cardiovascular diseases (I00-I78),3969,1787065,222.1
+Idaho,2019,Influenza and pneumonia (J09-J18),231,1787065,12.9
+Idaho,2020,Malignant neoplasms (C00-C97),3004,1826913,164.4
+Idaho,2020,Major cardiovascular diseases (I00-I78),4248,1826913,232.5
+Idaho,2020,Influenza and pneumonia (J09-J18),179,1826913,9.8
+Idaho,2020,COVID-19 (U07.1),1358,1826913,74.3
+Idaho,2021,Malignant neoplasms (C00-C97),3130,1900923,164.7
+Idaho,2021,Major cardiovascular diseases (I00-I78),4488,1900923,236.1
+Idaho,2021,Influenza and pneumonia (J09-J18),161,1900923,8.5
+Idaho,2021,COVID-19 (U07.1),2407,1900923,126.6
+Idaho,2022,Malignant neoplasms (C00-C97),3137,1939033,161.8
+Idaho,2022,Major cardiovascular diseases (I00-I78),4538,1939033,234.0
+Idaho,2022,Influenza and pneumonia (J09-J18),201,1939033,10.4
+Idaho,2022,COVID-19 (U07.1),823,1939033,42.4
+Idaho,2023,Malignant neoplasms (C00-C97),3340,1964726,170.0
+Idaho,2023,Major cardiovascular diseases (I00-I78),4420,1964726,225.0
+Idaho,2023,Influenza and pneumonia (J09-J18),151,1964726,7.7
+Idaho,2023,COVID-19 (U07.1),200,1964726,10.2
+Idaho,2024,Malignant neoplasms (C00-C97),3375,2001619,168.6
+Idaho,2024,Major cardiovascular diseases (I00-I78),4579,2001619,228.8
+Idaho,2024,Influenza and pneumonia (J09-J18),171,2001619,8.5
+Idaho,2024,COVID-19 (U07.1),148,2001619,7.4
+Illinois,2018,Malignant neoplasms (C00-C97),23885,12741080,187.5
+Illinois,2018,Major cardiovascular diseases (I00-I78),33891,12741080,266.0
+Illinois,2018,Influenza and pneumonia (J09-J18),2564,12741080,20.1
+Illinois,2019,Malignant neoplasms (C00-C97),23902,12671821,188.6
+Illinois,2019,Major cardiovascular diseases (I00-I78),34125,12671821,269.3
+Illinois,2019,Influenza and pneumonia (J09-J18),2108,12671821,16.6
+Illinois,2020,Malignant neoplasms (C00-C97),24015,12587530,190.8
+Illinois,2020,Major cardiovascular diseases (I00-I78),36746,12587530,291.9
+Illinois,2020,Influenza and pneumonia (J09-J18),2428,12587530,19.3
+Illinois,2020,COVID-19 (U07.1),15735,12587530,125.0
+Illinois,2021,Malignant neoplasms (C00-C97),23609,12671469,186.3
+Illinois,2021,Major cardiovascular diseases (I00-I78),35462,12671469,279.9
+Illinois,2021,Influenza and pneumonia (J09-J18),1681,12671469,13.3
+Illinois,2021,COVID-19 (U07.1),11298,12671469,89.2
+Illinois,2022,Malignant neoplasms (C00-C97),23456,12582032,186.4
+Illinois,2022,Major cardiovascular diseases (I00-I78),35990,12582032,286.0
+Illinois,2022,Influenza and pneumonia (J09-J18),2011,12582032,16.0
+Illinois,2022,COVID-19 (U07.1),7281,12582032,57.9
+Illinois,2023,Malignant neoplasms (C00-C97),23473,12549689,187.0
+Illinois,2023,Major cardiovascular diseases (I00-I78),34976,12549689,278.7
+Illinois,2023,Influenza and pneumonia (J09-J18),1824,12549689,14.5
+Illinois,2023,COVID-19 (U07.1),1664,12549689,13.3
+Illinois,2024,Malignant neoplasms (C00-C97),23456,12710158,184.5
+Illinois,2024,Major cardiovascular diseases (I00-I78),34770,12710158,273.6
+Illinois,2024,Influenza and pneumonia (J09-J18),1936,12710158,15.2
+Illinois,2024,COVID-19 (U07.1),1029,12710158,8.1
+Indiana,2018,Malignant neoplasms (C00-C97),13479,6691878,201.4
+Indiana,2018,Major cardiovascular diseases (I00-I78),19038,6691878,284.5
+Indiana,2018,Influenza and pneumonia (J09-J18),1118,6691878,16.7
+Indiana,2019,Malignant neoplasms (C00-C97),13515,6732219,200.8
+Indiana,2019,Major cardiovascular diseases (I00-I78),19336,6732219,287.2
+Indiana,2019,Influenza and pneumonia (J09-J18),933,6732219,13.9
+Indiana,2020,Malignant neoplasms (C00-C97),13664,6754953,202.3
+Indiana,2020,Major cardiovascular diseases (I00-I78),19979,6754953,295.8
+Indiana,2020,Influenza and pneumonia (J09-J18),1021,6754953,15.1
+Indiana,2020,COVID-19 (U07.1),8527,6754953,126.2
+Indiana,2021,Malignant neoplasms (C00-C97),13983,6805985,205.5
+Indiana,2021,Major cardiovascular diseases (I00-I78),20088,6805985,295.2
+Indiana,2021,Influenza and pneumonia (J09-J18),728,6805985,10.7
+Indiana,2021,COVID-19 (U07.1),8564,6805985,125.8
+Indiana,2022,Malignant neoplasms (C00-C97),13873,6833037,203.0
+Indiana,2022,Major cardiovascular diseases (I00-I78),20231,6833037,296.1
+Indiana,2022,Influenza and pneumonia (J09-J18),887,6833037,13.0
+Indiana,2022,COVID-19 (U07.1),4577,6833037,67.0
+Indiana,2023,Malignant neoplasms (C00-C97),13907,6862199,202.7
+Indiana,2023,Major cardiovascular diseases (I00-I78),19972,6862199,291.0
+Indiana,2023,Influenza and pneumonia (J09-J18),840,6862199,12.2
+Indiana,2023,COVID-19 (U07.1),1142,6862199,16.6
+Indiana,2024,Malignant neoplasms (C00-C97),13825,6924275,199.7
+Indiana,2024,Major cardiovascular diseases (I00-I78),20243,6924275,292.3
+Indiana,2024,Influenza and pneumonia (J09-J18),953,6924275,13.8
+Indiana,2024,COVID-19 (U07.1),703,6924275,10.2
+Iowa,2018,Malignant neoplasms (C00-C97),6427,3156145,203.6
+Iowa,2018,Major cardiovascular diseases (I00-I78),9380,3156145,297.2
+Iowa,2018,Influenza and pneumonia (J09-J18),697,3156145,22.1
+Iowa,2019,Malignant neoplasms (C00-C97),6335,3155070,200.8
+Iowa,2019,Major cardiovascular diseases (I00-I78),9610,3155070,304.6
+Iowa,2019,Influenza and pneumonia (J09-J18),585,3155070,18.5
+Iowa,2020,Malignant neoplasms (C00-C97),6304,3163561,199.3
+Iowa,2020,Major cardiovascular diseases (I00-I78),9678,3163561,305.9
+Iowa,2020,Influenza and pneumonia (J09-J18),538,3163561,17.0
+Iowa,2020,COVID-19 (U07.1),4336,3163561,137.1
+Iowa,2021,Malignant neoplasms (C00-C97),6258,3193079,196.0
+Iowa,2021,Major cardiovascular diseases (I00-I78),9905,3193079,310.2
+Iowa,2021,Influenza and pneumonia (J09-J18),366,3193079,11.5
+Iowa,2021,COVID-19 (U07.1),3098,3193079,97.0
+Iowa,2022,Malignant neoplasms (C00-C97),6285,3200517,196.4
+Iowa,2022,Major cardiovascular diseases (I00-I78),10001,3200517,312.5
+Iowa,2022,Influenza and pneumonia (J09-J18),500,3200517,15.6
+Iowa,2022,COVID-19 (U07.1),1714,3200517,53.6
+Iowa,2023,Malignant neoplasms (C00-C97),6409,3207004,199.8
+Iowa,2023,Major cardiovascular diseases (I00-I78),9928,3207004,309.6
+Iowa,2023,Influenza and pneumonia (J09-J18),458,3207004,14.3
+Iowa,2023,COVID-19 (U07.1),525,3207004,16.4
+Iowa,2024,Malignant neoplasms (C00-C97),6606,3241488,203.8
+Iowa,2024,Major cardiovascular diseases (I00-I78),9914,3241488,305.8
+Iowa,2024,Influenza and pneumonia (J09-J18),533,3241488,16.4
+Iowa,2024,COVID-19 (U07.1),357,3241488,11.0
+Kansas,2018,Malignant neoplasms (C00-C97),5607,2911505,192.6
+Kansas,2018,Major cardiovascular diseases (I00-I78),7930,2911505,272.4
+Kansas,2018,Influenza and pneumonia (J09-J18),630,2911505,21.6
+Kansas,2019,Malignant neoplasms (C00-C97),5619,2913314,192.9
+Kansas,2019,Major cardiovascular diseases (I00-I78),7990,2913314,274.3
+Kansas,2019,Influenza and pneumonia (J09-J18),525,2913314,18.0
+Kansas,2020,Malignant neoplasms (C00-C97),5538,2913805,190.1
+Kansas,2020,Major cardiovascular diseases (I00-I78),8279,2913805,284.1
+Kansas,2020,Influenza and pneumonia (J09-J18),517,2913805,17.7
+Kansas,2020,COVID-19 (U07.1),3344,2913805,114.8
+Kansas,2021,Malignant neoplasms (C00-C97),5455,2934582,185.9
+Kansas,2021,Major cardiovascular diseases (I00-I78),8403,2934582,286.3
+Kansas,2021,Influenza and pneumonia (J09-J18),396,2934582,13.5
+Kansas,2021,COVID-19 (U07.1),3623,2934582,123.5
+Kansas,2022,Malignant neoplasms (C00-C97),5512,2937150,187.7
+Kansas,2022,Major cardiovascular diseases (I00-I78),8606,2937150,293.0
+Kansas,2022,Influenza and pneumonia (J09-J18),486,2937150,16.5
+Kansas,2022,COVID-19 (U07.1),2043,2937150,69.6
+Kansas,2023,Malignant neoplasms (C00-C97),5567,2940546,189.3
+Kansas,2023,Major cardiovascular diseases (I00-I78),8332,2940546,283.3
+Kansas,2023,Influenza and pneumonia (J09-J18),420,2940546,14.3
+Kansas,2023,COVID-19 (U07.1),496,2940546,16.9
+Kansas,2024,Malignant neoplasms (C00-C97),5773,2970606,194.3
+Kansas,2024,Major cardiovascular diseases (I00-I78),8183,2970606,275.5
+Kansas,2024,Influenza and pneumonia (J09-J18),459,2970606,15.5
+Kansas,2024,COVID-19 (U07.1),319,2970606,10.7
+Kentucky,2018,Malignant neoplasms (C00-C97),10135,4468402,226.8
+Kentucky,2018,Major cardiovascular diseases (I00-I78),13639,4468402,305.2
+Kentucky,2018,Influenza and pneumonia (J09-J18),969,4468402,21.7
+Kentucky,2019,Malignant neoplasms (C00-C97),9975,4467673,223.3
+Kentucky,2019,Major cardiovascular diseases (I00-I78),13789,4467673,308.6
+Kentucky,2019,Influenza and pneumonia (J09-J18),850,4467673,19.0
+Kentucky,2020,Malignant neoplasms (C00-C97),10181,4477251,227.4
+Kentucky,2020,Major cardiovascular diseases (I00-I78),14460,4477251,323.0
+Kentucky,2020,Influenza and pneumonia (J09-J18),898,4477251,20.1
+Kentucky,2020,COVID-19 (U07.1),4132,4477251,92.3
+Kentucky,2021,Malignant neoplasms (C00-C97),10250,4509394,227.3
+Kentucky,2021,Major cardiovascular diseases (I00-I78),15029,4509394,333.3
+Kentucky,2021,Influenza and pneumonia (J09-J18),739,4509394,16.4
+Kentucky,2021,COVID-19 (U07.1),7459,4509394,165.4
+Kentucky,2022,Malignant neoplasms (C00-C97),10300,4512310,228.3
+Kentucky,2022,Major cardiovascular diseases (I00-I78),15022,4512310,332.9
+Kentucky,2022,Influenza and pneumonia (J09-J18),888,4512310,19.7
+Kentucky,2022,COVID-19 (U07.1),4083,4512310,90.5
+Kentucky,2023,Malignant neoplasms (C00-C97),10617,4526154,234.6
+Kentucky,2023,Major cardiovascular diseases (I00-I78),14135,4526154,312.3
+Kentucky,2023,Influenza and pneumonia (J09-J18),737,4526154,16.3
+Kentucky,2023,COVID-19 (U07.1),1051,4526154,23.2
+Kentucky,2024,Malignant neoplasms (C00-C97),10528,4588372,229.4
+Kentucky,2024,Major cardiovascular diseases (I00-I78),14475,4588372,315.5
+Kentucky,2024,Influenza and pneumonia (J09-J18),740,4588372,16.1
+Kentucky,2024,COVID-19 (U07.1),631,4588372,13.8
+Louisiana,2018,Malignant neoplasms (C00-C97),9382,4659978,201.3
+Louisiana,2018,Major cardiovascular diseases (I00-I78),14458,4659978,310.3
+Louisiana,2018,Influenza and pneumonia (J09-J18),824,4659978,17.7
+Louisiana,2019,Malignant neoplasms (C00-C97),9485,4648794,204.0
+Louisiana,2019,Major cardiovascular diseases (I00-I78),14279,4648794,307.2
+Louisiana,2019,Influenza and pneumonia (J09-J18),656,4648794,14.1
+Louisiana,2020,Malignant neoplasms (C00-C97),9195,4645318,197.9
+Louisiana,2020,Major cardiovascular diseases (I00-I78),15535,4645318,334.4
+Louisiana,2020,Influenza and pneumonia (J09-J18),778,4645318,16.7
+Louisiana,2020,COVID-19 (U07.1),6533,4645318,140.6
+Louisiana,2021,Malignant neoplasms (C00-C97),9246,4624047,200.0
+Louisiana,2021,Major cardiovascular diseases (I00-I78),16083,4624047,347.8
+Louisiana,2021,Influenza and pneumonia (J09-J18),647,4624047,14.0
+Louisiana,2021,COVID-19 (U07.1),6329,4624047,136.9
+Louisiana,2022,Malignant neoplasms (C00-C97),9193,4590241,200.3
+Louisiana,2022,Major cardiovascular diseases (I00-I78),15707,4590241,342.2
+Louisiana,2022,Influenza and pneumonia (J09-J18),586,4590241,12.8
+Louisiana,2022,COVID-19 (U07.1),2360,4590241,51.4
+Louisiana,2023,Malignant neoplasms (C00-C97),9299,4573749,203.3
+Louisiana,2023,Major cardiovascular diseases (I00-I78),15136,4573749,330.9
+Louisiana,2023,Influenza and pneumonia (J09-J18),563,4573749,12.3
+Louisiana,2023,COVID-19 (U07.1),578,4573749,12.6
+Louisiana,2024,Malignant neoplasms (C00-C97),9296,4597740,202.2
+Louisiana,2024,Major cardiovascular diseases (I00-I78),15846,4597740,344.6
+Louisiana,2024,Influenza and pneumonia (J09-J18),634,4597740,13.8
+Louisiana,2024,COVID-19 (U07.1),377,4597740,8.2
+Maine,2018,Malignant neoplasms (C00-C97),3275,1338404,244.7
+Maine,2018,Major cardiovascular diseases (I00-I78),3922,1338404,293.0
+Maine,2018,Influenza and pneumonia (J09-J18),312,1338404,23.3
+Maine,2019,Malignant neoplasms (C00-C97),3413,1344212,253.9
+Maine,2019,Major cardiovascular diseases (I00-I78),3853,1344212,286.6
+Maine,2019,Influenza and pneumonia (J09-J18),301,1344212,22.4
+Maine,2020,Malignant neoplasms (C00-C97),3432,1350141,254.2
+Maine,2020,Major cardiovascular diseases (I00-I78),4037,1350141,299.0
+Maine,2020,Influenza and pneumonia (J09-J18),237,1350141,17.6
+Maine,2020,COVID-19 (U07.1),420,1350141,31.1
+Maine,2021,Malignant neoplasms (C00-C97),3385,1372247,246.7
+Maine,2021,Major cardiovascular diseases (I00-I78),4331,1372247,315.6
+Maine,2021,Influenza and pneumonia (J09-J18),211,1372247,15.4
+Maine,2021,COVID-19 (U07.1),1331,1372247,97.0
+Maine,2022,Malignant neoplasms (C00-C97),3428,1385340,247.4
+Maine,2022,Major cardiovascular diseases (I00-I78),4557,1385340,328.9
+Maine,2022,Influenza and pneumonia (J09-J18),281,1385340,20.3
+Maine,2022,COVID-19 (U07.1),798,1385340,57.6
+Maine,2023,Malignant neoplasms (C00-C97),3438,1395722,246.3
+Maine,2023,Major cardiovascular diseases (I00-I78),4492,1395722,321.8
+Maine,2023,Influenza and pneumonia (J09-J18),243,1395722,17.4
+Maine,2023,COVID-19 (U07.1),316,1395722,22.6
+Maine,2024,Malignant neoplasms (C00-C97),3427,1405012,243.9
+Maine,2024,Major cardiovascular diseases (I00-I78),4517,1405012,321.5
+Maine,2024,Influenza and pneumonia (J09-J18),222,1405012,15.8
+Maine,2024,COVID-19 (U07.1),213,1405012,15.2
+Maryland,2018,Malignant neoplasms (C00-C97),10927,6042718,180.8
+Maryland,2018,Major cardiovascular diseases (I00-I78),15703,6042718,259.9
+Maryland,2018,Influenza and pneumonia (J09-J18),973,6042718,16.1
+Maryland,2019,Malignant neoplasms (C00-C97),10743,6045680,177.7
+Maryland,2019,Major cardiovascular diseases (I00-I78),15948,6045680,263.8
+Maryland,2019,Influenza and pneumonia (J09-J18),827,6045680,13.7
+Maryland,2020,Malignant neoplasms (C00-C97),10799,6055802,178.3
+Maryland,2020,Major cardiovascular diseases (I00-I78),17043,6055802,281.4
+Maryland,2020,Influenza and pneumonia (J09-J18),907,6055802,15.0
+Maryland,2020,COVID-19 (U07.1),6000,6055802,99.1
+Maryland,2021,Malignant neoplasms (C00-C97),10545,6165129,171.0
+Maryland,2021,Major cardiovascular diseases (I00-I78),16730,6165129,271.4
+Maryland,2021,Influenza and pneumonia (J09-J18),629,6165129,10.2
+Maryland,2021,COVID-19 (U07.1),5256,6165129,85.3
+Maryland,2022,Malignant neoplasms (C00-C97),10819,6164660,175.5
+Maryland,2022,Major cardiovascular diseases (I00-I78),16645,6164660,270.0
+Maryland,2022,Influenza and pneumonia (J09-J18),708,6164660,11.5
+Maryland,2022,COVID-19 (U07.1),3088,6164660,50.1
+Maryland,2023,Malignant neoplasms (C00-C97),10945,6180253,177.1
+Maryland,2023,Major cardiovascular diseases (I00-I78),16038,6180253,259.5
+Maryland,2023,Influenza and pneumonia (J09-J18),692,6180253,11.2
+Maryland,2023,COVID-19 (U07.1),913,6180253,14.8
+Maryland,2024,Malignant neoplasms (C00-C97),11200,6263220,178.8
+Maryland,2024,Major cardiovascular diseases (I00-I78),16032,6263220,256.0
+Maryland,2024,Influenza and pneumonia (J09-J18),727,6263220,11.6
+Maryland,2024,COVID-19 (U07.1),573,6263220,9.1
+Massachusetts,2018,Malignant neoplasms (C00-C97),12635,6902149,183.1
+Massachusetts,2018,Major cardiovascular diseases (I00-I78),15696,6902149,227.4
+Massachusetts,2018,Influenza and pneumonia (J09-J18),1441,6902149,20.9
+Massachusetts,2019,Malignant neoplasms (C00-C97),12582,6892503,182.5
+Massachusetts,2019,Major cardiovascular diseases (I00-I78),15455,6892503,224.2
+Massachusetts,2019,Influenza and pneumonia (J09-J18),1217,6892503,17.7
+Massachusetts,2020,Malignant neoplasms (C00-C97),12376,6893574,179.5
+Massachusetts,2020,Major cardiovascular diseases (I00-I78),15269,6893574,221.5
+Massachusetts,2020,Influenza and pneumonia (J09-J18),1331,6893574,19.3
+Massachusetts,2020,COVID-19 (U07.1),9319,6893574,135.2
+Massachusetts,2021,Malignant neoplasms (C00-C97),12461,6984723,178.4
+Massachusetts,2021,Major cardiovascular diseases (I00-I78),15428,6984723,220.9
+Massachusetts,2021,Influenza and pneumonia (J09-J18),817,6984723,11.7
+Massachusetts,2021,COVID-19 (U07.1),4866,6984723,69.7
+Massachusetts,2022,Malignant neoplasms (C00-C97),12436,6981974,178.1
+Massachusetts,2022,Major cardiovascular diseases (I00-I78),16037,6981974,229.7
+Massachusetts,2022,Influenza and pneumonia (J09-J18),934,6981974,13.4
+Massachusetts,2022,COVID-19 (U07.1),3177,6981974,45.5
+Massachusetts,2023,Malignant neoplasms (C00-C97),12631,7001399,180.4
+Massachusetts,2023,Major cardiovascular diseases (I00-I78),15559,7001399,222.2
+Massachusetts,2023,Influenza and pneumonia (J09-J18),927,7001399,13.2
+Massachusetts,2023,COVID-19 (U07.1),1183,7001399,16.9
+Massachusetts,2024,Malignant neoplasms (C00-C97),12362,7136171,173.2
+Massachusetts,2024,Major cardiovascular diseases (I00-I78),15275,7136171,214.1
+Massachusetts,2024,Influenza and pneumonia (J09-J18),1058,7136171,14.8
+Massachusetts,2024,COVID-19 (U07.1),696,7136171,9.8
+Michigan,2018,Malignant neoplasms (C00-C97),21018,9995915,210.3
+Michigan,2018,Major cardiovascular diseases (I00-I78),32569,9995915,325.8
+Michigan,2018,Influenza and pneumonia (J09-J18),1869,9995915,18.7
+Michigan,2019,Malignant neoplasms (C00-C97),20923,9986857,209.5
+Michigan,2019,Major cardiovascular diseases (I00-I78),32788,9986857,328.3
+Michigan,2019,Influenza and pneumonia (J09-J18),1662,9986857,16.6
+Michigan,2020,Malignant neoplasms (C00-C97),21158,9966555,212.3
+Michigan,2020,Major cardiovascular diseases (I00-I78),35216,9966555,353.3
+Michigan,2020,Influenza and pneumonia (J09-J18),1886,9966555,18.9
+Michigan,2020,COVID-19 (U07.1),11391,9966555,114.3
+Michigan,2021,Malignant neoplasms (C00-C97),21211,10050811,211.0
+Michigan,2021,Major cardiovascular diseases (I00-I78),34777,10050811,346.0
+Michigan,2021,Influenza and pneumonia (J09-J18),1321,10050811,13.1
+Michigan,2021,COVID-19 (U07.1),13637,10050811,135.7
+Michigan,2022,Malignant neoplasms (C00-C97),21032,10034113,209.6
+Michigan,2022,Major cardiovascular diseases (I00-I78),35378,10034113,352.6
+Michigan,2022,Influenza and pneumonia (J09-J18),1442,10034113,14.4
+Michigan,2022,COVID-19 (U07.1),5969,10034113,59.5
+Michigan,2023,Malignant neoplasms (C00-C97),20922,10037261,208.4
+Michigan,2023,Major cardiovascular diseases (I00-I78),34274,10037261,341.5
+Michigan,2023,Influenza and pneumonia (J09-J18),1372,10037261,13.7
+Michigan,2023,COVID-19 (U07.1),1631,10037261,16.2
+Michigan,2024,Malignant neoplasms (C00-C97),21261,10140459,209.7
+Michigan,2024,Major cardiovascular diseases (I00-I78),34764,10140459,342.8
+Michigan,2024,Influenza and pneumonia (J09-J18),1405,10140459,13.9
+Michigan,2024,COVID-19 (U07.1),972,10140459,9.6
+Minnesota,2018,Malignant neoplasms (C00-C97),9910,5611179,176.6
+Minnesota,2018,Major cardiovascular diseases (I00-I78),11709,5611179,208.7
+Minnesota,2018,Influenza and pneumonia (J09-J18),698,5611179,12.4
+Minnesota,2019,Malignant neoplasms (C00-C97),10042,5639632,178.1
+Minnesota,2019,Major cardiovascular diseases (I00-I78),11901,5639632,211.0
+Minnesota,2019,Influenza and pneumonia (J09-J18),539,5639632,9.6
+Minnesota,2020,Malignant neoplasms (C00-C97),9944,5657342,175.8
+Minnesota,2020,Major cardiovascular diseases (I00-I78),12127,5657342,214.4
+Minnesota,2020,Influenza and pneumonia (J09-J18),559,5657342,9.9
+Minnesota,2020,COVID-19 (U07.1),5215,5657342,92.2
+Minnesota,2021,Malignant neoplasms (C00-C97),10178,5707390,178.3
+Minnesota,2021,Major cardiovascular diseases (I00-I78),12273,5707390,215.0
+Minnesota,2021,Influenza and pneumonia (J09-J18),392,5707390,6.9
+Minnesota,2021,COVID-19 (U07.1),4442,5707390,77.8
+Minnesota,2022,Malignant neoplasms (C00-C97),10284,5717184,179.9
+Minnesota,2022,Major cardiovascular diseases (I00-I78),12898,5717184,225.6
+Minnesota,2022,Influenza and pneumonia (J09-J18),527,5717184,9.2
+Minnesota,2022,COVID-19 (U07.1),2299,5717184,40.2
+Minnesota,2023,Malignant neoplasms (C00-C97),10366,5737915,180.7
+Minnesota,2023,Major cardiovascular diseases (I00-I78),12529,5737915,218.4
+Minnesota,2023,Influenza and pneumonia (J09-J18),464,5737915,8.1
+Minnesota,2023,COVID-19 (U07.1),889,5737915,15.5
+Minnesota,2024,Malignant neoplasms (C00-C97),10411,5793151,179.7
+Minnesota,2024,Major cardiovascular diseases (I00-I78),13232,5793151,228.4
+Minnesota,2024,Influenza and pneumonia (J09-J18),490,5793151,8.5
+Minnesota,2024,COVID-19 (U07.1),528,5793151,9.1
+Mississippi,2018,Malignant neoplasms (C00-C97),6510,2986530,218.0
+Mississippi,2018,Major cardiovascular diseases (I00-I78),10306,2986530,345.1
+Mississippi,2018,Influenza and pneumonia (J09-J18),910,2986530,30.5
+Mississippi,2019,Malignant neoplasms (C00-C97),6587,2976149,221.3
+Mississippi,2019,Major cardiovascular diseases (I00-I78),10528,2976149,353.7
+Mississippi,2019,Influenza and pneumonia (J09-J18),789,2976149,26.5
+Mississippi,2020,Malignant neoplasms (C00-C97),6582,2966786,221.9
+Mississippi,2020,Major cardiovascular diseases (I00-I78),11610,2966786,391.3
+Mississippi,2020,Influenza and pneumonia (J09-J18),904,2966786,30.5
+Mississippi,2020,COVID-19 (U07.1),4466,2966786,150.5
+Mississippi,2021,Malignant neoplasms (C00-C97),6617,2949965,224.3
+Mississippi,2021,Major cardiovascular diseases (I00-I78),11743,2949965,398.1
+Mississippi,2021,Influenza and pneumonia (J09-J18),697,2949965,23.6
+Mississippi,2021,COVID-19 (U07.1),5082,2949965,172.3
+Mississippi,2022,Malignant neoplasms (C00-C97),6665,2940057,226.7
+Mississippi,2022,Major cardiovascular diseases (I00-I78),11653,2940057,396.4
+Mississippi,2022,Influenza and pneumonia (J09-J18),761,2940057,25.9
+Mississippi,2022,COVID-19 (U07.1),2300,2940057,78.2
+Mississippi,2023,Malignant neoplasms (C00-C97),6522,2939690,221.9
+Mississippi,2023,Major cardiovascular diseases (I00-I78),11176,2939690,380.2
+Mississippi,2023,Influenza and pneumonia (J09-J18),647,2939690,22.0
+Mississippi,2023,COVID-19 (U07.1),556,2939690,18.9
+Mississippi,2024,Malignant neoplasms (C00-C97),6428,2943045,218.4
+Mississippi,2024,Major cardiovascular diseases (I00-I78),11422,2943045,388.1
+Mississippi,2024,Influenza and pneumonia (J09-J18),701,2943045,23.8
+Mississippi,2024,COVID-19 (U07.1),404,2943045,13.7
+Missouri,2018,Malignant neoplasms (C00-C97),13040,6126452,212.8
+Missouri,2018,Major cardiovascular diseases (I00-I78),19122,6126452,312.1
+Missouri,2018,Influenza and pneumonia (J09-J18),1477,6126452,24.1
+Missouri,2019,Malignant neoplasms (C00-C97),12873,6137428,209.7
+Missouri,2019,Major cardiovascular diseases (I00-I78),19042,6137428,310.3
+Missouri,2019,Influenza and pneumonia (J09-J18),1038,6137428,16.9
+Missouri,2020,Malignant neoplasms (C00-C97),12907,6151548,209.8
+Missouri,2020,Major cardiovascular diseases (I00-I78),20308,6151548,330.1
+Missouri,2020,Influenza and pneumonia (J09-J18),1167,6151548,19.0
+Missouri,2020,COVID-19 (U07.1),7137,6151548,116.0
+Missouri,2021,Malignant neoplasms (C00-C97),13153,6168187,213.2
+Missouri,2021,Major cardiovascular diseases (I00-I78),19975,6168187,323.8
+Missouri,2021,Influenza and pneumonia (J09-J18),884,6168187,14.3
+Missouri,2021,COVID-19 (U07.1),7760,6168187,125.8
+Missouri,2022,Malignant neoplasms (C00-C97),13071,6177957,211.6
+Missouri,2022,Major cardiovascular diseases (I00-I78),20447,6177957,331.0
+Missouri,2022,Influenza and pneumonia (J09-J18),1098,6177957,17.8
+Missouri,2022,COVID-19 (U07.1),4318,6177957,69.9
+Missouri,2023,Malignant neoplasms (C00-C97),13132,6196156,211.9
+Missouri,2023,Major cardiovascular diseases (I00-I78),19336,6196156,312.1
+Missouri,2023,Influenza and pneumonia (J09-J18),982,6196156,15.8
+Missouri,2023,COVID-19 (U07.1),1107,6196156,17.9
+Missouri,2024,Malignant neoplasms (C00-C97),13465,6245466,215.6
+Missouri,2024,Major cardiovascular diseases (I00-I78),19613,6245466,314.0
+Missouri,2024,Influenza and pneumonia (J09-J18),1045,6245466,16.7
+Missouri,2024,COVID-19 (U07.1),636,6245466,10.2
+Montana,2018,Malignant neoplasms (C00-C97),2038,1062305,191.8
+Montana,2018,Major cardiovascular diseases (I00-I78),2959,1062305,278.5
+Montana,2018,Influenza and pneumonia (J09-J18),152,1062305,14.3
+Montana,2019,Malignant neoplasms (C00-C97),2099,1068778,196.4
+Montana,2019,Major cardiovascular diseases (I00-I78),2891,1068778,270.5
+Montana,2019,Influenza and pneumonia (J09-J18),153,1068778,14.3
+Montana,2020,Malignant neoplasms (C00-C97),2138,1080577,197.9
+Montana,2020,Major cardiovascular diseases (I00-I78),3078,1080577,284.8
+Montana,2020,Influenza and pneumonia (J09-J18),120,1080577,11.1
+Montana,2020,COVID-19 (U07.1),1119,1080577,103.6
+Montana,2021,Malignant neoplasms (C00-C97),2157,1104271,195.3
+Montana,2021,Major cardiovascular diseases (I00-I78),3179,1104271,287.9
+Montana,2021,Influenza and pneumonia (J09-J18),105,1104271,9.5
+Montana,2021,COVID-19 (U07.1),1576,1104271,142.7
+Montana,2022,Malignant neoplasms (C00-C97),2234,1122867,199.0
+Montana,2022,Major cardiovascular diseases (I00-I78),3134,1122867,279.1
+Montana,2022,Influenza and pneumonia (J09-J18),113,1122867,10.1
+Montana,2022,COVID-19 (U07.1),516,1122867,46.0
+Montana,2023,Malignant neoplasms (C00-C97),2207,1132812,194.8
+Montana,2023,Major cardiovascular diseases (I00-I78),3119,1132812,275.3
+Montana,2023,Influenza and pneumonia (J09-J18),124,1132812,10.9
+Montana,2023,COVID-19 (U07.1),175,1132812,15.4
+Montana,2024,Malignant neoplasms (C00-C97),2266,1137233,199.3
+Montana,2024,Major cardiovascular diseases (I00-I78),3170,1137233,278.7
+Montana,2024,Influenza and pneumonia (J09-J18),135,1137233,11.9
+Montana,2024,COVID-19 (U07.1),127,1137233,11.2
+Nebraska,2018,Malignant neoplasms (C00-C97),3516,1929268,182.2
+Nebraska,2018,Major cardiovascular diseases (I00-I78),4743,1929268,245.8
+Nebraska,2018,Influenza and pneumonia (J09-J18),394,1929268,20.4
+Nebraska,2019,Malignant neoplasms (C00-C97),3482,1934408,180.0
+Nebraska,2019,Major cardiovascular diseases (I00-I78),4720,1934408,244.0
+Nebraska,2019,Influenza and pneumonia (J09-J18),355,1934408,18.4
+Nebraska,2020,Malignant neoplasms (C00-C97),3541,1937552,182.8
+Nebraska,2020,Major cardiovascular diseases (I00-I78),4887,1937552,252.2
+Nebraska,2020,Influenza and pneumonia (J09-J18),298,1937552,15.4
+Nebraska,2020,COVID-19 (U07.1),2043,1937552,105.4
+Nebraska,2021,Malignant neoplasms (C00-C97),3578,1963692,182.2
+Nebraska,2021,Major cardiovascular diseases (I00-I78),5149,1963692,262.2
+Nebraska,2021,Influenza and pneumonia (J09-J18),239,1963692,12.2
+Nebraska,2021,COVID-19 (U07.1),1594,1963692,81.2
+Nebraska,2022,Malignant neoplasms (C00-C97),3490,1967923,177.3
+Nebraska,2022,Major cardiovascular diseases (I00-I78),5252,1967923,266.9
+Nebraska,2022,Influenza and pneumonia (J09-J18),288,1967923,14.6
+Nebraska,2022,COVID-19 (U07.1),873,1967923,44.4
+Nebraska,2023,Malignant neoplasms (C00-C97),3672,1978379,185.6
+Nebraska,2023,Major cardiovascular diseases (I00-I78),5199,1978379,262.8
+Nebraska,2023,Influenza and pneumonia (J09-J18),235,1978379,11.9
+Nebraska,2023,COVID-19 (U07.1),281,1978379,14.2
+Nebraska,2024,Malignant neoplasms (C00-C97),3628,2005465,180.9
+Nebraska,2024,Major cardiovascular diseases (I00-I78),5070,2005465,252.8
+Nebraska,2024,Influenza and pneumonia (J09-J18),296,2005465,14.8
+Nebraska,2024,COVID-19 (U07.1),191,2005465,9.5
+Nevada,2018,Malignant neoplasms (C00-C97),5195,3034392,171.2
+Nevada,2018,Major cardiovascular diseases (I00-I78),8187,3034392,269.8
+Nevada,2018,Influenza and pneumonia (J09-J18),527,3034392,17.4
+Nevada,2019,Malignant neoplasms (C00-C97),5434,3080156,176.4
+Nevada,2019,Major cardiovascular diseases (I00-I78),8678,3080156,281.7
+Nevada,2019,Influenza and pneumonia (J09-J18),458,3080156,14.9
+Nevada,2020,Malignant neoplasms (C00-C97),5450,3138259,173.7
+Nevada,2020,Major cardiovascular diseases (I00-I78),9239,3138259,294.4
+Nevada,2020,Influenza and pneumonia (J09-J18),494,3138259,15.7
+Nevada,2020,COVID-19 (U07.1),3238,3138259,103.2
+Nevada,2021,Malignant neoplasms (C00-C97),5318,3143991,169.1
+Nevada,2021,Major cardiovascular diseases (I00-I78),9336,3143991,296.9
+Nevada,2021,Influenza and pneumonia (J09-J18),459,3143991,14.6
+Nevada,2021,COVID-19 (U07.1),5149,3143991,163.8
+Nevada,2022,Malignant neoplasms (C00-C97),5420,3177772,170.6
+Nevada,2022,Major cardiovascular diseases (I00-I78),9449,3177772,297.3
+Nevada,2022,Influenza and pneumonia (J09-J18),569,3177772,17.9
+Nevada,2022,COVID-19 (U07.1),2198,3177772,69.2
+Nevada,2023,Malignant neoplasms (C00-C97),5572,3194176,174.4
+Nevada,2023,Major cardiovascular diseases (I00-I78),8991,3194176,281.5
+Nevada,2023,Influenza and pneumonia (J09-J18),528,3194176,16.5
+Nevada,2023,COVID-19 (U07.1),413,3194176,12.9
+Nevada,2024,Malignant neoplasms (C00-C97),5712,3267467,174.8
+Nevada,2024,Major cardiovascular diseases (I00-I78),9216,3267467,282.1
+Nevada,2024,Influenza and pneumonia (J09-J18),556,3267467,17.0
+Nevada,2024,COVID-19 (U07.1),237,3267467,7.3
+New Hampshire,2018,Malignant neoplasms (C00-C97),2711,1356458,199.9
+New Hampshire,2018,Major cardiovascular diseases (I00-I78),3521,1356458,259.6
+New Hampshire,2018,Influenza and pneumonia (J09-J18),265,1356458,19.5
+New Hampshire,2019,Malignant neoplasms (C00-C97),2819,1359711,207.3
+New Hampshire,2019,Major cardiovascular diseases (I00-I78),3456,1359711,254.2
+New Hampshire,2019,Influenza and pneumonia (J09-J18),194,1359711,14.3
+New Hampshire,2020,Malignant neoplasms (C00-C97),2826,1366275,206.8
+New Hampshire,2020,Major cardiovascular diseases (I00-I78),3627,1366275,265.5
+New Hampshire,2020,Influenza and pneumonia (J09-J18),182,1366275,13.3
+New Hampshire,2020,COVID-19 (U07.1),779,1366275,57.0
+New Hampshire,2021,Malignant neoplasms (C00-C97),2831,1388992,203.8
+New Hampshire,2021,Major cardiovascular diseases (I00-I78),3651,1388992,262.9
+New Hampshire,2021,Influenza and pneumonia (J09-J18),122,1388992,8.8
+New Hampshire,2021,COVID-19 (U07.1),1112,1388992,80.1
+New Hampshire,2022,Malignant neoplasms (C00-C97),2908,1395231,208.4
+New Hampshire,2022,Major cardiovascular diseases (I00-I78),3799,1395231,272.3
+New Hampshire,2022,Influenza and pneumonia (J09-J18),163,1395231,11.7
+New Hampshire,2022,COVID-19 (U07.1),615,1395231,44.1
+New Hampshire,2023,Malignant neoplasms (C00-C97),2990,1402054,213.3
+New Hampshire,2023,Major cardiovascular diseases (I00-I78),3869,1402054,276.0
+New Hampshire,2023,Influenza and pneumonia (J09-J18),167,1402054,11.9
+New Hampshire,2023,COVID-19 (U07.1),252,1402054,18.0
+New Hampshire,2024,Malignant neoplasms (C00-C97),2942,1409032,208.8
+New Hampshire,2024,Major cardiovascular diseases (I00-I78),3830,1409032,271.8
+New Hampshire,2024,Influenza and pneumonia (J09-J18),177,1409032,12.6
+New Hampshire,2024,COVID-19 (U07.1),156,1409032,11.1
+New Jersey,2018,Malignant neoplasms (C00-C97),16011,8908520,179.7
+New Jersey,2018,Major cardiovascular diseases (I00-I78),23924,8908520,268.6
+New Jersey,2018,Influenza and pneumonia (J09-J18),1465,8908520,16.4
+New Jersey,2019,Malignant neoplasms (C00-C97),15698,8882190,176.7
+New Jersey,2019,Major cardiovascular diseases (I00-I78),23811,8882190,268.1
+New Jersey,2019,Influenza and pneumonia (J09-J18),1270,8882190,14.3
+New Jersey,2020,Malignant neoplasms (C00-C97),15576,8882371,175.4
+New Jersey,2020,Major cardiovascular diseases (I00-I78),25139,8882371,283.0
+New Jersey,2020,Influenza and pneumonia (J09-J18),1638,8882371,18.4
+New Jersey,2020,COVID-19 (U07.1),16497,8882371,185.7
+New Jersey,2021,Malignant neoplasms (C00-C97),15481,9267130,167.1
+New Jersey,2021,Major cardiovascular diseases (I00-I78),23830,9267130,257.1
+New Jersey,2021,Influenza and pneumonia (J09-J18),1156,9267130,12.5
+New Jersey,2021,COVID-19 (U07.1),8423,9267130,90.9
+New Jersey,2022,Malignant neoplasms (C00-C97),15330,9261699,165.5
+New Jersey,2022,Major cardiovascular diseases (I00-I78),23972,9261699,258.8
+New Jersey,2022,Influenza and pneumonia (J09-J18),1149,9261699,12.4
+New Jersey,2022,COVID-19 (U07.1),4947,9261699,53.4
+New Jersey,2023,Malignant neoplasms (C00-C97),15286,9290841,164.5
+New Jersey,2023,Major cardiovascular diseases (I00-I78),22780,9290841,245.2
+New Jersey,2023,Influenza and pneumonia (J09-J18),1095,9290841,11.8
+New Jersey,2023,COVID-19 (U07.1),1312,9290841,14.1
+New Jersey,2024,Malignant neoplasms (C00-C97),15359,9500851,161.7
+New Jersey,2024,Major cardiovascular diseases (I00-I78),22810,9500851,240.1
+New Jersey,2024,Influenza and pneumonia (J09-J18),1235,9500851,13.0
+New Jersey,2024,COVID-19 (U07.1),880,9500851,9.3
+New Mexico,2018,Malignant neoplasms (C00-C97),3672,2095428,175.2
+New Mexico,2018,Major cardiovascular diseases (I00-I78),5073,2095428,242.1
+New Mexico,2018,Influenza and pneumonia (J09-J18),365,2095428,17.4
+New Mexico,2019,Malignant neoplasms (C00-C97),3614,2096829,172.4
+New Mexico,2019,Major cardiovascular diseases (I00-I78),5421,2096829,258.5
+New Mexico,2019,Influenza and pneumonia (J09-J18),347,2096829,16.5
+New Mexico,2020,Malignant neoplasms (C00-C97),3649,2106319,173.2
+New Mexico,2020,Major cardiovascular diseases (I00-I78),5461,2106319,259.3
+New Mexico,2020,Influenza and pneumonia (J09-J18),356,2106319,16.9
+New Mexico,2020,COVID-19 (U07.1),2841,2106319,134.9
+New Mexico,2021,Malignant neoplasms (C00-C97),3822,2115877,180.6
+New Mexico,2021,Major cardiovascular diseases (I00-I78),5521,2115877,260.9
+New Mexico,2021,Influenza and pneumonia (J09-J18),297,2115877,14.0
+New Mexico,2021,COVID-19 (U07.1),3502,2115877,165.5
+New Mexico,2022,Malignant neoplasms (C00-C97),3646,2113344,172.5
+New Mexico,2022,Major cardiovascular diseases (I00-I78),5760,2113344,272.6
+New Mexico,2022,Influenza and pneumonia (J09-J18),365,2113344,17.3
+New Mexico,2022,COVID-19 (U07.1),1665,2113344,78.8
+New Mexico,2023,Malignant neoplasms (C00-C97),3801,2114371,179.8
+New Mexico,2023,Major cardiovascular diseases (I00-I78),6017,2114371,284.6
+New Mexico,2023,Influenza and pneumonia (J09-J18),375,2114371,17.7
+New Mexico,2023,COVID-19 (U07.1),432,2114371,20.4
+New Mexico,2024,Malignant neoplasms (C00-C97),3769,2130256,176.9
+New Mexico,2024,Major cardiovascular diseases (I00-I78),5898,2130256,276.9
+New Mexico,2024,Influenza and pneumonia (J09-J18),390,2130256,18.3
+New Mexico,2024,COVID-19 (U07.1),262,2130256,12.3
+New York,2018,Malignant neoplasms (C00-C97),34491,19542209,176.5
+New York,2018,Major cardiovascular diseases (I00-I78),54854,19542209,280.7
+New York,2018,Influenza and pneumonia (J09-J18),4749,19542209,24.3
+New York,2019,Malignant neoplasms (C00-C97),33655,19453561,173.0
+New York,2019,Major cardiovascular diseases (I00-I78),54219,19453561,278.7
+New York,2019,Influenza and pneumonia (J09-J18),4286,19453561,22.0
+New York,2020,Malignant neoplasms (C00-C97),32955,19336776,170.4
+New York,2020,Major cardiovascular diseases (I00-I78),59552,19336776,308.0
+New York,2020,Influenza and pneumonia (J09-J18),4756,19336776,24.6
+New York,2020,COVID-19 (U07.1),35736,19336776,184.8
+New York,2021,Malignant neoplasms (C00-C97),32601,19835913,164.4
+New York,2021,Major cardiovascular diseases (I00-I78),53283,19835913,268.6
+New York,2021,Influenza and pneumonia (J09-J18),3757,19835913,18.9
+New York,2021,COVID-19 (U07.1),21675,19835913,109.3
+New York,2022,Malignant neoplasms (C00-C97),32655,19677151,166.0
+New York,2022,Major cardiovascular diseases (I00-I78),53930,19677151,274.1
+New York,2022,Influenza and pneumonia (J09-J18),4065,19677151,20.7
+New York,2022,COVID-19 (U07.1),11129,19677151,56.6
+New York,2023,Malignant neoplasms (C00-C97),32279,19571216,164.9
+New York,2023,Major cardiovascular diseases (I00-I78),51939,19571216,265.4
+New York,2023,Influenza and pneumonia (J09-J18),4009,19571216,20.5
+New York,2023,COVID-19 (U07.1),3038,19571216,15.5
+New York,2024,Malignant neoplasms (C00-C97),32546,19867248,163.8
+New York,2024,Major cardiovascular diseases (I00-I78),51234,19867248,257.9
+New York,2024,Influenza and pneumonia (J09-J18),4153,19867248,20.9
+New York,2024,COVID-19 (U07.1),1913,19867248,9.6
+North Carolina,2018,Malignant neoplasms (C00-C97),19671,10383620,189.4
+North Carolina,2018,Major cardiovascular diseases (I00-I78),26150,10383620,251.8
+North Carolina,2018,Influenza and pneumonia (J09-J18),2064,10383620,19.9
+North Carolina,2019,Malignant neoplasms (C00-C97),19951,10488084,190.2
+North Carolina,2019,Major cardiovascular diseases (I00-I78),26677,10488084,254.4
+North Carolina,2019,Influenza and pneumonia (J09-J18),1733,10488084,16.5
+North Carolina,2020,Malignant neoplasms (C00-C97),19996,10600823,188.6
+North Carolina,2020,Major cardiovascular diseases (I00-I78),28142,10600823,265.5
+North Carolina,2020,Influenza and pneumonia (J09-J18),1804,10600823,17.0
+North Carolina,2020,COVID-19 (U07.1),7892,10600823,74.4
+North Carolina,2021,Malignant neoplasms (C00-C97),20229,10551162,191.7
+North Carolina,2021,Major cardiovascular diseases (I00-I78),29025,10551162,275.1
+North Carolina,2021,Influenza and pneumonia (J09-J18),1537,10551162,14.6
+North Carolina,2021,COVID-19 (U07.1),13611,10551162,129.0
+North Carolina,2022,Malignant neoplasms (C00-C97),20409,10698973,190.8
+North Carolina,2022,Major cardiovascular diseases (I00-I78),30123,10698973,281.6
+North Carolina,2022,Influenza and pneumonia (J09-J18),1523,10698973,14.2
+North Carolina,2022,COVID-19 (U07.1),6275,10698973,58.7
+North Carolina,2023,Malignant neoplasms (C00-C97),20919,10835491,193.1
+North Carolina,2023,Major cardiovascular diseases (I00-I78),29462,10835491,271.9
+North Carolina,2023,Influenza and pneumonia (J09-J18),1607,10835491,14.8
+North Carolina,2023,COVID-19 (U07.1),1761,10835491,16.3
+North Carolina,2024,Malignant neoplasms (C00-C97),21236,11046024,192.3
+North Carolina,2024,Major cardiovascular diseases (I00-I78),29502,11046024,267.1
+North Carolina,2024,Influenza and pneumonia (J09-J18),1704,11046024,15.4
+North Carolina,2024,COVID-19 (U07.1),1136,11046024,10.3
+North Dakota,2018,Malignant neoplasms (C00-C97),1320,760077,173.7
+North Dakota,2018,Major cardiovascular diseases (I00-I78),1859,760077,244.6
+North Dakota,2018,Influenza and pneumonia (J09-J18),152,760077,20.0
+North Dakota,2019,Malignant neoplasms (C00-C97),1316,762062,172.7
+North Dakota,2019,Major cardiovascular diseases (I00-I78),1937,762062,254.2
+North Dakota,2019,Influenza and pneumonia (J09-J18),141,762062,18.5
+North Dakota,2020,Malignant neoplasms (C00-C97),1308,765309,170.9
+North Dakota,2020,Major cardiovascular diseases (I00-I78),1893,765309,247.4
+North Dakota,2020,Influenza and pneumonia (J09-J18),147,765309,19.2
+North Dakota,2020,COVID-19 (U07.1),1210,765309,158.1
+North Dakota,2021,Malignant neoplasms (C00-C97),1278,774948,164.9
+North Dakota,2021,Major cardiovascular diseases (I00-I78),1849,774948,238.6
+North Dakota,2021,Influenza and pneumonia (J09-J18),125,774948,16.1
+North Dakota,2021,COVID-19 (U07.1),638,774948,82.3
+North Dakota,2022,Malignant neoplasms (C00-C97),1214,779261,155.8
+North Dakota,2022,Major cardiovascular diseases (I00-I78),2002,779261,256.9
+North Dakota,2022,Influenza and pneumonia (J09-J18),125,779261,16.0
+North Dakota,2022,COVID-19 (U07.1),330,779261,42.3
+North Dakota,2023,Malignant neoplasms (C00-C97),1348,783926,172.0
+North Dakota,2023,Major cardiovascular diseases (I00-I78),1980,783926,252.6
+North Dakota,2023,Influenza and pneumonia (J09-J18),108,783926,13.8
+North Dakota,2023,COVID-19 (U07.1),108,783926,13.8
+North Dakota,2024,Malignant neoplasms (C00-C97),1312,796568,164.7
+North Dakota,2024,Major cardiovascular diseases (I00-I78),2108,796568,264.6
+North Dakota,2024,Influenza and pneumonia (J09-J18),101,796568,12.7
+North Dakota,2024,COVID-19 (U07.1),68,796568,8.5
+Ohio,2018,Malignant neoplasms (C00-C97),25164,11689442,215.3
+Ohio,2018,Major cardiovascular diseases (I00-I78),38281,11689442,327.5
+Ohio,2018,Influenza and pneumonia (J09-J18),2395,11689442,20.5
+Ohio,2019,Malignant neoplasms (C00-C97),25170,11689100,215.3
+Ohio,2019,Major cardiovascular diseases (I00-I78),38123,11689100,326.1
+Ohio,2019,Influenza and pneumonia (J09-J18),1930,11689100,16.5
+Ohio,2020,Malignant neoplasms (C00-C97),24863,11693217,212.6
+Ohio,2020,Major cardiovascular diseases (I00-I78),40278,11693217,344.5
+Ohio,2020,Influenza and pneumonia (J09-J18),2043,11693217,17.5
+Ohio,2020,COVID-19 (U07.1),13605,11693217,116.3
+Ohio,2021,Malignant neoplasms (C00-C97),25077,11780017,212.9
+Ohio,2021,Major cardiovascular diseases (I00-I78),40497,11780017,343.8
+Ohio,2021,Influenza and pneumonia (J09-J18),1673,11780017,14.2
+Ohio,2021,COVID-19 (U07.1),18285,11780017,155.2
+Ohio,2022,Malignant neoplasms (C00-C97),24616,11756058,209.4
+Ohio,2022,Major cardiovascular diseases (I00-I78),39993,11756058,340.2
+Ohio,2022,Influenza and pneumonia (J09-J18),1906,11756058,16.2
+Ohio,2022,COVID-19 (U07.1),9333,11756058,79.4
+Ohio,2023,Malignant neoplasms (C00-C97),24821,11785935,210.6
+Ohio,2023,Major cardiovascular diseases (I00-I78),37896,11785935,321.5
+Ohio,2023,Influenza and pneumonia (J09-J18),1739,11785935,14.8
+Ohio,2023,COVID-19 (U07.1),2175,11785935,18.5
+Ohio,2024,Malignant neoplasms (C00-C97),25088,11883304,211.1
+Ohio,2024,Major cardiovascular diseases (I00-I78),38973,11883304,328.0
+Ohio,2024,Influenza and pneumonia (J09-J18),1790,11883304,15.1
+Ohio,2024,COVID-19 (U07.1),1260,11883304,10.6
+Oklahoma,2018,Malignant neoplasms (C00-C97),8424,3943079,213.6
+Oklahoma,2018,Major cardiovascular diseases (I00-I78),13213,3943079,335.1
+Oklahoma,2018,Influenza and pneumonia (J09-J18),809,3943079,20.5
+Oklahoma,2019,Malignant neoplasms (C00-C97),8309,3956971,210.0
+Oklahoma,2019,Major cardiovascular diseases (I00-I78),13445,3956971,339.8
+Oklahoma,2019,Influenza and pneumonia (J09-J18),640,3956971,16.2
+Oklahoma,2020,Malignant neoplasms (C00-C97),8368,3980783,210.2
+Oklahoma,2020,Major cardiovascular diseases (I00-I78),14374,3980783,361.1
+Oklahoma,2020,Influenza and pneumonia (J09-J18),657,3980783,16.5
+Oklahoma,2020,COVID-19 (U07.1),4847,3980783,121.8
+Oklahoma,2021,Malignant neoplasms (C00-C97),8368,3986639,209.9
+Oklahoma,2021,Major cardiovascular diseases (I00-I78),14800,3986639,371.2
+Oklahoma,2021,Influenza and pneumonia (J09-J18),561,3986639,14.1
+Oklahoma,2021,COVID-19 (U07.1),7279,3986639,182.6
+Oklahoma,2022,Malignant neoplasms (C00-C97),8378,4019800,208.4
+Oklahoma,2022,Major cardiovascular diseases (I00-I78),14872,4019800,370.0
+Oklahoma,2022,Influenza and pneumonia (J09-J18),656,4019800,16.3
+Oklahoma,2022,COVID-19 (U07.1),3413,4019800,84.9
+Oklahoma,2023,Malignant neoplasms (C00-C97),8285,4053824,204.4
+Oklahoma,2023,Major cardiovascular diseases (I00-I78),14342,4053824,353.8
+Oklahoma,2023,Influenza and pneumonia (J09-J18),616,4053824,15.2
+Oklahoma,2023,COVID-19 (U07.1),717,4053824,17.7
+Oklahoma,2024,Malignant neoplasms (C00-C97),8677,4095393,211.9
+Oklahoma,2024,Major cardiovascular diseases (I00-I78),15066,4095393,367.9
+Oklahoma,2024,Influenza and pneumonia (J09-J18),679,4095393,16.6
+Oklahoma,2024,COVID-19 (U07.1),469,4095393,11.5
+Oregon,2018,Malignant neoplasms (C00-C97),8159,4190713,194.7
+Oregon,2018,Major cardiovascular diseases (I00-I78),9798,4190713,233.8
+Oregon,2018,Influenza and pneumonia (J09-J18),530,4190713,12.6
+Oregon,2019,Malignant neoplasms (C00-C97),8080,4217737,191.6
+Oregon,2019,Major cardiovascular diseases (I00-I78),10237,4217737,242.7
+Oregon,2019,Influenza and pneumonia (J09-J18),487,4217737,11.5
+Oregon,2020,Malignant neoplasms (C00-C97),8283,4241507,195.3
+Oregon,2020,Major cardiovascular diseases (I00-I78),10666,4241507,251.5
+Oregon,2020,Influenza and pneumonia (J09-J18),390,4241507,9.2
+Oregon,2020,COVID-19 (U07.1),1434,4241507,33.8
+Oregon,2021,Malignant neoplasms (C00-C97),8596,4246155,202.4
+Oregon,2021,Major cardiovascular diseases (I00-I78),11269,4246155,265.4
+Oregon,2021,Influenza and pneumonia (J09-J18),226,4246155,5.3
+Oregon,2021,COVID-19 (U07.1),3681,4246155,86.7
+Oregon,2022,Malignant neoplasms (C00-C97),8485,4240137,200.1
+Oregon,2022,Major cardiovascular diseases (I00-I78),11853,4240137,279.5
+Oregon,2022,Influenza and pneumonia (J09-J18),370,4240137,8.7
+Oregon,2022,COVID-19 (U07.1),1902,4240137,44.9
+Oregon,2023,Malignant neoplasms (C00-C97),8392,4233358,198.2
+Oregon,2023,Major cardiovascular diseases (I00-I78),11229,4233358,265.3
+Oregon,2023,Influenza and pneumonia (J09-J18),300,4233358,7.1
+Oregon,2023,COVID-19 (U07.1),641,4233358,15.1
+Oregon,2024,Malignant neoplasms (C00-C97),8551,4272371,200.1
+Oregon,2024,Major cardiovascular diseases (I00-I78),11203,4272371,262.2
+Oregon,2024,Influenza and pneumonia (J09-J18),346,4272371,8.1
+Oregon,2024,COVID-19 (U07.1),388,4272371,9.1
+Pennsylvania,2018,Malignant neoplasms (C00-C97),28023,12807060,218.8
+Pennsylvania,2018,Major cardiovascular diseases (I00-I78),41716,12807060,325.7
+Pennsylvania,2018,Influenza and pneumonia (J09-J18),2887,12807060,22.5
+Pennsylvania,2019,Malignant neoplasms (C00-C97),27746,12801989,216.7
+Pennsylvania,2019,Major cardiovascular diseases (I00-I78),41290,12801989,322.5
+Pennsylvania,2019,Influenza and pneumonia (J09-J18),2483,12801989,19.4
+Pennsylvania,2020,Malignant neoplasms (C00-C97),27955,12783254,218.7
+Pennsylvania,2020,Major cardiovascular diseases (I00-I78),42508,12783254,332.5
+Pennsylvania,2020,Influenza and pneumonia (J09-J18),2368,12783254,18.5
+Pennsylvania,2020,COVID-19 (U07.1),16609,12783254,129.9
+Pennsylvania,2021,Malignant neoplasms (C00-C97),27664,12964056,213.4
+Pennsylvania,2021,Major cardiovascular diseases (I00-I78),41876,12964056,323.0
+Pennsylvania,2021,Influenza and pneumonia (J09-J18),1844,12964056,14.2
+Pennsylvania,2021,COVID-19 (U07.1),18169,12964056,140.1
+Pennsylvania,2022,Malignant neoplasms (C00-C97),27648,12972008,213.1
+Pennsylvania,2022,Major cardiovascular diseases (I00-I78),41940,12972008,323.3
+Pennsylvania,2022,Influenza and pneumonia (J09-J18),2022,12972008,15.6
+Pennsylvania,2022,COVID-19 (U07.1),8745,12972008,67.4
+Pennsylvania,2023,Malignant neoplasms (C00-C97),27808,12961683,214.5
+Pennsylvania,2023,Major cardiovascular diseases (I00-I78),40038,12961683,308.9
+Pennsylvania,2023,Influenza and pneumonia (J09-J18),2001,12961683,15.4
+Pennsylvania,2023,COVID-19 (U07.1),2438,12961683,18.8
+Pennsylvania,2024,Malignant neoplasms (C00-C97),27810,13078751,212.6
+Pennsylvania,2024,Major cardiovascular diseases (I00-I78),39816,13078751,304.4
+Pennsylvania,2024,Influenza and pneumonia (J09-J18),2289,13078751,17.5
+Pennsylvania,2024,COVID-19 (U07.1),1564,13078751,12.0
+Rhode Island,2018,Malignant neoplasms (C00-C97),2176,1057315,205.8
+Rhode Island,2018,Major cardiovascular diseases (I00-I78),3015,1057315,285.2
+Rhode Island,2018,Influenza and pneumonia (J09-J18),192,1057315,18.2
+Rhode Island,2019,Malignant neoplasms (C00-C97),2210,1059361,208.6
+Rhode Island,2019,Major cardiovascular diseases (I00-I78),3028,1059361,285.8
+Rhode Island,2019,Influenza and pneumonia (J09-J18),178,1059361,16.8
+Rhode Island,2020,Malignant neoplasms (C00-C97),2076,1057125,196.4
+Rhode Island,2020,Major cardiovascular diseases (I00-I78),2984,1057125,282.3
+Rhode Island,2020,Influenza and pneumonia (J09-J18),142,1057125,13.4
+Rhode Island,2020,COVID-19 (U07.1),1585,1057125,149.9
+Rhode Island,2021,Malignant neoplasms (C00-C97),2115,1095610,193.0
+Rhode Island,2021,Major cardiovascular diseases (I00-I78),3058,1095610,279.1
+Rhode Island,2021,Influenza and pneumonia (J09-J18),108,1095610,9.9
+Rhode Island,2021,COVID-19 (U07.1),979,1095610,89.4
+Rhode Island,2022,Malignant neoplasms (C00-C97),2091,1093734,191.2
+Rhode Island,2022,Major cardiovascular diseases (I00-I78),3157,1093734,288.6
+Rhode Island,2022,Influenza and pneumonia (J09-J18),91,1093734,8.3
+Rhode Island,2022,COVID-19 (U07.1),535,1093734,48.9
+Rhode Island,2023,Malignant neoplasms (C00-C97),2179,1095962,198.8
+Rhode Island,2023,Major cardiovascular diseases (I00-I78),3119,1095962,284.6
+Rhode Island,2023,Influenza and pneumonia (J09-J18),116,1095962,10.6
+Rhode Island,2023,COVID-19 (U07.1),139,1095962,12.7
+Rhode Island,2024,Malignant neoplasms (C00-C97),2067,1112308,185.8
+Rhode Island,2024,Major cardiovascular diseases (I00-I78),3072,1112308,276.2
+Rhode Island,2024,Influenza and pneumonia (J09-J18),141,1112308,12.7
+Rhode Island,2024,COVID-19 (U07.1),101,1112308,9.1
+South Carolina,2018,Malignant neoplasms (C00-C97),10365,5084127,203.9
+South Carolina,2018,Major cardiovascular diseases (I00-I78),14248,5084127,280.2
+South Carolina,2018,Influenza and pneumonia (J09-J18),882,5084127,17.3
+South Carolina,2019,Malignant neoplasms (C00-C97),10487,5148714,203.7
+South Carolina,2019,Major cardiovascular diseases (I00-I78),14291,5148714,277.6
+South Carolina,2019,Influenza and pneumonia (J09-J18),686,5148714,13.3
+South Carolina,2020,Malignant neoplasms (C00-C97),10786,5218040,206.7
+South Carolina,2020,Major cardiovascular diseases (I00-I78),15371,5218040,294.6
+South Carolina,2020,Influenza and pneumonia (J09-J18),755,5218040,14.5
+South Carolina,2020,COVID-19 (U07.1),5277,5218040,101.1
+South Carolina,2021,Malignant neoplasms (C00-C97),10593,5190705,204.1
+South Carolina,2021,Major cardiovascular diseases (I00-I78),16286,5190705,313.8
+South Carolina,2021,Influenza and pneumonia (J09-J18),611,5190705,11.8
+South Carolina,2021,COVID-19 (U07.1),9088,5190705,175.1
+South Carolina,2022,Malignant neoplasms (C00-C97),11015,5282634,208.5
+South Carolina,2022,Major cardiovascular diseases (I00-I78),16287,5282634,308.3
+South Carolina,2022,Influenza and pneumonia (J09-J18),697,5282634,13.2
+South Carolina,2022,COVID-19 (U07.1),3502,5282634,66.3
+South Carolina,2023,Malignant neoplasms (C00-C97),11158,5373555,207.6
+South Carolina,2023,Major cardiovascular diseases (I00-I78),16313,5373555,303.6
+South Carolina,2023,Influenza and pneumonia (J09-J18),672,5373555,12.5
+South Carolina,2023,COVID-19 (U07.1),947,5373555,17.6
+South Carolina,2024,Malignant neoplasms (C00-C97),11452,5478831,209.0
+South Carolina,2024,Major cardiovascular diseases (I00-I78),16777,5478831,306.2
+South Carolina,2024,Influenza and pneumonia (J09-J18),665,5478831,12.1
+South Carolina,2024,COVID-19 (U07.1),585,5478831,10.7
+South Dakota,2018,Malignant neoplasms (C00-C97),1632,882235,185.0
+South Dakota,2018,Major cardiovascular diseases (I00-I78),2376,882235,269.3
+South Dakota,2018,Influenza and pneumonia (J09-J18),245,882235,27.8
+South Dakota,2019,Malignant neoplasms (C00-C97),1737,884659,196.3
+South Dakota,2019,Major cardiovascular diseases (I00-I78),2396,884659,270.8
+South Dakota,2019,Influenza and pneumonia (J09-J18),187,884659,21.1
+South Dakota,2020,Malignant neoplasms (C00-C97),1730,892717,193.8
+South Dakota,2020,Major cardiovascular diseases (I00-I78),2455,892717,275.0
+South Dakota,2020,Influenza and pneumonia (J09-J18),143,892717,16.0
+South Dakota,2020,COVID-19 (U07.1),1496,892717,167.6
+South Dakota,2021,Malignant neoplasms (C00-C97),1739,895376,194.2
+South Dakota,2021,Major cardiovascular diseases (I00-I78),2291,895376,255.9
+South Dakota,2021,Influenza and pneumonia (J09-J18),124,895376,13.8
+South Dakota,2021,COVID-19 (U07.1),776,895376,86.7
+South Dakota,2022,Malignant neoplasms (C00-C97),1705,909824,187.4
+South Dakota,2022,Major cardiovascular diseases (I00-I78),2436,909824,267.7
+South Dakota,2022,Influenza and pneumonia (J09-J18),130,909824,14.3
+South Dakota,2022,COVID-19 (U07.1),453,909824,49.8
+South Dakota,2023,Malignant neoplasms (C00-C97),1754,919318,190.8
+South Dakota,2023,Major cardiovascular diseases (I00-I78),2365,919318,257.3
+South Dakota,2023,Influenza and pneumonia (J09-J18),130,919318,14.1
+South Dakota,2023,COVID-19 (U07.1),154,919318,16.8
+South Dakota,2024,Malignant neoplasms (C00-C97),1773,924669,191.7
+South Dakota,2024,Major cardiovascular diseases (I00-I78),2340,924669,253.1
+South Dakota,2024,Influenza and pneumonia (J09-J18),160,924669,17.3
+South Dakota,2024,COVID-19 (U07.1),105,924669,11.4
+Tennessee,2018,Malignant neoplasms (C00-C97),14141,6770010,208.9
+Tennessee,2018,Major cardiovascular diseases (I00-I78),21216,6770010,313.4
+Tennessee,2018,Influenza and pneumonia (J09-J18),1646,6770010,24.3
+Tennessee,2019,Malignant neoplasms (C00-C97),14382,6829174,210.6
+Tennessee,2019,Major cardiovascular diseases (I00-I78),21589,6829174,316.1
+Tennessee,2019,Influenza and pneumonia (J09-J18),1332,6829174,19.5
+Tennessee,2020,Malignant neoplasms (C00-C97),14436,6886834,209.6
+Tennessee,2020,Major cardiovascular diseases (I00-I78),23170,6886834,336.4
+Tennessee,2020,Influenza and pneumonia (J09-J18),1549,6886834,22.5
+Tennessee,2020,COVID-19 (U07.1),6838,6886834,99.3
+Tennessee,2021,Malignant neoplasms (C00-C97),14481,6975218,207.6
+Tennessee,2021,Major cardiovascular diseases (I00-I78),23883,6975218,342.4
+Tennessee,2021,Influenza and pneumonia (J09-J18),1225,6975218,17.6
+Tennessee,2021,COVID-19 (U07.1),11911,6975218,170.8
+Tennessee,2022,Malignant neoplasms (C00-C97),14625,7051339,207.4
+Tennessee,2022,Major cardiovascular diseases (I00-I78),24292,7051339,344.5
+Tennessee,2022,Influenza and pneumonia (J09-J18),1330,7051339,18.9
+Tennessee,2022,COVID-19 (U07.1),5400,7051339,76.6
+Tennessee,2023,Malignant neoplasms (C00-C97),14966,7126489,210.0
+Tennessee,2023,Major cardiovascular diseases (I00-I78),23346,7126489,327.6
+Tennessee,2023,Influenza and pneumonia (J09-J18),1282,7126489,18.0
+Tennessee,2023,COVID-19 (U07.1),1406,7126489,19.7
+Tennessee,2024,Malignant neoplasms (C00-C97),15331,7227750,212.1
+Tennessee,2024,Major cardiovascular diseases (I00-I78),23792,7227750,329.2
+Tennessee,2024,Influenza and pneumonia (J09-J18),1360,7227750,18.8
+Tennessee,2024,COVID-19 (U07.1),789,7227750,10.9
+Texas,2018,Malignant neoplasms (C00-C97),40866,28701845,142.4
+Texas,2018,Major cardiovascular diseases (I00-I78),61327,28701845,213.7
+Texas,2018,Influenza and pneumonia (J09-J18),3516,28701845,12.3
+Texas,2019,Malignant neoplasms (C00-C97),41489,28995881,143.1
+Texas,2019,Major cardiovascular diseases (I00-I78),60814,28995881,209.7
+Texas,2019,Influenza and pneumonia (J09-J18),3158,28995881,10.9
+Texas,2020,Malignant neoplasms (C00-C97),42142,29360759,143.5
+Texas,2020,Major cardiovascular diseases (I00-I78),66114,29360759,225.2
+Texas,2020,Influenza and pneumonia (J09-J18),3541,29360759,12.1
+Texas,2020,COVID-19 (U07.1),30840,29360759,105.0
+Texas,2021,Malignant neoplasms (C00-C97),42552,29527941,144.1
+Texas,2021,Major cardiovascular diseases (I00-I78),66788,29527941,226.2
+Texas,2021,Influenza and pneumonia (J09-J18),2938,29527941,9.9
+Texas,2021,COVID-19 (U07.1),44516,29527941,150.8
+Texas,2022,Malignant neoplasms (C00-C97),43403,30029572,144.5
+Texas,2022,Major cardiovascular diseases (I00-I78),66971,30029572,223.0
+Texas,2022,Influenza and pneumonia (J09-J18),3025,30029572,10.1
+Texas,2022,COVID-19 (U07.1),14573,30029572,48.5
+Texas,2023,Malignant neoplasms (C00-C97),44241,30503301,145.0
+Texas,2023,Major cardiovascular diseases (I00-I78),66107,30503301,216.7
+Texas,2023,Influenza and pneumonia (J09-J18),3051,30503301,10.0
+Texas,2023,COVID-19 (U07.1),3239,30503301,10.6
+Texas,2024,Malignant neoplasms (C00-C97),45055,31290831,144.0
+Texas,2024,Major cardiovascular diseases (I00-I78),66738,31290831,213.3
+Texas,2024,Influenza and pneumonia (J09-J18),3326,31290831,10.6
+Texas,2024,COVID-19 (U07.1),1901,31290831,6.1
+Utah,2018,Malignant neoplasms (C00-C97),3264,3161105,103.3
+Utah,2018,Major cardiovascular diseases (I00-I78),4942,3161105,156.3
+Utah,2018,Influenza and pneumonia (J09-J18),353,3161105,11.2
+Utah,2019,Malignant neoplasms (C00-C97),3289,3205958,102.6
+Utah,2019,Major cardiovascular diseases (I00-I78),5075,3205958,158.3
+Utah,2019,Influenza and pneumonia (J09-J18),300,3205958,9.4
+Utah,2020,Malignant neoplasms (C00-C97),3460,3249879,106.5
+Utah,2020,Major cardiovascular diseases (I00-I78),5525,3249879,170.0
+Utah,2020,Influenza and pneumonia (J09-J18),280,3249879,8.6
+Utah,2020,COVID-19 (U07.1),1365,3249879,42.0
+Utah,2021,Malignant neoplasms (C00-C97),3492,3337975,104.6
+Utah,2021,Major cardiovascular diseases (I00-I78),5489,3337975,164.4
+Utah,2021,Influenza and pneumonia (J09-J18),215,3337975,6.4
+Utah,2021,COVID-19 (U07.1),2252,3337975,67.5
+Utah,2022,Malignant neoplasms (C00-C97),3501,3380800,103.6
+Utah,2022,Major cardiovascular diseases (I00-I78),5778,3380800,170.9
+Utah,2022,Influenza and pneumonia (J09-J18),266,3380800,7.9
+Utah,2022,COVID-19 (U07.1),970,3380800,28.7
+Utah,2023,Malignant neoplasms (C00-C97),3730,3417734,109.1
+Utah,2023,Major cardiovascular diseases (I00-I78),5681,3417734,166.2
+Utah,2023,Influenza and pneumonia (J09-J18),244,3417734,7.1
+Utah,2023,COVID-19 (U07.1),253,3417734,7.4
+Utah,2024,Malignant neoplasms (C00-C97),3732,3503613,106.5
+Utah,2024,Major cardiovascular diseases (I00-I78),5877,3503613,167.7
+Utah,2024,Influenza and pneumonia (J09-J18),299,3503613,8.5
+Utah,2024,COVID-19 (U07.1),161,3503613,4.6
+Vermont,2018,Malignant neoplasms (C00-C97),1388,626299,221.6
+Vermont,2018,Major cardiovascular diseases (I00-I78),1740,626299,277.8
+Vermont,2018,Influenza and pneumonia (J09-J18),87,626299,13.9
+Vermont,2019,Malignant neoplasms (C00-C97),1378,623989,220.8
+Vermont,2019,Major cardiovascular diseases (I00-I78),1794,623989,287.5
+Vermont,2019,Influenza and pneumonia (J09-J18),52,623989,8.3
+Vermont,2020,Malignant neoplasms (C00-C97),1400,623347,224.6
+Vermont,2020,Major cardiovascular diseases (I00-I78),1926,623347,309.0
+Vermont,2020,Influenza and pneumonia (J09-J18),56,623347,9.0
+Vermont,2020,COVID-19 (U07.1),144,623347,23.1
+Vermont,2021,Malignant neoplasms (C00-C97),1446,645570,224.0
+Vermont,2021,Major cardiovascular diseases (I00-I78),2044,645570,316.6
+Vermont,2021,Influenza and pneumonia (J09-J18),38,645570,5.9
+Vermont,2021,COVID-19 (U07.1),261,645570,40.4
+Vermont,2022,Malignant neoplasms (C00-C97),1485,647064,229.5
+Vermont,2022,Major cardiovascular diseases (I00-I78),1975,647064,305.2
+Vermont,2022,Influenza and pneumonia (J09-J18),71,647064,11.0
+Vermont,2022,COVID-19 (U07.1),238,647064,36.8
+Vermont,2023,Malignant neoplasms (C00-C97),1484,647464,229.2
+Vermont,2023,Major cardiovascular diseases (I00-I78),1828,647464,282.3
+Vermont,2023,Influenza and pneumonia (J09-J18),66,647464,10.2
+Vermont,2023,COVID-19 (U07.1),121,647464,18.7
+Vermont,2024,Malignant neoplasms (C00-C97),1476,648493,227.6
+Vermont,2024,Major cardiovascular diseases (I00-I78),1928,648493,297.3
+Vermont,2024,Influenza and pneumonia (J09-J18),81,648493,12.5
+Vermont,2024,COVID-19 (U07.1),79,648493,12.2
+Virginia,2018,Malignant neoplasms (C00-C97),15148,8517685,177.8
+Virginia,2018,Major cardiovascular diseases (I00-I78),19777,8517685,232.2
+Virginia,2018,Influenza and pneumonia (J09-J18),1283,8517685,15.1
+Virginia,2019,Malignant neoplasms (C00-C97),15045,8535519,176.3
+Virginia,2019,Major cardiovascular diseases (I00-I78),20327,8535519,238.1
+Virginia,2019,Influenza and pneumonia (J09-J18),1100,8535519,12.9
+Virginia,2020,Malignant neoplasms (C00-C97),15499,8590563,180.4
+Virginia,2020,Major cardiovascular diseases (I00-I78),21212,8590563,246.9
+Virginia,2020,Influenza and pneumonia (J09-J18),1177,8590563,13.7
+Virginia,2020,COVID-19 (U07.1),5821,8590563,67.8
+Virginia,2021,Malignant neoplasms (C00-C97),15724,8642274,181.9
+Virginia,2021,Major cardiovascular diseases (I00-I78),22307,8642274,258.1
+Virginia,2021,Influenza and pneumonia (J09-J18),963,8642274,11.1
+Virginia,2021,COVID-19 (U07.1),8990,8642274,104.0
+Virginia,2022,Malignant neoplasms (C00-C97),15842,8683619,182.4
+Virginia,2022,Major cardiovascular diseases (I00-I78),22809,8683619,262.7
+Virginia,2022,Influenza and pneumonia (J09-J18),1068,8683619,12.3
+Virginia,2022,COVID-19 (U07.1),4731,8683619,54.5
+Virginia,2023,Malignant neoplasms (C00-C97),15971,8715698,183.2
+Virginia,2023,Major cardiovascular diseases (I00-I78),22418,8715698,257.2
+Virginia,2023,Influenza and pneumonia (J09-J18),962,8715698,11.0
+Virginia,2023,COVID-19 (U07.1),1372,8715698,15.7
+Virginia,2024,Malignant neoplasms (C00-C97),15842,8811195,179.8
+Virginia,2024,Major cardiovascular diseases (I00-I78),22704,8811195,257.7
+Virginia,2024,Influenza and pneumonia (J09-J18),1052,8811195,11.9
+Virginia,2024,COVID-19 (U07.1),890,8811195,10.1
+Washington,2018,Malignant neoplasms (C00-C97),12791,7535591,169.7
+Washington,2018,Major cardiovascular diseases (I00-I78),15858,7535591,210.4
+Washington,2018,Influenza and pneumonia (J09-J18),930,7535591,12.3
+Washington,2019,Malignant neoplasms (C00-C97),12960,7614893,170.2
+Washington,2019,Major cardiovascular diseases (I00-I78),16209,7614893,212.9
+Washington,2019,Influenza and pneumonia (J09-J18),877,7614893,11.5
+Washington,2020,Malignant neoplasms (C00-C97),12796,7693612,166.3
+Washington,2020,Major cardiovascular diseases (I00-I78),16547,7693612,215.1
+Washington,2020,Influenza and pneumonia (J09-J18),778,7693612,10.1
+Washington,2020,COVID-19 (U07.1),3284,7693612,42.7
+Washington,2021,Malignant neoplasms (C00-C97),13547,7738692,175.1
+Washington,2021,Major cardiovascular diseases (I00-I78),17477,7738692,225.8
+Washington,2021,Influenza and pneumonia (J09-J18),496,7738692,6.4
+Washington,2021,COVID-19 (U07.1),5451,7738692,70.4
+Washington,2022,Malignant neoplasms (C00-C97),13432,7785786,172.5
+Washington,2022,Major cardiovascular diseases (I00-I78),18050,7785786,231.8
+Washington,2022,Influenza and pneumonia (J09-J18),803,7785786,10.3
+Washington,2022,COVID-19 (U07.1),2918,7785786,37.5
+Washington,2023,Malignant neoplasms (C00-C97),13722,7812880,175.6
+Washington,2023,Major cardiovascular diseases (I00-I78),17107,7812880,219.0
+Washington,2023,Influenza and pneumonia (J09-J18),743,7812880,9.5
+Washington,2023,COVID-19 (U07.1),969,7812880,12.4
+Washington,2024,Malignant neoplasms (C00-C97),13828,7958180,173.8
+Washington,2024,Major cardiovascular diseases (I00-I78),17514,7958180,220.1
+Washington,2024,Influenza and pneumonia (J09-J18),762,7958180,9.6
+Washington,2024,COVID-19 (U07.1),627,7958180,7.9
+West Virginia,2018,Malignant neoplasms (C00-C97),4682,1805832,259.3
+West Virginia,2018,Major cardiovascular diseases (I00-I78),6465,1805832,358.0
+West Virginia,2018,Influenza and pneumonia (J09-J18),539,1805832,29.8
+West Virginia,2019,Malignant neoplasms (C00-C97),4604,1792147,256.9
+West Virginia,2019,Major cardiovascular diseases (I00-I78),6672,1792147,372.3
+West Virginia,2019,Influenza and pneumonia (J09-J18),402,1792147,22.4
+West Virginia,2020,Malignant neoplasms (C00-C97),4725,1784787,264.7
+West Virginia,2020,Major cardiovascular diseases (I00-I78),6609,1784787,370.3
+West Virginia,2020,Influenza and pneumonia (J09-J18),447,1784787,25.0
+West Virginia,2020,COVID-19 (U07.1),1483,1784787,83.1
+West Virginia,2021,Malignant neoplasms (C00-C97),4820,1782959,270.3
+West Virginia,2021,Major cardiovascular diseases (I00-I78),7120,1782959,399.3
+West Virginia,2021,Influenza and pneumonia (J09-J18),413,1782959,23.2
+West Virginia,2021,COVID-19 (U07.1),3619,1782959,203.0
+West Virginia,2022,Malignant neoplasms (C00-C97),4679,1775156,263.6
+West Virginia,2022,Major cardiovascular diseases (I00-I78),7009,1775156,394.8
+West Virginia,2022,Influenza and pneumonia (J09-J18),535,1775156,30.1
+West Virginia,2022,COVID-19 (U07.1),1857,1775156,104.6
+West Virginia,2023,Malignant neoplasms (C00-C97),4620,1770071,261.0
+West Virginia,2023,Major cardiovascular diseases (I00-I78),6792,1770071,383.7
+West Virginia,2023,Influenza and pneumonia (J09-J18),439,1770071,24.8
+West Virginia,2023,COVID-19 (U07.1),492,1770071,27.8
+West Virginia,2024,Malignant neoplasms (C00-C97),4758,1769979,268.8
+West Virginia,2024,Major cardiovascular diseases (I00-I78),6979,1769979,394.3
+West Virginia,2024,Influenza and pneumonia (J09-J18),481,1769979,27.2
+West Virginia,2024,COVID-19 (U07.1),300,1769979,16.9
+Wisconsin,2018,Malignant neoplasms (C00-C97),11457,5813568,197.1
+Wisconsin,2018,Major cardiovascular diseases (I00-I78),15686,5813568,269.8
+Wisconsin,2018,Influenza and pneumonia (J09-J18),1075,5813568,18.5
+Wisconsin,2019,Malignant neoplasms (C00-C97),11505,5822434,197.6
+Wisconsin,2019,Major cardiovascular diseases (I00-I78),15899,5822434,273.1
+Wisconsin,2019,Influenza and pneumonia (J09-J18),758,5822434,13.0
+Wisconsin,2020,Malignant neoplasms (C00-C97),11654,5832655,199.8
+Wisconsin,2020,Major cardiovascular diseases (I00-I78),16628,5832655,285.1
+Wisconsin,2020,Influenza and pneumonia (J09-J18),733,5832655,12.6
+Wisconsin,2020,COVID-19 (U07.1),5432,5832655,93.1
+Wisconsin,2021,Malignant neoplasms (C00-C97),11336,5895908,192.3
+Wisconsin,2021,Major cardiovascular diseases (I00-I78),16607,5895908,281.7
+Wisconsin,2021,Influenza and pneumonia (J09-J18),550,5895908,9.3
+Wisconsin,2021,COVID-19 (U07.1),5262,5895908,89.2
+Wisconsin,2022,Malignant neoplasms (C00-C97),11654,5892539,197.8
+Wisconsin,2022,Major cardiovascular diseases (I00-I78),17129,5892539,290.7
+Wisconsin,2022,Influenza and pneumonia (J09-J18),638,5892539,10.8
+Wisconsin,2022,COVID-19 (U07.1),2878,5892539,48.8
+Wisconsin,2023,Malignant neoplasms (C00-C97),11810,5910955,199.8
+Wisconsin,2023,Major cardiovascular diseases (I00-I78),16881,5910955,285.6
+Wisconsin,2023,Influenza and pneumonia (J09-J18),622,5910955,10.5
+Wisconsin,2023,COVID-19 (U07.1),819,5910955,13.9
+Wisconsin,2024,Malignant neoplasms (C00-C97),11932,5960975,200.2
+Wisconsin,2024,Major cardiovascular diseases (I00-I78),16827,5960975,282.3
+Wisconsin,2024,Influenza and pneumonia (J09-J18),616,5960975,10.3
+Wisconsin,2024,COVID-19 (U07.1),494,5960975,8.3
+Wyoming,2018,Malignant neoplasms (C00-C97),997,577737,172.6
+Wyoming,2018,Major cardiovascular diseases (I00-I78),1348,577737,233.3
+Wyoming,2018,Influenza and pneumonia (J09-J18),128,577737,22.2
+Wyoming,2019,Malignant neoplasms (C00-C97),1016,578759,175.5
+Wyoming,2019,Major cardiovascular diseases (I00-I78),1373,578759,237.2
+Wyoming,2019,Influenza and pneumonia (J09-J18),99,578759,17.1
+Wyoming,2020,Malignant neoplasms (C00-C97),1029,582328,176.7
+Wyoming,2020,Major cardiovascular diseases (I00-I78),1496,582328,256.9
+Wyoming,2020,Influenza and pneumonia (J09-J18),81,582328,13.9
+Wyoming,2020,COVID-19 (U07.1),462,582328,79.3
+Wyoming,2021,Malignant neoplasms (C00-C97),1151,578803,198.9
+Wyoming,2021,Major cardiovascular diseases (I00-I78),1422,578803,245.7
+Wyoming,2021,Influenza and pneumonia (J09-J18),79,578803,13.6
+Wyoming,2021,COVID-19 (U07.1),1026,578803,177.3
+Wyoming,2022,Malignant neoplasms (C00-C97),1084,581381,186.5
+Wyoming,2022,Major cardiovascular diseases (I00-I78),1454,581381,250.1
+Wyoming,2022,Influenza and pneumonia (J09-J18),82,581381,14.1
+Wyoming,2022,COVID-19 (U07.1),291,581381,50.1
+Wyoming,2023,Malignant neoplasms (C00-C97),1070,584057,183.2
+Wyoming,2023,Major cardiovascular diseases (I00-I78),1447,584057,247.7
+Wyoming,2023,Influenza and pneumonia (J09-J18),75,584057,12.8
+Wyoming,2023,COVID-19 (U07.1),93,584057,15.9
+Wyoming,2024,Malignant neoplasms (C00-C97),1079,587618,183.6
+Wyoming,2024,Major cardiovascular diseases (I00-I78),1519,587618,258.5
+Wyoming,2024,Influenza and pneumonia (J09-J18),73,587618,12.4
+Wyoming,2024,COVID-19 (U07.1),72,587618,12.3

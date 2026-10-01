@@ -1,0 +1,27 @@
+cause,year,deaths,yoy_change,pct_change
+COVID-19 (U07.1),2020,350831,,
+COVID-19 (U07.1),2021,416893,66062.0,18.83
+COVID-19 (U07.1),2022,186552,-230341.0,-55.25
+COVID-19 (U07.1),2023,49932,-136620.0,-73.23
+COVID-19 (U07.1),2024,31426,-18506.0,-37.06
+Influenza and pneumonia (J09-J18),2018,59120,,
+Influenza and pneumonia (J09-J18),2019,49783,-9337.0,-15.79
+Influenza and pneumonia (J09-J18),2020,53544,3761.0,7.55
+Influenza and pneumonia (J09-J18),2021,41917,-11627.0,-21.71
+Influenza and pneumonia (J09-J18),2022,47052,5135.0,12.25
+Influenza and pneumonia (J09-J18),2023,45185,-1867.0,-3.97
+Influenza and pneumonia (J09-J18),2024,48139,2954.0,6.54
+Major cardiovascular diseases (I00-I78),2018,863834,,
+Major cardiovascular diseases (I00-I78),2019,869883,6049.0,0.7
+Major cardiovascular diseases (I00-I78),2020,923237,53354.0,6.13
+Major cardiovascular diseases (I00-I78),2021,925923,2686.0,0.29
+Major cardiovascular diseases (I00-I78),2022,936436,10513.0,1.14
+Major cardiovascular diseases (I00-I78),2023,911054,-25382.0,-2.71
+Major cardiovascular diseases (I00-I78),2024,917561,6507.0,0.71
+Malignant neoplasms (C00-C97),2018,599274,,
+Malignant neoplasms (C00-C97),2019,599601,327.0,0.05
+Malignant neoplasms (C00-C97),2020,602350,2749.0,0.46
+Malignant neoplasms (C00-C97),2021,605213,2863.0,0.48
+Malignant neoplasms (C00-C97),2022,608371,3158.0,0.52
+Malignant neoplasms (C00-C97),2023,613352,4981.0,0.82
+Malignant neoplasms (C00-C97),2024,619876,6524.0,1.06
