@@ -29,9 +29,9 @@ cdc_queries.sql<br>
 ## Key findings
 
 1. COVID-19 deaths rose 18.83% nationally in 2021.<br>
-2. The South consistently accounted for around 40% of national deaths from 2018-2022.<br>
+2. The South consistently accounted for around 40% of national deaths from 2018-2024.<br>
 3. Major cardiovascular disease is the leading cause of death out of the four, exceeding the next-highest cause 1.1x to 1.9x.<br>
-4. West Virginia has the highest crude rate (deaths per 100k) for 4 out of 5 years.<br>
+4. West Virginia has the highest crude rate (deaths per 100k) for 6 out of 7 years.<br>
 
 ## Limitations
 
